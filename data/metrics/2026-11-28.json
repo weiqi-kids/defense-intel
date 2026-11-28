@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-28",
+  "total_events": 11,
+  "by_company": {
+    "rheinmetall": {
+      "count": 2,
+      "sentiment_avg": -0.25
+    },
+    "palantir": {
+      "count": 4,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "industry_general": {
+      "count": 8,
+      "sentiment_avg": 0.0
+    },
+    "earnings": {
+      "count": 9,
+      "sentiment_avg": 0.0
+    },
+    "defense_budget": {
+      "count": 2,
+      "sentiment_avg": 0.25
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}

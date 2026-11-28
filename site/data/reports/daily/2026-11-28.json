@@ -1,0 +1,223 @@
+{
+  "date": "2026-11-28",
+  "generated_at": "2026-11-28T16:31:17.974427Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "rheinmetall-2026-11-28-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Rheinmetall is considering abandoning its plant in Ukraine, which has not yet opened - Українські Національні Новини (УНН)",
+      "companies": [
+        "rheinmetall"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUF9LNUxaZkVVaVAtSmJTOXlsM01yM0twZVdfTXVrZkxaUXlHenJsWUt5UFJsc25HNlJGYVN3bWVzQVVvVmc0ck9FMG5EWklhVFlxa0o3ZFNTNHBlSFE1YmpGNjFlQ2pJeFkya2Jpajhhc2RVQllqRC1VZXg1ZkVQUW00VEROdy0wQW1vOG5pT3RTOUdnczhteGRfQVlRdGhuT3RHc3Ezdi1oQdIBqAFBVV95cUxPVGZ2aGgzSzF0bnJ1RXhFdU5CQ18yNzkzRm9KVmFnLW12UE85eGlNQU9KM1NJRmlYb3lEbmNZRW9PanloanBKQjUtUjlKM0wtYlptUUxNSEo3U05WbHZrekpPNklEemc3T3MwQmxGT2thdmR3V0lWbEJaZzh0ZlF1NHNVbDNHMG1GM2QzZm1nTHlCYkpGTWotVm1nblpKbjU3WE12T080Q2U?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-11-28-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "New platform to protect critical infrastructure - deutschland.de",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSVhZTkxEY1NIeXh6bG1WZlRvc0tLSHhMQ1pMajVOX0wzMFhOVHBSQmZtdi04emc2NnYxaURlSDZyWG0tRm03MHpobnJzQ3ZqT0NhQ2RnV1FXMmJLRHBqUlZEYTRuVUc0UVg3RHQ5aFp2T3lrQkswY1ZsNkw4ZHZDeHE1RmNuNHNQSnc?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-11-28-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Argentina Advances Acquisition of Israeli ATMOS 155mm Wheeled Artillery Systems - Defense Mirror",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeENxTEdxcTlyV1FvU0JkT0FGZm5hNE4tcm9YTVRPd0NaczdrRXRuYXUzMm9lSl9WaXNpSG1FSkx6Vk1VZUJyTEQ5Nkt3RFZxbEdkVGxKTlRsTFVrT2JERk1hdnZlWktTNlVsdHFmMkpWMk95OTJBSVhWRXhzMXpUSzZxREJSOU4yQlVzY3N3cGZKR1VNb2RKX2I4LURaZTJvQ2tVLWVHcjRjUHA4a0U1bDNROEVXdG8?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "palantir-2026-11-28-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Palantir signs $300 million deal with Poland to bring AI to military operations - The Times of India",
+      "companies": [
+        "palantir"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWlRFemhVTURpUU5yT1c5ZzBBNjA0blQtSjAtUkpCV3BMOUNqWHIybWFUa3FzU0ZsNGZwZHBsODhSX3FHOGVId2ZsTXA0bTNOdkxKT1FmYnV6UzZuc05JRkMzUUxyTVBoVnBubldTMzBxZlJyRm1fSW43LVJMa0tJMW9lTDk1S1hhdktOMHF4b3ROS1kzUmJTcWtkaVV3cWYzckFidjdXLXN2aDBfYnVBSmZueTlzcWNna2YxR0V3OXdqcHh1ZTFyNlBpbmpPbzg4SEtXQmstTE0zeUVIZ1plclF4MVhBWGtiMjQxT0lWMW1DZkXSAfgBQVVfeXFMTVp3UWQ1WUJwaUh5V0RjRG1BQ01ZMDNadzNELXlQN3FqMU8yZko0UWYwNmwxODlPNXRESW42TjZ4dUR0dUNxWXRXeEY3UlR3T3Vqekd3X1ZPVmxIMV9NZkZvVGNSX1F2dC1DUDhhYzdYT01RejREZ0VmUUMwNW1WOWIxa2p2RUxhNlJGby1KVWtrZzlWVUxoM0lCSl84UTlnaTFUMFliQ0xQZUNteFdnMzdVanozaGIzVmFlUHh2c050WENaeUJYd1lqT0pKTnpuZjVxVUFaaGNCY1lLcmJTMHBCU2ZMX3FuaEIzSklqUDRodXYtN210WFE?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "palantir-2026-11-28-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Palantir Technologies (PLTR) Signed A Poland Defense Software Agreement - Yahoo Finance",
+      "companies": [
+        "palantir"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQTBVdWFqRFFUWS1RNWFsTHgwS25MWWtuVmRDN2M3UGxKT0VDSHYyQ3dBOVc3anNMdjM4Z0NSZ3B0UGZGc3B3LTNPMXBpTlJoVWVUVEpvcl9sZmxOenpSR1E4YWNScHZ0a3cxT25rUEVwN1FNcXdKaVNKSUs3Y1ppcVRkNTllcFNkWERTWnpSM0k5N09wUHdxVVp2b3ViSlVSNE5Pc1U1bw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 8,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 9,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "defense_budget": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 11,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 9,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "palantir",
+        "count": 4
+      },
+      {
+        "id": "rheinmetall",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 9
+      },
+      {
+        "id": "industry_general",
+        "count": 8
+      },
+      {
+        "id": "defense_budget",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 277,
+    "dup_title": 139,
+    "too_old": 79,
+    "gate1_blocked": 15,
+    "gate2_blocked": 14,
+    "passed": 30,
+    "pass_rate": "21.7%",
+    "gate2_block_rate": "10.1%",
+    "gate2_samples": [
+      "RTX Corporation $RTX Stock Acquired by Worldquant Millennium Advisors LLC - MarketBeat",
+      "L3Harris to Host Investor Site Visit and Webcast - Business Wire",
+      "L3Harris Technologies Inc $LHX Stock Sold by Goldman Sachs Group Inc. - MarketBeat",
+      "Mizuho initiates coverage of L3Harris Technologies at Outperform, sets price target at $310 - Tradin",
+      "Rheinmetall reins in growth ambitions as Europe's rearmament boom hits hurdles - CNBC"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 11 則事件，焦點為Palantir Technologies、萊茵金屬相關動態：「Rheinmetall is considering abandoning its plant in Ukrain...」。主要關注主題為財報、國防航太通用、國防預算，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Rheinmetall is considering abandoning its plant in Ukraine, which has not yet...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "New platform to protect critical infrastructure - deutschland.de（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

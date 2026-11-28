@@ -1,0 +1,16 @@
+{
+  "total_raw": 277,
+  "dup_title": 139,
+  "no_date": 0,
+  "too_old": 79,
+  "gate1_fail": 15,
+  "gate2_fail": 14,
+  "passed": 30,
+  "gate2_samples": [
+    "RTX Corporation $RTX Stock Acquired by Worldquant Millennium Advisors LLC - MarketBeat",
+    "L3Harris to Host Investor Site Visit and Webcast - Business Wire",
+    "L3Harris Technologies Inc $LHX Stock Sold by Goldman Sachs Group Inc. - MarketBeat",
+    "Mizuho initiates coverage of L3Harris Technologies at Outperform, sets price target at $310 - Tradin",
+    "Rheinmetall reins in growth ambitions as Europe's rearmament boom hits hurdles - CNBC"
+  ]
+}
