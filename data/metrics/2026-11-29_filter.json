@@ -1,0 +1,16 @@
+{
+  "total_raw": 277,
+  "dup_title": 154,
+  "no_date": 0,
+  "too_old": 75,
+  "gate1_fail": 15,
+  "gate2_fail": 8,
+  "passed": 25,
+  "gate2_samples": [
+    "RTX CORPORATION : BERNSTEIN RAISES TARGET PRICE TO $231 FROM $214 - Webull",
+    "RTX Corporation (RTX) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+    "L3Harris Technologies Inc $LHX Stock Sold by Goldman Sachs Group Inc. - MarketBeat",
+    "Rheinmetall reins in growth ambitions as Europe's rearmament boom hits hurdles - CNBC",
+    "Iran Attack on Kuwait Kills Two Italian Rheinmetall Workers - Bloomberg.com"
+  ]
+}

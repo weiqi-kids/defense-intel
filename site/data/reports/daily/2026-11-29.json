@@ -1,0 +1,203 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T16:39:22.037537Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "elbit-2026-11-29-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Israeli defense giant Elbit to showcase advanced military training simulators at major US expo - The Jerusalem Post",
+      "companies": [
+        "elbit"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UMmc2UDdYTzVpcVJEVkx2bUI4d2NqQ2lFTzJVRVo1bkd2amxwSmp2MTNZNDItMkJNTzBnaFMzNGh6WTlIUWFPcF94MXpWOGRRVXMzTjUwTzZmcmh5Y3RGYWVxWQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "rheinmetall-2026-11-29-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Rheinmetall cuts 2030 sales target to €33B–€37B after project setbacks - Dealroom",
+      "companies": [
+        "rheinmetall"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDFnSWtXRzJCOEtMRGs2VUlnYTdGeG9ablZFNTVpVFAzWlRaRXdsOUJCRFJ4OVlad050akdCWUhmRmgyeTlJUzMybmd6X1RzUGZaa054U09ad1hiUmlWdGZNVHRJaFVhMThRSk8zbk0zdFRJSFZxX2g5ZVg3bExGYlVFWG9sS2NwY1psSU1Ud3c2RnRnZERacS1GT1ZnZmhGYzIyaA?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "elbit-2026-11-29-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Argentina selects Elbit's ATMOS artillery system as Milei deepens defense ties with Israel - CTech",
+      "companies": [
+        "elbit"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04VjNIRWNOQ09VV1k5WmRNUFV5WmotdE91Y3BLZGNjbm13b0hyQnRCNXA1YVo0YkJlU25sbkpSZHY5TFNWdnhFU0V3emNWd2ZONERDWjhHRXc0YmdfZ1BKbTFDRmd0cFE?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "palantir-2026-11-29-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Form 4 Palantir Technologies Inc For: 29 November By Investing.com - Investing.com Canada",
+      "companies": [
+        "palantir"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeWhMOUtHR0RpSkJESlZtdHZQMklnNllDSjJhLWYyQmhMUzdhSHdmV05pWUtPblZWOEQxcXgtTl9ZOC0zaWpJQWNLU1dJOGhvenJlUjRocWFNUkd4cTJ5a1JxS1AyNEhCR2M3QjlpVlUxdVZGLTZvaXI5bTl3REpvWW9mbi1UN195R3V6MUlYX184Y1NTdXJQZjl3MDBBckRGLUhYSFM3S1J5dDlqTkE?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "palantir-2026-11-29-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Palantir says Poland will use Maven Smart System to support military decisions - Defence Industry Europe",
+      "companies": [
+        "palantir"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZTJ6clBDVnZUR3g0d0F1VmFfRUJfVzN6OHN5Q0JhWjNlNmZpRDhEdU95dmtSVVEzTEVmRWt5SXhrS1J1V21KbEYwRWxLOHplSHRxMllYaF9rcHo3b1prbFZsU1BsSEMwWXpSSW5ObGFKY19QbGt4VE0tVExwbDJDZ1A0U3VXQXhUNU5OLVFVZkFGUzkxVDZrWTNoM01jVVdJU3UtVjJqOE9WWU0?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 5,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 5,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "elbit",
+        "count": 2
+      },
+      {
+        "id": "palantir",
+        "count": 2
+      },
+      {
+        "id": "rheinmetall",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 3
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 277,
+    "dup_title": 154,
+    "too_old": 75,
+    "gate1_blocked": 15,
+    "gate2_blocked": 8,
+    "passed": 25,
+    "pass_rate": "20.3%",
+    "gate2_block_rate": "6.5%",
+    "gate2_samples": [
+      "RTX CORPORATION : BERNSTEIN RAISES TARGET PRICE TO $231 FROM $214 - Webull",
+      "RTX Corporation (RTX) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+      "L3Harris Technologies Inc $LHX Stock Sold by Goldman Sachs Group Inc. - MarketBeat",
+      "Rheinmetall reins in growth ambitions as Europe's rearmament boom hits hurdles - CNBC",
+      "Iran Attack on Kuwait Kills Two Italian Rheinmetall Workers - Bloomberg.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 5 則事件，焦點為艾爾比特、Palantir Technologies、萊茵金屬相關動態：「Israeli defense giant Elbit to showcase advanced military...」。主要關注主題為國防航太通用、財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Israeli defense giant Elbit to showcase advanced military training simulators...（財報、國防航太通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Rheinmetall cuts 2030 sales target to €33B–€37B after project setbacks - Deal...",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
