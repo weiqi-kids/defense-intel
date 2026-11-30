@@ -1,0 +1,16 @@
+{
+  "total_raw": 278,
+  "dup_title": 127,
+  "no_date": 0,
+  "too_old": 70,
+  "gate1_fail": 13,
+  "gate2_fail": 18,
+  "passed": 50,
+  "gate2_samples": [
+    "RTX CORPORATION : BERNSTEIN RAISES TARGET PRICE TO $231 FROM $214 - Webull",
+    "Can Valox Engines Strengthen RTX's Uncrewed Aircraft Growth? - Yahoo Finance",
+    "Mizuho initiates coverage of L3Harris Technologies at Outperform, sets price target at $310 - Tradin",
+    "Rheinmetall reins in growth ambitions as Europe's rearmament boom hits hurdles - CNBC",
+    "Rheinmetall Completes First German-Made F-35 Center Fuselage - Bloomberg.com"
+  ]
+}

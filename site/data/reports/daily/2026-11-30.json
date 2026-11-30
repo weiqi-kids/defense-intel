@@ -1,0 +1,240 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T20:41:43.966469Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "northrop-2026-11-30-005",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "Northrop Grumman Scales F-35 Production with First Rheinmetall Fuselage - Northrop Grumman",
+      "companies": [
+        "northrop",
+        "rheinmetall"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQllhZ2tJVVh4ME42ZGJRQzJ6dllPQ3pzQy1tNDZiZUlnQ2tZOUV4angydElvam9PczhzN2EzZ2tOOThNMXpUdEF1Yy1MWlpJeFBOekI5bUJWWGs5VkV5X1p0aDZnQTNnZ3dUZ3pndXlNelJ6QlVCMkVOTGtDSlR0ZWJoemVLUC1KY3pSTGNobTBaYlcwUFpPOEh2bHlDNHFOMi10elpGaXpFajJuM0c1U3VnLWkzbkFl?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "rtx-2026-11-30-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "RTX Corporation $RTX Stake Increased by Allworth Financial LP - MarketBeat",
+      "companies": [
+        "rtx"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRzlGRk1VOU1SSl9vRE90T09ydzBrRHNRS1p3Y1EwYXNoZ3lTZEFBVExTTF9EWFZ2MWRYQ0hZUi15OVZOcThOQ3FJTGVVOTV5YjctOU5yTGhwb21yMkVKamZ2OTNqSXg4VjN2WUc3MVM2bEtMcnYzQ2hZNGUtTGU4LTZNdHM2VUFVaDZZdTB6Wllibmh5TjNaWmJHMkhlbjhJZk5YZHJBeVBmV2F6UUxXQ0dlT3A5dDNXaWg5a0Vn?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "rheinmetall-2026-11-30-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Rheinmetall finishes first F-35 mid-section at high-tech plant in rural Germany - Defense News",
+      "companies": [
+        "rheinmetall"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVWp0ejBRcnhiWnBySU9TVjJQTFpzQmMxaVQySS03b1BaRzNCekt0clM3YU9ycmx3bjdYRTV2MHpJZzRmRTd0Q2c4eFl4NzgzZHhpMWpfTVNvZkxPT1hRc2JrUUpfNDIyYXhFWG5tYXRzcUg1TlVueTRLOVlnc2RfN0t0WnhfcHBZVWxHSWtxeTVmaWVwbzRyLWhDQ2NvTmdRRExvZnM5UGQ1MnA5MjlGQTlmVXFaSkVPTWxuakptN0tzXzVFNV9jaXJ4UUlxZw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "rheinmetall-2026-11-30-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Rheinmetall rolls out first F-35 centre fuselage assembled at new Weeze plant - FlightGlobal",
+      "companies": [
+        "rheinmetall"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSEI5dnFvX3BiWExSWEJZQlZxNzRHb2lYbjdqSkh5d2YyaERoNzREX0pXUjhfV2R2bmZLcktLZzMyYVRvUjhPOXVjZEVVTXRwZjJxbjhkMk9DNHlZWEExMUdvamwxamZYY0tDX1pyWkV5dXE0OTRGX1ZUMFV2Ym9fWkVITC1SYWpxQmhaMU5HNnBOZTQ3eXZicTFJYVVQOUYzWjhTTkthaXp3WFhIM3N0d1o3aWstZzBTcHdacDdVaHo?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "rheinmetall-2026-11-30-007",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Rheinmetall turns out first F-35A centre-fuselage - Janes Defence Intelligence",
+      "companies": [
+        "rheinmetall"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZmZ0MDUzXzJZd0tqS3oyZDVCekYzUkFYM3RfLTN0Q2xDbEsxUzhmQldqN1BOenRZT0RDdVRsM0pWVVhMQ3o3eWVWSUF1NS0xNG9fQzI3S2FuVzYyXzZrY3NVa1hwM1FoUlZTaVQ0empEbmxaZ0lDSXc2WXhmb2psTndfcjhNWUI5UHNHMTFaalI5MjQzdFBPejBpSEFBOXBKWjlqamJJb3FzOEZpRmJpeEdpNXV5WktWY09BOFh5Rm8?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 20,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.03,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 30,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.02,
+      "sentiment_7d_avg": null
+    },
+    "drone_warfare": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 40,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 38,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "rheinmetall",
+        "count": 9
+      },
+      {
+        "id": "palantir",
+        "count": 8
+      },
+      {
+        "id": "hanwha_aero",
+        "count": 5
+      },
+      {
+        "id": "elbit",
+        "count": 2
+      },
+      {
+        "id": "rtx",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 30
+      },
+      {
+        "id": "earnings",
+        "count": 20
+      },
+      {
+        "id": "drone_warfare",
+        "count": 5
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 278,
+    "dup_title": 127,
+    "too_old": 70,
+    "gate1_blocked": 13,
+    "gate2_blocked": 18,
+    "passed": 50,
+    "pass_rate": "33.1%",
+    "gate2_block_rate": "11.9%",
+    "gate2_samples": [
+      "RTX CORPORATION : BERNSTEIN RAISES TARGET PRICE TO $231 FROM $214 - Webull",
+      "Can Valox Engines Strengthen RTX's Uncrewed Aircraft Growth? - Yahoo Finance",
+      "Mizuho initiates coverage of L3Harris Technologies at Outperform, sets price target at $310 - Tradin",
+      "Rheinmetall reins in growth ambitions as Europe's rearmament boom hits hurdles - CNBC",
+      "Rheinmetall Completes First German-Made F-35 Center Fuselage - Bloomberg.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 40 則事件，焦點為萊茵金屬、Palantir Technologies、韓華航太相關動態：「Northrop Grumman Scales F-35 Production with First Rheinm...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Northrop Grumman Scales F-35 Production with First Rheinmetall Fuselage - Nor...（財報）",
+        "level": "red"
+      },
+      {
+        "text": "RTX Corporation $RTX Stake Increased by Allworth Financial LP - MarketBeat（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

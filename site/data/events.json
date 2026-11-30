@@ -1,5 +1,793 @@
 [
   {
+    "id": "rtx-2026-11-30-001",
+    "date": "2026-11-30",
+    "companies": [
+      "rtx"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "RTX Corporation $RTX Stake Increased by Allworth Financial LP - MarketBeat",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNRzlGRk1VOU1SSl9vRE90T09ydzBrRHNRS1p3Y1EwYXNoZ3lTZEFBVExTTF9EWFZ2MWRYQ0hZUi15OVZOcThOQ3FJTGVVOTV5YjctOU5yTGhwb21yMkVKamZ2OTNqSXg4VjN2WUc3MV",
+    "sources": [
+      {
+        "name": "rtx",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRzlGRk1VOU1SSl9vRE90T09ydzBrRHNRS1p3Y1EwYXNoZ3lTZEFBVExTTF9EWFZ2MWRYQ0hZUi15OVZOcThOQ3FJTGVVOTV5YjctOU5yTGhwb21yMkVKamZ2OTNqSXg4VjN2WUc3MVM2bEtMcnYzQ2hZNGUtTGU4LTZNdHM2VUFVaDZZdTB6Wllibmh5TjNaWmJHMkhlbjhJZk5YZHJBeVBmV2F6UUxXQ0dlT3A5dDNXaWg5a0Vn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rheinmetall-2026-11-30-002",
+    "date": "2026-11-30",
+    "companies": [
+      "rheinmetall"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Rheinmetall finishes first F-35 mid-section at high-tech plant in rural Germany - Defense News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQVWp0ejBRcnhiWnBySU9TVjJQTFpzQmMxaVQySS03b1BaRzNCekt0clM3YU9ycmx3bjdYRTV2MHpJZzRmRTd0Q2c4eFl4NzgzZHhpMWpfTVNvZkxPT1hRc2JrUUpfNDIyYXhFWG5tYX",
+    "sources": [
+      {
+        "name": "rheinmetall",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVWp0ejBRcnhiWnBySU9TVjJQTFpzQmMxaVQySS03b1BaRzNCekt0clM3YU9ycmx3bjdYRTV2MHpJZzRmRTd0Q2c4eFl4NzgzZHhpMWpfTVNvZkxPT1hRc2JrUUpfNDIyYXhFWG5tYXRzcUg1TlVueTRLOVlnc2RfN0t0WnhfcHBZVWxHSWtxeTVmaWVwbzRyLWhDQ2NvTmdRRExvZnM5UGQ1MnA5MjlGQTlmVXFaSkVPTWxuakptN0tzXzVFNV9jaXJ4UUlxZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rheinmetall-2026-11-30-003",
+    "date": "2026-11-30",
+    "companies": [
+      "rheinmetall"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "With American Rheinmetall out of Common Tactical Truck program for now, Army mum on acquisition plan - Breaking Defense",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTHRmWVBnNm91eVZ4WHdqRmdDa243VmZ0ZEwzbXktX295b3FFZ2xrTGgxYUxpUEV6NE5qSENjdWZKeWtQZFZKaGhZMy1XNUFIcjFFY1NVWkhCMVowSmhwTWtfX3c2b0RNVk1kZm15Z1",
+    "sources": [
+      {
+        "name": "rheinmetall",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTHRmWVBnNm91eVZ4WHdqRmdDa243VmZ0ZEwzbXktX295b3FFZ2xrTGgxYUxpUEV6NE5qSENjdWZKeWtQZFZKaGhZMy1XNUFIcjFFY1NVWkhCMVowSmhwTWtfX3c2b0RNVk1kZm15Z1RYaWl1QTgyOTBqWUtJVDl2ZXdDS1QtQzNORm5wb2V6Zk9GM3I1NDU5dEN2aWtzRmlOcXBES0NoVmpFbFZIUHFCYnUxMW9ESk5STm8ycmVpS0lHeXIwQnNOWl9NNGs5QWFrREE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rheinmetall-2026-11-30-004",
+    "date": "2026-11-30",
+    "companies": [
+      "rheinmetall"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Romania orders 66 additional Rheinmetall Lynx combat vehicles - Army Technology",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE96cFZRNTdqYU1XV2xBNEtWdFRUV18zeG9tT1JSaWplUWdhcnljTTFoenY2eE0tQnZWUFI3aHJhWTdiSEF6MnpuVXpzaGFhM3NFV2NfN05ERjh6MXZIejktbEJmV1F4YzdkbVFzMU1BWF",
+    "sources": [
+      {
+        "name": "rheinmetall",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96cFZRNTdqYU1XV2xBNEtWdFRUV18zeG9tT1JSaWplUWdhcnljTTFoenY2eE0tQnZWUFI3aHJhWTdiSEF6MnpuVXpzaGFhM3NFV2NfN05ERjh6MXZIejktbEJmV1F4YzdkbVFzMU1BWFBKWV9ZY0RZYmVLRQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "northrop-2026-11-30-005",
+    "date": "2026-11-30",
+    "companies": [
+      "northrop",
+      "rheinmetall"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Northrop Grumman Scales F-35 Production with First Rheinmetall Fuselage - Northrop Grumman",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQllhZ2tJVVh4ME42ZGJRQzJ6dllPQ3pzQy1tNDZiZUlnQ2tZOUV4angydElvam9PczhzN2EzZ2tOOThNMXpUdEF1Yy1MWlpJeFBOekI5bUJWWGs5VkV5X1p0aDZnQTNnZ3dUZ3pndX",
+    "sources": [
+      {
+        "name": "rheinmetall",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQllhZ2tJVVh4ME42ZGJRQzJ6dllPQ3pzQy1tNDZiZUlnQ2tZOUV4angydElvam9PczhzN2EzZ2tOOThNMXpUdEF1Yy1MWlpJeFBOekI5bUJWWGs5VkV5X1p0aDZnQTNnZ3dUZ3pndXlNelJ6QlVCMkVOTGtDSlR0ZWJoemVLUC1KY3pSTGNobTBaYlcwUFpPOEh2bHlDNHFOMi10elpGaXpFajJuM0c1U3VnLWkzbkFl?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rheinmetall-2026-11-30-006",
+    "date": "2026-11-30",
+    "companies": [
+      "rheinmetall"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Rheinmetall rolls out first F-35 centre fuselage assembled at new Weeze plant - FlightGlobal",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSEI5dnFvX3BiWExSWEJZQlZxNzRHb2lYbjdqSkh5d2YyaERoNzREX0pXUjhfV2R2bmZLcktLZzMyYVRvUjhPOXVjZEVVTXRwZjJxbjhkMk9DNHlZWEExMUdvamwxamZYY0tDX1pyWk",
+    "sources": [
+      {
+        "name": "rheinmetall",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSEI5dnFvX3BiWExSWEJZQlZxNzRHb2lYbjdqSkh5d2YyaERoNzREX0pXUjhfV2R2bmZLcktLZzMyYVRvUjhPOXVjZEVVTXRwZjJxbjhkMk9DNHlZWEExMUdvamwxamZYY0tDX1pyWkV5dXE0OTRGX1ZUMFV2Ym9fWkVITC1SYWpxQmhaMU5HNnBOZTQ3eXZicTFJYVVQOUYzWjhTTkthaXp3WFhIM3N0d1o3aWstZzBTcHdacDdVaHo?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rheinmetall-2026-11-30-007",
+    "date": "2026-11-30",
+    "companies": [
+      "rheinmetall"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Rheinmetall turns out first F-35A centre-fuselage - Janes Defence Intelligence",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZmZ0MDUzXzJZd0tqS3oyZDVCekYzUkFYM3RfLTN0Q2xDbEsxUzhmQldqN1BOenRZT0RDdVRsM0pWVVhMQ3o3eWVWSUF1NS0xNG9fQzI3S2FuVzYyXzZrY3NVa1hwM1FoUlZTaVQ0em",
+    "sources": [
+      {
+        "name": "rheinmetall",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZmZ0MDUzXzJZd0tqS3oyZDVCekYzUkFYM3RfLTN0Q2xDbEsxUzhmQldqN1BOenRZT0RDdVRsM0pWVVhMQ3o3eWVWSUF1NS0xNG9fQzI3S2FuVzYyXzZrY3NVa1hwM1FoUlZTaVQ0empEbmxaZ0lDSXc2WXhmb2psTndfcjhNWUI5UHNHMTFaalI5MjQzdFBPejBpSEFBOXBKWjlqamJJb3FzOEZpRmJpeEdpNXV5WktWY09BOFh5Rm8?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rheinmetall-2026-11-30-008",
+    "date": "2026-11-30",
+    "companies": [
+      "rheinmetall"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Ukraine not involved in attack on Rheinmetall facility in Kuwait – MFA - Ukrinform",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPanpYNktJWHVPMExQWjRLRC15d1BwMU9VY0RqblpCNWVaamQ1ZTRxa21iX0RwSFNiOXZuZkdRWjg1NktXeTZvb0MyeDV1M0k2NTlQNzNmcVVnRE05ajVZYnJLX3N6cmJVOUI0ZFNqWW",
+    "sources": [
+      {
+        "name": "rheinmetall",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPanpYNktJWHVPMExQWjRLRC15d1BwMU9VY0RqblpCNWVaamQ1ZTRxa21iX0RwSFNiOXZuZkdRWjg1NktXeTZvb0MyeDV1M0k2NTlQNzNmcVVnRE05ajVZYnJLX3N6cmJVOUI0ZFNqWWJSc0V5b3ZjNGhBSHlabEJnOGxIYXNoa3FYbjJqMDRTbTN2VUxQbUU1aVdNVXg4VW5sWk5sa1FjZ2ZGT0RiS0lHdExxVlkzRzkxOXh0SURkSErSAcYBQVVfeXFMTlQyN0tQR1k4aUFOTkNvb0ZrMXJIRFJwSm4taU1tUzFMckVLNXZodXFvN3YwcVpqODFRbDZ2NDItTkJqaHp5aVRWRnZjUWxpeTVlTUpQdXhZZ1RoU3lyV0x5aF9KX2ptTFdnZGR4TFFlNFlUOHk5WF9GWDJYVmZVX3V5OUc2eThCQVE3TE1pdTlZdE95OG9pVDRsNkh5ZUpGRW5fSmMyUWdxV2NtSkxGLUFFbVdwUW56Y2E0Nm4wc0otb0Z3N3R3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hanwha_aero-2026-11-30-009",
+    "date": "2026-11-30",
+    "companies": [
+      "hanwha_aero"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Hanwha Aerospace Targets Brazil’s Land Defense Market - The Defense Post",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBuYjVYeVVuazd5bEo3LVBzZ2dHNVhTTGVQcUpkd1o4bC1naWY4MmppQTNIcjRqR0k2NWItNXBMZ01GWVhPYW4zX2FPT0lyR3QzX3ZEMXZlWEI0YWZnQmxreTZyRDhVMWlXS0pGMG9BVX",
+    "sources": [
+      {
+        "name": "hanwha_aero",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBuYjVYeVVuazd5bEo3LVBzZ2dHNVhTTGVQcUpkd1o4bC1naWY4MmppQTNIcjRqR0k2NWItNXBMZ01GWVhPYW4zX2FPT0lyR3QzX3ZEMXZlWEI0YWZnQmxreTZyRDhVMWlXS0pGMG9BVXZxR2lfTVRxR0pCd9IBgAFBVV95cUxQekpPVFIwMXBBamMzQUFWaTl1X1FBTkZPQUdCZWd4ZVMyZlpyWmNINWl4WXNCUk9aOGZNY1dLU216S2IwUFE4QmZvWHo3b1BlNWFROF92dkNXVV9ETkgxTDhoR3BlZHB0OFUwQktiNHFXdGRTbllPU29oNmlDQW13SA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hanwha_aero-2026-11-30-010",
+    "date": "2026-11-30",
+    "companies": [
+      "hanwha_aero"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "DAPA Signs KRW 170 Billion Contract With Hanwha Aerospace for Ballistic Correction Fuze - THE ELEC, Korea Electronics Industry Media",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4OHFFdEpCVXJOM2pSaW1KQU1aZzBLRS1HdGVIUGZCSUhIM2ZpYUlXbUI3dlBnQmVnWVlieTdRTElNUGtNNk1nVkFYWTNhUmdfN25fenlSeUxLcWZtX2RjRFQzNFljc1U?oc=5\" targ",
+    "sources": [
+      {
+        "name": "hanwha_aero",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4OHFFdEpCVXJOM2pSaW1KQU1aZzBLRS1HdGVIUGZCSUhIM2ZpYUlXbUI3dlBnQmVnWVlieTdRTElNUGtNNk1nVkFYWTNhUmdfN25fenlSeUxLcWZtX2RjRFQzNFljc1U?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hanwha_aero-2026-11-30-011",
+    "date": "2026-11-30",
+    "companies": [
+      "hanwha_aero"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Hanwha Aerospace partners with Brazilian company Modirum Gespi - Defensehere",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPeERTcE5hTmR2SUVvY2hhNXJmZ3J6VlVEempqYVd5S3M4cTBrazB3d3g3cDhBX0VvY19FSnNOQmlwU2VDQUU0T2M2SjNGT0xJdy13TGd2VHF0OVNlaUh2SEZNQWU4eENiVzBkQ2JTdT",
+    "sources": [
+      {
+        "name": "hanwha_aero",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeERTcE5hTmR2SUVvY2hhNXJmZ3J6VlVEempqYVd5S3M4cTBrazB3d3g3cDhBX0VvY19FSnNOQmlwU2VDQUU0T2M2SjNGT0xJdy13TGd2VHF0OVNlaUh2SEZNQWU4eENiVzBkQ2JTdTVxdFZoOEc2QUI2UkpqNWpBZ0t6dmcxSU9wekFPUmNNVGZZTUVf?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hanwha_aero-2026-11-30-012",
+    "date": "2026-11-30",
+    "companies": [
+      "hanwha_aero"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Hyundai Motor Securities Adjusts Hanwha Aerospace's Price Target to 990,000 Won - www.marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPOERzd2w1OERsb2FUeldQWW56Z2cxeExmcGRSVklEWFd5WkRBME40SE9fb2dxYXEwd2l4QVVucWU3TGJpY3NFVXBJaVpjbU9IdmU2aUgxZXl6Z0NzZHJ6b1lDWUdlNkx0dVZQVHpxNk",
+    "sources": [
+      {
+        "name": "hanwha_aero",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOERzd2w1OERsb2FUeldQWW56Z2cxeExmcGRSVklEWFd5WkRBME40SE9fb2dxYXEwd2l4QVVucWU3TGJpY3NFVXBJaVpjbU9IdmU2aUgxZXl6Z0NzZHJ6b1lDWUdlNkx0dVZQVHpxNkFPRjd0b3lEVkVKemMtMzdGOXZjNlBrZm1sOFhDdXYyYlkzTXJheWh1WEZqTS16Wjc5RFpyM2t6SERaQ3dmRW1yVWtLdktWcEFzTklJQTdvYWt1X1pWR1AyZWFoa1g?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-013",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Korean Hanwha, DAPA to Develop GPS-Guided Fuze for K9 Artillery Gun - Defense Mirror",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNMVZtek9zZXVBWU15ZWU0SmpqWFhUTk1UelpMZ1RXOVFZc2IwajFWN1BlMjJfQkxxSDRmM1FmdVNLQXlnZkxuTXBkTHYyejAyMXdYeWNscUVsYUNMMkdxaldyLXRvT2w5T0hHY04wNF",
+    "sources": [
+      {
+        "name": "hanwha_aero",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMVZtek9zZXVBWU15ZWU0SmpqWFhUTk1UelpMZ1RXOVFZc2IwajFWN1BlMjJfQkxxSDRmM1FmdVNLQXlnZkxuTXBkTHYyejAyMXdYeWNscUVsYUNMMkdxaldyLXRvT2w5T0hHY04wNFhuc3l5NlQzRUtvcGNLX0IzdXlxeDRMZmhOanZxbXNXMU9KQ2dRVkc3REF0bnh2VjBIaHhHdU9Zbw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hanwha_aero-2026-11-30-014",
+    "date": "2026-11-30",
+    "companies": [
+      "hanwha_aero"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Hanwha Aerospace to develop guidance system for more accurate K9 shells - Chosunbiz",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPeHU4RDY3YU8yMXhlOHF4LXIyeU1PUXFXelRPejhOajllZUMzR2dsbWIwaEVLUWhsWVhZTGRQVDVzVzVFc2pReXB4UkFNWHJBVmNESWEzMVBpS2dxRjRCMm5NRTYtRVFsSnB5cTBHTU",
+    "sources": [
+      {
+        "name": "hanwha_aero",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeHU4RDY3YU8yMXhlOHF4LXIyeU1PUXFXelRPejhOajllZUMzR2dsbWIwaEVLUWhsWVhZTGRQVDVzVzVFc2pReXB4UkFNWHJBVmNESWEzMVBpS2dxRjRCMm5NRTYtRVFsSnB5cTBHTUhKVXN2RDNtNWJKYXN4OVFwUTRn0gGWAUFVX3lxTE9iX2FCZmt6M3NlbW4wd2xSaWhkWVlPYjdUemhrdFJGQUxtWktrY2xKdHpROVJjM3RIWjJMSW1xTnY4UUM4QlJSYU9DSFhUSnE0RVJtdnhuTUVkbktaajNsWUUyY1dGTmFtRTBqNEF3ZmVEckhzSVpyT0RwRHl4aWJ4S01xUEJoWDUzejdaRllWeGUtQmZNQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-015",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Arms agency to develop advanced fuze for artillery shells - Yonhap News Agency",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE50WnVHeVpCdWJMS28tZDNITWRHUTFTc2lKVGlRUWVaaXJWZ0ZuZEo5cHNLeWhmdUFLSTItM2h5ZTJQSHlzVEwzRDcwU2x2eEFtUHZUM0t0dzFWZw?oc=5\" target=\"_blank\">Arms ",
+    "sources": [
+      {
+        "name": "hanwha_aero",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50WnVHeVpCdWJMS28tZDNITWRHUTFTc2lKVGlRUWVaaXJWZ0ZuZEo5cHNLeWhmdUFLSTItM2h5ZTJQSHlzVEwzRDcwU2x2eEFtUHZUM0t0dzFWZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-016",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "South Korea Taps Hanwha to Develop GPS Course-Correcting Fuze for K9 Artillery Shells - The Defense Post",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOQzY2UWJZNHNKZEMtYnluelk4UFJDNXM3Sy1MS1Bpc1VKanU2a3g1N0h2aHduREVCU0x2Uk9vT3dwVWdDUnJHRGx6OEhhRG5JWHFTMzhieXk0NjN5QkFOSDRZVjM2TnNrSFlTZXZzZ1",
+    "sources": [
+      {
+        "name": "hanwha_aero",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQzY2UWJZNHNKZEMtYnluelk4UFJDNXM3Sy1MS1Bpc1VKanU2a3g1N0h2aHduREVCU0x2Uk9vT3dwVWdDUnJHRGx6OEhhRG5JWHFTMzhieXk0NjN5QkFOSDRZVjM2TnNrSFlTZXZzZ1dYTmFSTjVFamd6YThKMVphVWpB0gGCAUFVX3lxTE5DNjZRYlk0c0pkQy1ieW56WThQUkM1czdLLUxLUGlzVUpqdTZreDU3SHZod25ERUJTTHZST29Pd3BVZ0NSckdEbHo4SGFEbklYcVMzOGJ5eTQ2M3lCQU5INFlWMzZOc2tIWVNldnNnV1hOYVJONUVqZ3phOEoxWmFVakE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "elbit-2026-11-30-017",
+    "date": "2026-11-30",
+    "companies": [
+      "elbit"
+    ],
+    "topics": [
+      "drone_warfare",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Fighting drones with drones: Elbit unveils Iron Hawk and new multilayered defense systems - Ynetnews",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oamhDVzN1LVM1RjZqQ25iMmE4YS1GOUw3YzdPaGFnbWlVUkZuOWw5UUhNeUkxNVFBdnd6SWlQRXJ5ak52S2Qwb2w3S1FoT191bW8wRFdvR2VOUzlxUUxWSEJ3?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "elbit",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oamhDVzN1LVM1RjZqQ25iMmE4YS1GOUw3YzdPaGFnbWlVUkZuOWw5UUhNeUkxNVFBdnd6SWlQRXJ5ak52S2Qwb2w3S1FoT191bW8wRFdvR2VOUzlxUUxWSEJ3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "elbit-2026-11-30-018",
+    "date": "2026-11-30",
+    "companies": [
+      "elbit"
+    ],
+    "topics": [
+      "drone_warfare",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Elbit unveils new drone interceptor and proximity ammunition in layered defense push - www.calcalistech.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CeHl1cTJaZ3hweHpZMlRnODhRaUlMbnFlMVdQMGhFMVVmdHN6VEhKeWlRTldRUXNjUFFXRFdaQ3ppQXJzSWxmSmJwd1JQTjAzRHhHMUwzeXRkZW5zNnRFbnJUSi1sakE?oc=5\" targ",
+    "sources": [
+      {
+        "name": "elbit",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CeHl1cTJaZ3hweHpZMlRnODhRaUlMbnFlMVdQMGhFMVVmdHN6VEhKeWlRTldRUXNjUFFXRFdaQ3ppQXJzSWxmSmJwd1JQTjAzRHhHMUwzeXRkZW5zNnRFbnJUSi1sakE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-019",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Israel’s Largest Weapons Manufacturer Purchases Canadian Firm - Washington Report on Middle East Affairs",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNeWFqV1d3WTBGX09vMVZkUm1oYks2ckVXWXhxRjBxcGUxSFVvZG5kVUpMUFN1SFdHcVdwa2tUQU5NZHpyRVdfYmhFMXZDM0x5anR3TUk2UE1oVGR6eXhCMXM3Wm9Zelc0N0VBVVRtVU",
+    "sources": [
+      {
+        "name": "elbit",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeWFqV1d3WTBGX09vMVZkUm1oYks2ckVXWXhxRjBxcGUxSFVvZG5kVUpMUFN1SFdHcVdwa2tUQU5NZHpyRVdfYmhFMXZDM0x5anR3TUk2UE1oVGR6eXhCMXM3Wm9Zelc0N0VBVVRtVURWMzFja3ZnaHVkeXNQRkNsblJIWmFXU2k5ZEF2SWt1MEpsQnZvTnBwX1IzVzU0NGx1QlF3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-020",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "These AI stocks have risen the most since ChatGPT’s launch four years ago - MarketWatch",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOcHNSU3hSa1M2aXhyOE1yR19TRUJPT3FzQUkxSC1DVFl6ME5MS1ZzaXNGZDBBOU5rRkNSVEx0c0V5MXp0Wl9QUGNMZ19qTHFLNlYwN2RjLWplSldhd0p5a0ZnendYeGxTWUJoTHBaM3",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcHNSU3hSa1M2aXhyOE1yR19TRUJPT3FzQUkxSC1DVFl6ME5MS1ZzaXNGZDBBOU5rRkNSVEx0c0V5MXp0Wl9QUGNMZ19qTHFLNlYwN2RjLWplSldhd0p5a0ZnendYeGxTWUJoTHBaM3VUVm1PSXF6ZHd5MUJYWHdFRTd6S0g2cDBZQnc0emFzT1J0YzVVUC1HVGoycFJxWUs4TjZzT2JFVy0zUjZVQ2NrdnE2bHhNZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2026-11-30-021",
+    "date": "2026-11-30",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Palantir: Looking Beyond The Multiples (NASDAQ:PLTR) - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxObktuRElEVS0zTzlYMnBocWRNbVlhRDNqU1Q3M1RXMVU1UXN6bk5MZVRSR2lLYTF0cm0zUW9odFJ5THN4TjdkakQzWU9IaTNRejBOelBHYlhFSC1oaGVXYnhfRVRRSDdUN2NGdFpXay",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObktuRElEVS0zTzlYMnBocWRNbVlhRDNqU1Q3M1RXMVU1UXN6bk5MZVRSR2lLYTF0cm0zUW9odFJ5THN4TjdkakQzWU9IaTNRejBOelBHYlhFSC1oaGVXYnhfRVRRSDdUN2NGdFpXay0zekFpQkhwY0xkSHVrM09sdjdxN04?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2026-11-30-022",
+    "date": "2026-11-30",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Poland picks Palantir’s Maven to power military decision-making with AI - Defense News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbWN4TWxNNzRpUFhqUHktN3VibXowMlB1Wmp4VFh3bjh5VFNwRlNUNlV3YTVLemJWN3d4WXFlamRCRTV5Tzh4UHdJcm8xVTBKMzU2NElleFRqZjRTc1ZxczhCRnhQeWhPcWNVTGt2VW",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbWN4TWxNNzRpUFhqUHktN3VibXowMlB1Wmp4VFh3bjh5VFNwRlNUNlV3YTVLemJWN3d4WXFlamRCRTV5Tzh4UHdJcm8xVTBKMzU2NElleFRqZjRTc1ZxczhCRnhQeWhPcWNVTGt2VWFlNnlJaHlxSnlvZVdhMkNNaFhRXzYwM205ZGYzSFpxQTB4TlBPOV9xdXhvYkppVDBnSDZHR0hDNWZlR2xiV3J0bDFfUG5UczcyeDljNjVvTUNpZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2026-11-30-023",
+    "date": "2026-11-30",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Palantir's Sales Multiple Has Nearly Halved This Year. Revenue, Not the Stock, Did the Work. - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOdFZaaUxyX1dhZFVEMC1DSk5BWEgwOTB4dDlsSUNEME5rLVBZMGRTNnMxZXhYb0J6Z1RwWEp2ZEdpbURhWGRxYXVTa01reWRGOHUtYmNISzhQaUJhV1RqSjhnZjVCSi1YNGJ2d3lYY0",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdFZaaUxyX1dhZFVEMC1DSk5BWEgwOTB4dDlsSUNEME5rLVBZMGRTNnMxZXhYb0J6Z1RwWEp2ZEdpbURhWGRxYXVTa01reWRGOHUtYmNISzhQaUJhV1RqSjhnZjVCSi1YNGJ2d3lYY0xaMXFNaXRQVU1Ga2JOdU9hM3RtenVWcTRSYV9nMy1KV0NQd0xVV19jcFJnc1ZZWnR5MHZBYkdR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2026-11-30-024",
+    "date": "2026-11-30",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "‘Threatened to execute’: Palantir CTO Shyam Sankar recalls father's journey from India to America - The American Bazaar",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNDBlMHJ2YTNkOUkxendVZTEtVEtBUm1DdzhWaVd6TjNaMWg0UE9xVElKVXdfT056eW5SN29SODRPOXNsNTFlOVBuWXYxMUFOdlZTekY3SlFtdHJONkNqTk5ZUmZvNmJ5TmY5R0M4bX",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNDBlMHJ2YTNkOUkxendVZTEtVEtBUm1DdzhWaVd6TjNaMWg0UE9xVElKVXdfT056eW5SN29SODRPOXNsNTFlOVBuWXYxMUFOdlZTekY3SlFtdHJONkNqTk5ZUmZvNmJ5TmY5R0M4bXVvbldzQmJGNEQ5NlJaT0VfQ2pqbzhsYkg1cnNmeXBfN3pUN2xRQ2lfc2tvTFFrbU9fcVdCRGM3RThUR1ZiN3hSVEFhLVNCNmJ5?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-025",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Weekly Recap: Revenue tops estimates and Poland defense contract win - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxONTBjWUZSRGhRa285eTEzQVprb241UHpDVXJLY2MwZU01cy1CQ0pPVXR5QlhTbHBTQWUzQkFwT2I5QzhNSDZBQld3ZkZITVVBeG5oM2dfUEszcjVNd3lwc285eDFFelFSX2VYXzg5T3",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONTBjWUZSRGhRa285eTEzQVprb241UHpDVXJLY2MwZU01cy1CQ0pPVXR5QlhTbHBTQWUzQkFwT2I5QzhNSDZBQld3ZkZITVVBeG5oM2dfUEszcjVNd3lwc285eDFFelFSX2VYXzg5T3o5Ui1sX1NneFgwakVpcWs1WGtuTDZXTk5fd0gtbE1BcWZfczdpbTM5WEtmemxvOVhhRTdCSDZzZF9CMjlnZUpzRkFfRm1laHFyYm5jbkx2R25LclMtblhVUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2026-11-30-026",
+    "date": "2026-11-30",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BigBear.ai vs. Palantir: Which Defense AI Stock Is the Safer Bet? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNcm5VbDkxLThLVDZ1amt2X1gzczgyTmxnOHpnZ3dyd1NPNmNRV04wblFjYXYtWWxUU19BY0tRUzM3bEUwRXNZbFFUU2hncmZNeFlSaHNZbDFUbWdQSWRuVVdsR2hEV3hQV0JqSk40cT",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcm5VbDkxLThLVDZ1amt2X1gzczgyTmxnOHpnZ3dyd1NPNmNRV04wblFjYXYtWWxUU19BY0tRUzM3bEUwRXNZbFFUU2hncmZNeFlSaHNZbDFUbWdQSWRuVVdsR2hEV3hQV0JqSk40cTV1dFlDbEtMUERiSHRUdmZkV041QUl2dnNBb3BqdzdoZkJDd3Z6d3VEbVpn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2026-11-30-027",
+    "date": "2026-11-30",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Palantir Stock Has 40% Upside Potential, According to Wall Street - 24/7 Wall St.",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSGN2VzdaMnNKSjgtVUFWNkM0R3VrUHF4OFFGSWFPX1VfcDhsaWU3S3I0ZS1vdlQ2OGdlYVpTQkJmdkd3R04wOUctOTZXQ1lXVjQ0cTZxaTR6SVMtcVg2Zk1YelpZZldMeWNVc1c4ZF",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSGN2VzdaMnNKSjgtVUFWNkM0R3VrUHF4OFFGSWFPX1VfcDhsaWU3S3I0ZS1vdlQ2OGdlYVpTQkJmdkd3R04wOUctOTZXQ1lXVjQ0cTZxaTR6SVMtcVg2Zk1YelpZZldMeWNVc1c4ZFd5S1hsRjUxRE9IUWNPbzloYzZnTEVTN1ExQ3NtLU5IUlRoZzllcWdtRVNhV29kZUtfcDU2UHRpc3dLa1k?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2026-11-30-028",
+    "date": "2026-11-30",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Palantir's Sales Multiple Has Nearly Halved This Year. Revenue, Not the Stock, Did the Work. - The Motley Fool",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxONkJXaG1KQWdOTWJkZWhwNjhuanhlVzBXM1ZiSURNQTlJTnNmcFFNY0dMcGlIXzZidTNPQ2VDVFU0VTRrT1YxRUxjNW9maXV0RHdKV2hBd1NXaVBfbVk2bkZMRFo0ZXgzVzhpRHBPbk",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONkJXaG1KQWdOTWJkZWhwNjhuanhlVzBXM1ZiSURNQTlJTnNmcFFNY0dMcGlIXzZidTNPQ2VDVFU0VTRrT1YxRUxjNW9maXV0RHdKV2hBd1NXaVBfbVk2bkZMRFo0ZXgzVzhpRHBPbkRfcjl3YURCU2k0bGdoM1ZhOEpxRzJsak1MQ3RKSm5lZUphWl84Wl94Yl91WGk0YUJ3Wmxkbnl0SE53UEVsVkhnYjRHbGdiWTNncWFtMHdMMWtCSUgxUThMSzNR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rheinmetall-2026-11-30-029",
+    "date": "2026-11-30",
+    "companies": [
+      "rheinmetall"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Rheinmetall finishes first F-35 mid-section at high-tech plant in rural Germany",
+    "summary": "German defense giant Rheinmetall has finished work on the first F-35A center fuselage section at its Weeze plant.",
+    "sources": [
+      {
+        "name": "defense_news",
+        "url": "https://www.defensenews.com/global/europe/2026/11/30/rheinmetall-finishes-first-f-35-mid-section-at-high-tech-plant-in-rural-germany/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-030",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Global defense bank launched as other nations given extra time to join",
+    "summary": "Nine nations met in Luxembourg on Monday and signed the founding charter for the world's first global defense bank.",
+    "sources": [
+      {
+        "name": "defense_news",
+        "url": "https://www.defensenews.com/global/europe/2026/11/30/global-defense-bank-launched-as-other-nations-given-extra-time-to-join/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2026-11-30-031",
+    "date": "2026-11-30",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Poland picks Palantir’s Maven to power military decision-making with AI",
+    "summary": "Poland has signed a contract with American technology company Palantir Technologies to secure its Maven Smart System software and support military decision-making with artificial intelligence (AI).",
+    "sources": [
+      {
+        "name": "defense_news",
+        "url": "https://www.defensenews.com/global/europe/2026/11/30/poland-picks-palantirs-maven-to-power-military-decision-making-with-ai/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-032",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ukraine doubles hits on Russian missile launchers, ramping up mid-range strikes",
+    "summary": "Ukraine’s Defense Ministry confirmed to Defense News that it has hit several Russian Iskander and S-400 systems in recent months.",
+    "sources": [
+      {
+        "name": "defense_news",
+        "url": "https://www.defensenews.com/global/europe/2026/11/30/ukraine-doubles-hits-on-russian-missile-launchers-ramping-up-mid-range-strikes/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-033",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "drone_warfare",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Italy assessing the M-346F light fighter for drone warfare",
+    "summary": "<p><a href=\"https://breakingdefense.com/2026/11/italy-assessing-the-m-346f-light-fighter-for-drone-warfare/\"><img width=\"688\" height=\"388\" src=\"https://breakingdefense.com/wp-content/uploads/sites/13/",
+    "sources": [
+      {
+        "name": "breaking_defense",
+        "url": "https://breakingdefense.com/2026/11/italy-assessing-the-m-346f-light-fighter-for-drone-warfare/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-034",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Navies shouldn’t watch the sea with their warships alone",
+    "summary": "<p><a href=\"https://breakingdefense.com/2026/11/navies-shouldnt-watch-the-sea-with-their-warships-alone/\"><img width=\"1024\" height=\"547\" src=\"https://breakingdefense.com/wp-content/uploads/sites/13/20",
+    "sources": [
+      {
+        "name": "breaking_defense",
+        "url": "https://breakingdefense.com/2026/11/navies-shouldnt-watch-the-sea-with-their-warships-alone/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-035",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "UK pumps extra $2.9B into troubled Ajax program, clears leaders of hiding safety problems",
+    "summary": "<p><a href=\"https://breakingdefense.com/2026/11/uk-pumps-extra-2-9b-into-troubled-ajax-program-clears-leaders-of-hiding-safety-problems/\"><img width=\"1024\" height=\"577\" src=\"https://breakingdefense.co",
+    "sources": [
+      {
+        "name": "breaking_defense",
+        "url": "https://breakingdefense.com/2026/11/uk-pumps-extra-2-9b-into-troubled-ajax-program-clears-leaders-of-hiding-safety-problems/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-036",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "drone_warfare",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "UAE’s EDGE Group unveils Shaheen drone interceptor",
+    "summary": "<p><a href=\"https://breakingdefense.com/2026/11/uaes-edge-group-unveils-shaheen-drone-interceptor/\"><img width=\"800\" height=\"450\" src=\"https://breakingdefense.com/wp-content/uploads/sites/13/2026/11/2",
+    "sources": [
+      {
+        "name": "breaking_defense",
+        "url": "https://breakingdefense.com/2026/11/uaes-edge-group-unveils-shaheen-drone-interceptor/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-037",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Pakistan to send troops to Saudi Arabia as Riyadh fends of Houthi attacks",
+    "summary": "<p><a href=\"https://breakingdefense.com/2026/11/pakistan-to-send-troops-to-saudi-arabia-as-riyadh-fends-of-houthi-attacks/\"><img width=\"1024\" height=\"577\" src=\"https://breakingdefense.com/wp-content/u",
+    "sources": [
+      {
+        "name": "breaking_defense",
+        "url": "https://breakingdefense.com/2026/11/pakistan-to-send-troops-to-saudi-arabia-as-riyadh-fends-of-houthi-attacks/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rheinmetall-2026-11-30-038",
+    "date": "2026-11-30",
+    "companies": [
+      "rheinmetall"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "With American Rheinmetall out of Common Tactical Truck program for now, Army mum on acquisition plan",
+    "summary": "<p><a href=\"https://breakingdefense.com/2026/11/with-american-rheinmetall-out-of-common-tactical-truck-program-for-now-army-mum-on-acquisition-plan/\"><img width=\"1024\" height=\"577\" src=\"https://breaki",
+    "sources": [
+      {
+        "name": "breaking_defense",
+        "url": "https://breakingdefense.com/2026/11/with-american-rheinmetall-out-of-common-tactical-truck-program-for-now-army-mum-on-acquisition-plan/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-039",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "New regional alliances are forming, and how the GCC can expand its local industry",
+    "summary": "<p><a href=\"https://breakingdefense.com/2026/11/new-regional-alliances-are-forming-and-how-the-gcc-can-expand-its-local-industry/\"><img width=\"1024\" height=\"576\" src=\"https://breakingdefense.com/wp-co",
+    "sources": [
+      {
+        "name": "breaking_defense",
+        "url": "https://breakingdefense.com/2026/11/new-regional-alliances-are-forming-and-how-the-gcc-can-expand-its-local-industry/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "saab-2026-11-30-040",
+    "date": "2026-11-30",
+    "companies": [
+      "saab"
+    ],
+    "topics": [
+      "drone_warfare",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ukraine Shows One Of Its Most Prized Weapons For The First Time",
+    "summary": "<p>Equipped with Erieye radar, the Saab 340 is a big force multiplier when it comes to shooting down Russia's notorious long-range drones and cruise missiles.</p>\n<p>The post <a href=\"https://www.twz.",
+    "sources": [
+      {
+        "name": "the_war_zone",
+        "url": "https://www.twz.com/air/ukraine-shows-one-of-its-most-prized-weapons-for-the-first-time",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "rheinmetall-2026-11-29-001",
     "date": "2026-11-29",
     "companies": [
@@ -92,6 +880,45 @@
       {
         "name": "palantir",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZTJ6clBDVnZUR3g0d0F1VmFfRUJfVzN6OHN5Q0JhWjNlNmZpRDhEdU95dmtSVVEzTEVmRWt5SXhrS1J1V21KbEYwRWxLOHplSHRxMllYaF9rcHo3b1prbFZsU1BsSEMwWXpSSW5ObGFKY19QbGt4VE0tVExwbDJDZ1A0U3VXQXhUNU5OLVFVZkFGUzkxVDZrWTNoM01jVVdJU3UtVjJqOE9WWU0?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rtx-2026-11-29-006",
+    "date": "2026-11-29",
+    "companies": [
+      "rtx"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "RTX Corporation (RTX) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNdVVTbUJPanZvN1Q2TmR4TWxqclJoZUxfR2tSZEd5VXYzWXlPeU41ckZtM2ZadGZfX0pkc0hnLV9oRDNDQmxGYzROYTJEMDdyNXBlQlEwX19VbmZYREliUTBZSEd2MUpNNTc5SmtDZl",
+    "sources": [
+      {
+        "name": "rtx",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdVVTbUJPanZvN1Q2TmR4TWxqclJoZUxfR2tSZEd5VXYzWXlPeU41ckZtM2ZadGZfX0pkc0hnLV9oRDNDQmxGYzROYTJEMDdyNXBlQlEwX19VbmZYREliUTBZSEd2MUpNNTc5SmtDZlRxV05VTVJ5OC1XYkNXLWdabjk1eFhZZWcxQjdIZmFRYUY?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-29-007",
+    "date": "2026-11-29",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "China’s military suffers from ‘peace disease’ despite massive spending on weapons, think tank says - Fortune",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQM2RzLVQ2ZHUzeDBZQTRxcFlBaGlIaFN1dzlPNUgwWEhRVXk1Uk9MWUZRUGNpOElVLWFpeEk5eElKZnVScVNBUXYyWTVYQWp5MVVGU1czb09pYmg4VXhNa2FYbWRuMFRxY2p3WHB2Zk",
+    "sources": [
+      {
+        "name": "google_defense_budget",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQM2RzLVQ2ZHUzeDBZQTRxcFlBaGlIaFN1dzlPNUgwWEhRVXk1Uk9MWUZRUGNpOElVLWFpeEk5eElKZnVScVNBUXYyWTVYQWp5MVVGU1czb09pYmg4VXhNa2FYbWRuMFRxY2p3WHB2ZkNsRHlhT3BDQnYzdHdkU2dXZnRrT0N2UVMwQjV5RFgwNVJMWHRQeVJxbE9kcFZJdGwwMVVHVzZ2aWRIVnZkZ0U1UGxRaHpaOFhjZUt4d2M0NA?oc=5",
         "type": "rss"
       }
     ]
@@ -491,6 +1318,26 @@
       {
         "name": "the_war_zone",
         "url": "https://www.twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "l3harris-2026-11-28-021",
+    "date": "2026-11-28",
+    "companies": [
+      "l3harris"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "L3Harris Technologies, Inc. (LHX.MX) Seasonal returns chart - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tYlZJak5SUW93QkZHYXl3ZDBDUGQ1NExpYlh6SndtQTRNYlJmZHZOSUw5WnZMdi1nODRERER2cGkxMHJhRTBrdWozYnI2WVM1VzNJVUViQXNTM3FmenVIYkFpTDc?oc=5\" target=\"",
+    "sources": [
+      {
+        "name": "l3harris",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tYlZJak5SUW93QkZHYXl3ZDBDUGQ1NExpYlh6SndtQTRNYlJmZHZOSUw5WnZMdi1nODRERER2cGkxMHJhRTBrdWozYnI2WVM1VzNJVUViQXNTM3FmenVIYkFpTDc?oc=5",
         "type": "rss"
       }
     ]
@@ -1474,6 +2321,67 @@
     ]
   },
   {
+    "id": "l3harris-2026-11-27-051",
+    "date": "2026-11-27",
+    "companies": [
+      "l3harris"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Should Early Debt Repayment Require Action From L3Harris Technologies (LHX) Investors? - Webull",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BbFJOUzZEWDBfOXlKMEYxMldjT25ac1lBQVM4aUxXNEdSVEpOT2ljTm1nblVOdVNtX2ZMMzQ2ZExCNF91eXlvSjcwTG5CVWNFdnpRWXh0Ujc?oc=5\" target=\"_blank\">Should E",
+    "sources": [
+      {
+        "name": "l3harris",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BbFJOUzZEWDBfOXlKMEYxMldjT25ac1lBQVM4aUxXNEdSVEpOT2ljTm1nblVOdVNtX2ZMMzQ2ZExCNF91eXlvSjcwTG5CVWNFdnpRWXh0Ujc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "l3harris-2026-11-27-052",
+    "date": "2026-11-27",
+    "companies": [
+      "l3harris"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "L3Harris Technologies Inc (HRS.DU) Seasonal returns chart - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrbHBkaXoxMVRmMmFyWmhFX05HbHVkZXhlN1BwV2FFQW4xQkJDN3N3RnFXWThiUE5OQ2VmNl9XeURRWGZkSEJuM1BSdmRQS1VnYllldktTSG12LW1QYmx5bGhTWW0?oc=5\" target=\"",
+    "sources": [
+      {
+        "name": "l3harris",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrbHBkaXoxMVRmMmFyWmhFX05HbHVkZXhlN1BwV2FFQW4xQkJDN3N3RnFXWThiUE5OQ2VmNl9XeURRWGZkSEJuM1BSdmRQS1VnYllldktTSG12LW1QYmx5bGhTWW0?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2026-11-27-053",
+    "date": "2026-11-27",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Poland Signs $300 Million Palantir Deal to Use AI for Defense - Bloomberg",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPNHNjNXhjcl81Z3N5aTFkZV9HcXgtcEZkclJXUXRoNE0tSFNEWjJ6TXFEVnFWWExOTDExUURUajlPUmxGN2dNeWlYVnBRcFVTSE0wYUxzWlg5S040alZSZ3dqOXlETDR0dG96VDljQn",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNHNjNXhjcl81Z3N5aTFkZV9HcXgtcEZkclJXUXRoNE0tSFNEWjJ6TXFEVnFWWExOTDExUURUajlPUmxGN2dNeWlYVnBRcFVTSE0wYUxzWlg5S040alZSZ3dqOXlETDR0dG96VDljQndPWGNEXzUtS1Q2SHgzRklwbXEwN2dSQm9mY1NoYldyVWgxUTUyYlpfSno3YzN4T0RhWkFvR29yU1dsQjVUTWRrNw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "rtx-2026-11-26-001",
     "date": "2026-11-26",
     "companies": [
@@ -2177,6 +3085,45 @@
       {
         "name": "rheinmetall",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rX2NWR3BRZlljdVpJRHlHdXJSUmNBQ1NPOGxhMFlVN2JNazgxX1BYcDVOSlVUNjhtQXBNdU5DSVozd3RCY0VBRXViMDF1MWtqWThxb0ln?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rtx-2026-11-26-037",
+    "date": "2026-11-26",
+    "companies": [
+      "rtx"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "RTX vs. HEI: Which Defense Stock Has Greater Upside Potential? - The Globe and Mail",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOGR3S3p0NllpQXlPZjMxRW5XS2VGZXJ5c3gyLV8wcEVyWHJlY0hMY0ZMbi1DanlvSHAySHNQVE9BbkdSSFVVWjVZQ3phRlZTQXdfdjhXZU5IMGtqeS0wOUlHSmJaWF92Si1TRGRVMk",
+    "sources": [
+      {
+        "name": "rtx",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOGR3S3p0NllpQXlPZjMxRW5XS2VGZXJ5c3gyLV8wcEVyWHJlY0hMY0ZMbi1DanlvSHAySHNQVE9BbkdSSFVVWjVZQ3phRlZTQXdfdjhXZU5IMGtqeS0wOUlHSmJaWF92Si1TRGRVMkdHX3B1MXMtV1h1STl2UlF0eVp4UFh5ZWpaNmJwU0ZCOEQtTTBFekFsNW9nQTBTV1VnbXVackVVd0FBSGxzRTdTRkFJYU9TR09OZU1MQ2twT1kyODVJVGxabTRjVUZrMlBKWkxmQVlPWVVSRzA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-26-038",
+    "date": "2026-11-26",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Two Italians killed in attack on Kuwait site, Iran denies involvement - NBC News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNVW5Ia1VtUFl4b1FmMmh3dS1HQ1ktQ29sNHVrVG9uQnlEcGpMcVB0NUNyMmM3c1B5Q0N6czFFd1hYMFV3bU1FT0liUF9aSEZRWXdiTXVKaG9ZM0NWMXB5M3dxQTBwVEdlVTF1YURsZm",
+    "sources": [
+      {
+        "name": "rheinmetall",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVW5Ia1VtUFl4b1FmMmh3dS1HQ1ktQ29sNHVrVG9uQnlEcGpMcVB0NUNyMmM3c1B5Q0N6czFFd1hYMFV3bU1FT0liUF9aSEZRWXdiTXVKaG9ZM0NWMXB5M3dxQTBwVEdlVTF1YURsZmxBTmprTU9BbkhmWVZGSWJmTEE4YUt5Tm1JNHphVWFWdF80cVQ4R2dBUXYxeEtSUTkwZFIxa2ZIdkxEazU4ZllpVmNoWHJfQQ?oc=5",
         "type": "rss"
       }
     ]
@@ -3591,6 +4538,26 @@
     ]
   },
   {
+    "id": "hanwha_aero-2026-11-25-073",
+    "date": "2026-11-25",
+    "companies": [
+      "hanwha_aero"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Hanwha Aerospace Signs MOU With Brazilian Defense Firm - thelec.net",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5SmVLZUFlU1BUazNROHlnTkpyeDFMT2hQekZOWHluUmp3YUlFN3ozTTBvN0wtOE1WNXczSTlXamZVdXpLMmdnQU5zcm5CWVpFRG90aGo1eHl6SUtFcG5aMm5ScUs2dHM?oc=5\" targ",
+    "sources": [
+      {
+        "name": "hanwha_aero",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5SmVLZUFlU1BUazNROHlnTkpyeDFMT2hQekZOWHluUmp3YUlFN3ozTTBvN0wtOE1WNXczSTlXamZVdXpLMmdnQU5zcm5CWVpFRG90aGo1eHl6SUtFcG5aMm5ScUs2dHM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "rtx-2026-11-24-001",
     "date": "2026-11-24",
     "companies": [
@@ -4950,6 +5917,26 @@
       {
         "name": "hanwha_aero",
         "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ZUE1kV0RvUlVKNG1uTVBtQ09QWDhFa2ZtTHA4QWIzNlcxVndZWVEtbVFnZFhQOTkyR2JFWGFaY2FMRVZiZnljc0M3SzZfaHQzTU55SUdBaw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hanwha_aero-2026-11-24-072",
+    "date": "2026-11-24",
+    "companies": [
+      "hanwha_aero"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Hanwha Aerospace Builds 180MW Defense AI Data Center - thelec.net",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rNi1mTXZHaThobEx4UUtYRm5sWGh0MzZGRlNTLWpnVXY4MEV4SjNwLTM3MEx1YmZkaFUwUmVWV01GLWJlejhjbVg4SzJiUEg3djBGekNWNnJ2RmZVZUVFOVE4eFREODA?oc=5\" targ",
+    "sources": [
+      {
+        "name": "hanwha_aero",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rNi1mTXZHaThobEx4UUtYRm5sWGh0MzZGRlNTLWpnVXY4MEV4SjNwLTM3MEx1YmZkaFUwUmVWV01GLWJlejhjbVg4SzJiUEg3djBGekNWNnJ2RmZVZUVFOVE4eFREODA?oc=5",
         "type": "rss"
       }
     ]

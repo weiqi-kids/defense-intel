@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-30",
+  "total_events": 40,
+  "by_company": {
+    "rtx": {
+      "count": 1,
+      "sentiment_avg": 0.5
+    },
+    "rheinmetall": {
+      "count": 9,
+      "sentiment_avg": 0.0
+    },
+    "northrop": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "hanwha_aero": {
+      "count": 5,
+      "sentiment_avg": 0.0
+    },
+    "elbit": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "palantir": {
+      "count": 8,
+      "sentiment_avg": 0.0
+    },
+    "saab": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "earnings": {
+      "count": 20,
+      "sentiment_avg": 0.03
+    },
+    "industry_general": {
+      "count": 30,
+      "sentiment_avg": 0.02
+    },
+    "drone_warfare": {
+      "count": 5,
+      "sentiment_avg": 0.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}
