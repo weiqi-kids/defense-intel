@@ -1,0 +1,16 @@
+{
+  "total_raw": 268,
+  "dup_title": 86,
+  "no_date": 0,
+  "too_old": 58,
+  "gate1_fail": 21,
+  "gate2_fail": 20,
+  "passed": 83,
+  "gate2_samples": [
+    "Can RTX Corporation (NYSE:RTX) Maintain Its Blue-Chip Market Standing? - Kalkine Media",
+    "RTX CORPORATION : BERNSTEIN RAISES TARGET PRICE TO $231 FROM $214 - Webull",
+    "Can Kratos' New Recon Terminal Take Space Awareness to the Field? - TradingView",
+    "L3Harris attributes FAA ground stop to ‘incompatibility’ of network routers - The Hill",
+    "L3Harris says 'incompatibility' between routers led to nationwide ground stop - 13WHAM-TV"
+  ]
+}

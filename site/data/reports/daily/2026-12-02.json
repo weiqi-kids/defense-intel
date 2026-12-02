@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T05:15:34.316210Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-02-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "FAA says it has preliminary culprits for nationwide ground stop - The Washington Post",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMk5HMmgtRnAxZ3AtbEx5OUpuSnVDNmt0TllwM3RuRmZNQk5JQUtJRHFVZzd0Z3FQRy12LXlETW9jQ1R0bGdTQTYyOTBwSWhXQWhxQjlZUDRrM1ozcTBoZUVaTG45cjVEVDZIc2hleXVhLVcybjl2UUJFSGZILVJ5RTREcWV0ektrNjFMLVB6UC1LT21lbkZDZDR6VEJzeDRITnE0MC1YeU1OUzBCYlo0d096dUtPYWZRYWF4VE1CSW1NVGV1VTJZ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-02-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Pentagon official indicates US hope for greater defence spending by Japan - The Straits Times",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYXBZVTU5dE81RzJROWNmQ1hWczVVZmhFMUlRR3pYU3p5MG51VFVNUzB6LV9SQTQ2NWhsSHhMVDdHaXlxb0wxMF9GODE3Y2JtckJacHZ0NWVSUE5ELXJGQkNfNXUtbndZNGNjaG1QblJjQ3hDeHVKWExJWW1KeWplQVF6S2lxY2NoUzVhd2s3NXJXV1FRckVaQ2lIbU5yZmNmc0FNQk9pTThzcWpJdjF4UGZ1dHFadVZ6?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "hanwha_aero-2026-12-02-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hanwha Aerospace Expands Global Manufacturing Footprint to Drive Long-Term Defense Growth - Korea IT Times",
+      "companies": [
+        "hanwha_aero"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KbGdNbTY0WVM1ZHFXNDJqZFk5bTZuNDRmbGxub19zeEpMTUJIS0VndHhuWDJ3UC03azFpYzEwUEM5UWt4NHluMTZ2MGhwRWp0bXo1dmxnT2xia3dIQVh1YXlnRDU0UVRBRC1DcVF3SQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "palantir-2026-12-02-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Palantir Technologies (PLTR) Signs First Multi Year AI Deal In Pharmaceutical Manufacturing - Yahoo Finance",
+      "companies": [
+        "palantir"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWEVUVmtTbl9mUEJmMWM4X01iQVl4aTZTTC11LVhKdW1ET1pKOEZqd20yNW9qZHM4YWNiSUpHWFVibUxpd2lXX3FPclpPZmJWOFFBUmtrR2VaYzcxSnhUWkJuTDBPRnd1a3JMSmVEVmo5eGtMRm1WcTlod0VWWGh4b1ZGbVZzU09lZzNWZlBEb09ha1haMF9TQWJLclFET0t3anlDbw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-02-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Senate Democrats propose adding Iran War funding restrictions to CR",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.17,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 5,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 4,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "hanwha_aero",
+        "count": 1
+      },
+      {
+        "id": "palantir",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 3
+      },
+      {
+        "id": "earnings",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 268,
+    "dup_title": 86,
+    "too_old": 58,
+    "gate1_blocked": 21,
+    "gate2_blocked": 20,
+    "passed": 83,
+    "pass_rate": "45.6%",
+    "gate2_block_rate": "11.0%",
+    "gate2_samples": [
+      "Can RTX Corporation (NYSE:RTX) Maintain Its Blue-Chip Market Standing? - Kalkine Media",
+      "RTX CORPORATION : BERNSTEIN RAISES TARGET PRICE TO $231 FROM $214 - Webull",
+      "Can Kratos' New Recon Terminal Take Space Awareness to the Field? - TradingView",
+      "L3Harris attributes FAA ground stop to ‘incompatibility’ of network routers - The Hill",
+      "L3Harris says 'incompatibility' between routers led to nationwide ground stop - 13WHAM-TV"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 5 則事件，焦點為韓華航太、Palantir Technologies相關動態：「FAA says it has preliminary culprits for nationwide groun...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "FAA says it has preliminary culprits for nationwide ground stop - The Washing...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "Pentagon official indicates US hope for greater defence spending by Japan - T...（財報、國防航太通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
