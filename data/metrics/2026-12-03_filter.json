@@ -1,0 +1,16 @@
+{
+  "total_raw": 269,
+  "dup_title": 103,
+  "no_date": 0,
+  "too_old": 62,
+  "gate1_fail": 19,
+  "gate2_fail": 18,
+  "passed": 67,
+  "gate2_samples": [
+    "RTX widens gains to seventh straight session - TradingView",
+    "L3Harris says 'incompatibility' between routers led to nationwide ground stop - 13WHAM-TV",
+    "L3Harris attributes FAA ground stop to ‘incompatibility’ of network routers - The Hill",
+    "L3Harris Technologies: ‘Incompatibility Between Two Different Network Routers’ Caused FAA Air Ground",
+    "Duffy Says More Oversight of L3Harris Needed After FAA Outage - Bloomberg.com"
+  ]
+}

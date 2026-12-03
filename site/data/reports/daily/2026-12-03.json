@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T09:40:07.114494Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-03-014",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Trump Urges Congress Not to Cut Record $1.5 Trillion Defense Budget, Citing China's $4 Trillion Military Spending - news.sbs.co.kr",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "defense_budget",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sVUl6cjFCN2JEQzBYNmFIUUFweDJyTFVvcmJfZGhSZmVfYW1FRmNfRVdOTC1lYkZIZ1lSN0tWcUlaZURqZ1FXMDY2Y2w5c3F4TUEyaTZCbGlyT1J3eXlFbEZOQjV5WVBHQ2syX0hR?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "hanwha_aero-2026-12-03-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Hanwha Aerospace and Nammo Sign Deal to Upgrade Artillery Testing Infrastructure in Norway - defensearabia.com",
+      "companies": [
+        "hanwha_aero"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT00ydGZwbUs3aDM5amJSbXJWS000NjgzV3NqYlJRQktCLUFrYTdUUVUzMTZQYnA3S2FuXzJYVVExOEt4ZnFwbERKSFVYSk83T3VwbFJVRDlGSHVaeW83RHJycHVzTXYxdUFIUWFfeDBuMkFHT28tVm9fdnByMmR3Tk1YaURJYm96Qk8ycVJaZXgwOG1NRV9RYnhBZ0tDTnRIZnVBZjFZNVI2VjhpMUhrT2d6Q1BVNkY1Y2hzNA?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "elbit-2026-12-03-009",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Elbit Systems, AL NASR Establish Joint Defense Holding Company - Barlaman Today",
+      "companies": [
+        "elbit"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeU5OUUZUT2ttTy1RUkdRMzZtQ3N6aGlGaE5DWENVNzJxVEtSdXZCNmRiYU1pZjU1NzVsb3c4ZFZZeWFDRWZyTUV2X05NVklzdUVzUlRreXUyR2ZGZjZBcTBzdkM5S3lpRkoycVBTWlN5dlhNcmhYdVdvRWpBMjR5TmpOVlFKcUNnUktrLXJYM0RTOTk4YTQ1YzlLSVdqUFRZ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "palantir-2026-12-03-011",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Palantir Technologies (NASDAQ: PLTR) Crosses $1 Billion Operating Income Threshold As Commercial Revenue Surges - Foreign Policy Journal",
+      "companies": [
+        "palantir"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVnVzaUNlallZbEt6MF9WRlFLeXB1aUlaVEZkR0xzWlNPZ2NfcHNnX3A3U25GNFRFUmJ3YVNQdnlPSkZkUzVrbG11SkxGU2xDLXFvcXZDMkF2UTlpVWtBTUZCbmtoR2dwLXhkRUt0eEl0MUxGb29wdmdtMTdSNVZ3SVlDSEd4N19OUEFNbDk0SzVBMC1XQUhQbVBVbDhuODJmS3ozd3FqODc0ZHE0bE10Y01TcGpmY3lHZW82WU1KVWltMjRvZVZ6VHE5Vm5zLXhkX0JoOHJjVGRUV1ExaGo5XzhrRUVLU3QtQVR6Sw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-03-012",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Korea’s defense budget hits W70tr, OPCON spending jumps 32% - The Korea Herald",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "defense_budget",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TNXMwXzNTTTFiT0dZMmp0Q213VTBoWWdpVnBhSnd0dDFxaXRvVy1CaEl2UXpWZzFRNG9zN252M3AwdUF1R2J3Nlhwclg3RU1BVVZRbFFOSQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 13,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.15,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.14,
+      "sentiment_7d_avg": null
+    },
+    "defense_budget": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.2,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 16,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 14,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "hanwha_aero",
+        "count": 2
+      },
+      {
+        "id": "palantir",
+        "count": 2
+      },
+      {
+        "id": "l3harris",
+        "count": 1
+      },
+      {
+        "id": "rheinmetall",
+        "count": 1
+      },
+      {
+        "id": "elbit",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 13
+      },
+      {
+        "id": "earnings",
+        "count": 7
+      },
+      {
+        "id": "defense_budget",
+        "count": 5
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 269,
+    "dup_title": 103,
+    "too_old": 62,
+    "gate1_blocked": 19,
+    "gate2_blocked": 18,
+    "passed": 67,
+    "pass_rate": "40.4%",
+    "gate2_block_rate": "10.8%",
+    "gate2_samples": [
+      "RTX widens gains to seventh straight session - TradingView",
+      "L3Harris says 'incompatibility' between routers led to nationwide ground stop - 13WHAM-TV",
+      "L3Harris attributes FAA ground stop to ‘incompatibility’ of network routers - The Hill",
+      "L3Harris Technologies: ‘Incompatibility Between Two Different Network Routers’ Caused FAA Air Ground",
+      "Duffy Says More Oversight of L3Harris Needed After FAA Outage - Bloomberg.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 16 則事件，焦點為韓華航太、Palantir Technologies、L3Harris Technologies相關動態：「Trump Urges Congress Not to Cut Record $1.5 Trillion Defe...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Trump Urges Congress Not to Cut Record $1.5 Trillion Defense Budget, Citing C...（國防預算、財報、國防航太通用）",
+        "level": "red"
+      },
+      {
+        "text": "Hanwha Aerospace and Nammo Sign Deal to Upgrade Artillery Testing Infrastruct...（財報、國防航太通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
