@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T16:34:09.941016Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "l3harris-2026-12-04-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "US Navy taps L3Harris to surge warhead output for 1,000-mile Tomahawk cruise missile - Interesting Engineering",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeTVtQ2N2UW5IYTNrU0VTYlhXb1d5ZzFSR2R0VDR3WXF6bV9HZkFGMXNmLVBPbk42UFRxRXkwbG1fWGtrY3M3Ul9fS0o2N0E2a0p6ZDZCRlNwbEJzRVpwdENieGRvbUxfQ014d0haTVRmMGxJTXowa0ZBR3kzUm1MT2JzRkxKY19xUVgtbGRR?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "l3harris-2026-12-04-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Can Tomahawk Production Expansion Support L3Harris' Growth? - The Globe and Mail",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYm16X0V2ZUpKN2d4bkNWLXA5Wl85ZS1xZk9MUkVkckRfZnFVbEdoSmwtM3doaE5nZnVYM2lISW80amE0Qktla3RNTXZUb2JyVXlKWDVXY2NHc252QTB6ZFZ5czJybU9zcHI4VTQwLUtLT3h5dTdlQ1NsTFJzWnpzLWo4OHQ3XzdTRERucy1rUktBRXlvNnNrNUhlcTdRcGJoaTBZMlBPLWpHNUdrVW5PV1lmeFhuYTdGdUszSzM3THl5UWpVQy13UUY3Rzg1RGRpUnlDTWZKZWo?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "leonardo-2026-12-04-007",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Norway chooses Leonardo helicopters to strengthen NATO’s northern flank - Decode39",
+      "companies": [
+        "leonardo"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTjI5ZGp2Q1Fpb0dkUEpjUjFScU5UN0RnRnBFbkVKa2kwQ2RHS1JWcExNa2tDMTBGY0lnNk1hTmx3T05sblFRLXFoRjFhbXJScERKUjQtTUpTWERnaExfNTFxak52UFNoVXdxUDdXU0pWaVJGTmJpN01fS3hfWXlqSGpnVTN4V1VnM0JoSWF1dnNXWFJVMm1fNTdCejZ5MjQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "leonardo-2026-12-04-008",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Norway selects Leonardo AW101 for anti-submarine missions aboard new Type 26 frigates - Air Data News",
+      "companies": [
+        "leonardo"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOHdobjJqWVBRQ3k2Rkp0bHBDQkRDak1oaTZkalVxdVJTdzUxSnhjclllZ084UjBWX1JuWDlHVnBfSWFkdTRGR09GcVU2NkpLVm9USGluVXdDaVlveUY1THRMdVNFVG84WmM4REUyT2o5aHlxZUtDYVFKblBpZkNHOEVmdzdha01lT2d6Mmg3VnIzZFQ2V2dheEo2b0Z1U3I0cnlWY3NPbk9PNklRQ19laGJsM3R6QQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-04-015",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Hanwha and Nammo to Cooperate on Artillery Testing - Joint Forces News",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdjZSRFlucFJDZ190Zm0wRXQtNlIxSXpvMTBvSTR0dDBjZy05a2RoSHNId0l3aXQ4Z3JuaHEyQzEtZm1Yc3hMd1RXX25KZnVNVmxSNTA1U0xhQi1lN0NiQm1vN1M2alB0RkRhOEpTYy1UaXVWYzRWTDVsbzQtME9KdUFQZ3RwdllaelB0VkJEdEwzbHBYTmVEMWowUmZWb1ZWTkVZd18tM3pHMkViUFE?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 12,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.04,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 25,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.04,
+      "sentiment_7d_avg": null
+    },
+    "drone_warfare": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "defense_budget": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 37,
+    "sentiment_distribution": {
+      "positive": 6,
+      "neutral": 30,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "l3harris",
+        "count": 6
+      },
+      {
+        "id": "rheinmetall",
+        "count": 6
+      },
+      {
+        "id": "palantir",
+        "count": 5
+      },
+      {
+        "id": "leonardo",
+        "count": 2
+      },
+      {
+        "id": "hanwha_aero",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 25
+      },
+      {
+        "id": "earnings",
+        "count": 12
+      },
+      {
+        "id": "drone_warfare",
+        "count": 3
+      },
+      {
+        "id": "defense_budget",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 247,
+    "dup_title": 91,
+    "too_old": 56,
+    "gate1_blocked": 15,
+    "gate2_blocked": 18,
+    "passed": 67,
+    "pass_rate": "42.9%",
+    "gate2_block_rate": "11.5%",
+    "gate2_samples": [
+      "Duffy: L3Harris Won't Give Up Logs From FAA Ground Stop - Newser",
+      "L3Harris attributes FAA ground stop to ‘incompatibility’ of network routers - The Hill",
+      "L3Harris Technologies: ‘Incompatibility Between Two Different Network Routers’ Caused FAA Air Ground",
+      "L3Harris Technologies Needs Tougher FAA Oversight, Duffy Says - marketscreener.com",
+      "Duffy Says More Oversight of L3Harris Needed After FAA Outage - Bloomberg.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 37 則事件，焦點為L3Harris Technologies、萊茵金屬、Palantir Technologies相關動態：「US Navy taps L3Harris to surge warhead output for 1,000-m...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "US Navy taps L3Harris to surge warhead output for 1,000-mile Tomahawk cruise ...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "Can Tomahawk Production Expansion Support L3Harris' Growth? - The Globe and Mail（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

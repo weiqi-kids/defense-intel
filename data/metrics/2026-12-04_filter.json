@@ -1,0 +1,16 @@
+{
+  "total_raw": 247,
+  "dup_title": 91,
+  "no_date": 0,
+  "too_old": 56,
+  "gate1_fail": 15,
+  "gate2_fail": 18,
+  "passed": 67,
+  "gate2_samples": [
+    "Duffy: L3Harris Won't Give Up Logs From FAA Ground Stop - Newser",
+    "L3Harris attributes FAA ground stop to ‘incompatibility’ of network routers - The Hill",
+    "L3Harris Technologies: ‘Incompatibility Between Two Different Network Routers’ Caused FAA Air Ground",
+    "L3Harris Technologies Needs Tougher FAA Oversight, Duffy Says - marketscreener.com",
+    "Duffy Says More Oversight of L3Harris Needed After FAA Outage - Bloomberg.com"
+  ]
+}
