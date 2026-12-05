@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T16:44:05.286586Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "rtx-2026-12-05-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "RTX Corporation (NYSE:RTX) Lands A Major Navy Deal For Stealth Fighter Engines - Kalkine Media",
+      "companies": [
+        "rtx"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYWEyUkl0Yk90eHQyWUlnR0tRYjhvRjdKendCZHR2LWFGNTI5V2JfMkNpWUY2Nm9pbXgtT2ZEMGtJSk5oS0pzSS05dUNRRlpoM2JSWHk5NmhDUjFXSTdKQlFtYld1dFRGSllrVWdueWdKTHc5dFhOQ25YanprUnozMVVKOUs3ZzNuS2Q1aUM1RndQMmFPN3VYYUlMX210ZkltN3VpM3phdEZVVVduZ2d6SjJqcUFMTURHVjlFYVhR?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "l3harris-2026-12-05-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "L3Harris Technologies, Inc. Appoints David Zack as President of Space & Mission Systems - Nasdaq",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "arms_export",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTGZYdFpnQkNqZUtpRFdUSkV0dHBpZ0J6ZEZVMWpCQ1Ricl9xeXVrVFM4TjZ0UzZRS241aVdCSV8xT0hWOGN0TnNLS2xLdGR4NG5oZjM4UWV0c0VyMEFYakFRZFBpSVZIQU1Gckw4RUpERVdRS0IySDltZ3c3Z2t0d2hhUzh6dHFLUmE1RkdkRUdwNjJBM1lSR1FmSklCZ0F1bndHTWN5VHdvTTRWbFE?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "rheinmetall-2026-12-05-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Rheinmetall to build ATACMS missiles in Germany - The Defence Blog",
+      "companies": [
+        "rheinmetall"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GQ2kwVXQyTHM5bDlxXy1PSmZZQ2tpSzhYRy11OGx4SFJyMG9pRWtsMmZjRjRnd0Z0V2l4bldXYXc5cjFpZlNOM0tpVmtmTUloU2FFQUhEc2ZkdEw5ZzRvLVRHNUNudFZ4SU9PSk9KRFhOUGxxN01KXzhEYS1WQdIB0gJBVV95cUxPZlF6RjZKMHJBS01RdTRZR0tWS1JGSzFSN01sODk4UmlkS2pfUHJtRDBTNUJndmVlU0FmNmkyOFZVV1duVmtxcm5DX2VPTURnTncyWWdYTG9kc1VxTXZOYWhMaVE3dEJRUS1GM0tNVWN2Z0toYWtVWVkzSUVrY3FJWmg1R1A5WEZPQ0xIWEhNOHRFMzI4Yl9GR2szVTNNUVhldUZ0YUdhVGlDTmF6M05ySGZvRHV4OVU0aUs3WEdQUGRZVXYzdEpWSHlZWGx0NzNubHRWeTFYWWNsZDAzbk9Wd1NwLXZ2aU80dkVrZEplaTI4dE1vMlBJUHFBdjRnM1lhaE9JWjJDcFRiMm9RamN6eXlnZGdQa0VDMXFXZjE5Z0E3VFlZcDdveld0bE1jU2dTTWVSSS1HUm1ObzdONGRCLUtlaEplVlFMczBFWmt4UVFjQQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "rheinmetall-2026-12-05-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Rheinmetall 30mm Training Ammunition for Bundeswehr - Joint Forces News",
+      "companies": [
+        "rheinmetall"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTWxvTVIwQkpJOUhsU1piMVVjV3E2dkFZaUZUTjY1R1laaFRLVTd0NWtzdkNiMUpJQ1ZMZ2s3eDJaUDRXUFpLb0FuN1J1NjRfOFBzRmV0QWI3YWczc19UWHRlMGpTN1h3Tlp0aEk5TVZIcXotR2ItcGlGTVVyeWRHd1QwTEc3Y0ZHRE9Cc3h6aUlPMmdpTjRBWk9HYnR3UVdGbHRVeTJ6NFhMWFZUNFE?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "palantir-2026-12-05-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Palantir (NASDAQ: PLTR) Insiders Send Mixed Signals As CTO Sells And Co-Founder Buys Big - Foreign Policy Journal",
+      "companies": [
+        "palantir"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa1hqZ01JZlduOXdnOUozZVZLa2NhbkhyYi1vOFQ2VHNmbWVRWTlRcllHQWJ1TDZ6aVpSbVc3UGxMTXJXWFo4WDdLc3hzd09qTTBzcEZiZmNNYkJfRFNBVnBSZ0dFdE9VeURYY0h4TjhsY3ZhNjl6ZXVOQjk4Ym1iZHdqUzBZQVBfQzEtZ1hyNUszM0JaZmVYdkpoMGs2Y01rYUd6NjhYSjZfdGM3Z0ZpVHAxLWZrdE9xMXpkSmpFZmttQ3JtTWE5eDhWaXM3WEU?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 6,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.2,
+      "sentiment_7d_avg": null
+    },
+    "arms_export": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "drone_warfare": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 9,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 8,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "rheinmetall",
+        "count": 2
+      },
+      {
+        "id": "palantir",
+        "count": 2
+      },
+      {
+        "id": "rtx",
+        "count": 1
+      },
+      {
+        "id": "l3harris",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 6
+      },
+      {
+        "id": "industry_general",
+        "count": 5
+      },
+      {
+        "id": "arms_export",
+        "count": 1
+      },
+      {
+        "id": "drone_warfare",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 277,
+    "dup_title": 139,
+    "too_old": 64,
+    "gate1_blocked": 15,
+    "gate2_blocked": 21,
+    "passed": 38,
+    "pass_rate": "27.5%",
+    "gate2_block_rate": "15.2%",
+    "gate2_samples": [
+      "RTX widens gains to seventh straight session - TradingView",
+      "Duffy: L3Harris Won't Give Up Logs From FAA Ground Stop - Newser",
+      "L3Harris refuses to turn over logs from November ground stop issue, US says - Yahoo",
+      "LHX - L3Harris Technologies Inc Volatility & Greeks - Finviz",
+      "L3Harris Technologies: ‘Incompatibility Between Two Different Network Routers’ Caused FAA Air Ground"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 9 則事件，焦點為萊茵金屬、Palantir Technologies、RTX相關動態：「RTX Corporation (NYSE:RTX) Lands A Major Navy Deal For St...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "RTX Corporation (NYSE:RTX) Lands A Major Navy Deal For Stealth Fighter Engine...（財報、國防航太通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "L3Harris Technologies, Inc. Appoints David Zack as President of Space & Missi...（軍售、財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

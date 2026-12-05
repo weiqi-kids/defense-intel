@@ -1,0 +1,16 @@
+{
+  "total_raw": 277,
+  "dup_title": 139,
+  "no_date": 0,
+  "too_old": 64,
+  "gate1_fail": 15,
+  "gate2_fail": 21,
+  "passed": 38,
+  "gate2_samples": [
+    "RTX widens gains to seventh straight session - TradingView",
+    "Duffy: L3Harris Won't Give Up Logs From FAA Ground Stop - Newser",
+    "L3Harris refuses to turn over logs from November ground stop issue, US says - Yahoo",
+    "LHX - L3Harris Technologies Inc Volatility & Greeks - Finviz",
+    "L3Harris Technologies: ‘Incompatibility Between Two Different Network Routers’ Caused FAA Air Ground"
+  ]
+}
