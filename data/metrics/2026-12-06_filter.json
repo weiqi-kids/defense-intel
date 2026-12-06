@@ -1,0 +1,16 @@
+{
+  "total_raw": 276,
+  "dup_title": 136,
+  "no_date": 0,
+  "too_old": 61,
+  "gate1_fail": 14,
+  "gate2_fail": 21,
+  "passed": 44,
+  "gate2_samples": [
+    "RTX widens gains to seventh straight session - TradingView",
+    "RTX Corporation (RTX.SW) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "RTX Corporation (RTX.SW) stock historical prices and data - Yahoo Finance Singapore",
+    "L3Harris Technologies: ‘Incompatibility Between Two Different Network Routers’ Caused FAA Air Ground",
+    "L3Harris Technologies Needs Tougher FAA Oversight, Duffy Says - marketscreener.com"
+  ]
+}
