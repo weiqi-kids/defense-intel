@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T19:57:07.053043Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "lockheed-2026-12-08-004",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "L3Harris Secures $544M Lockheed Martin Contract For Viper Shield Electronic Warfare Systems — A Look At The Key Takeaways - Yahoo Finance",
+      "companies": [
+        "lockheed",
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON1hWblhhQ3I2QlU2cG5mZnJtMDdfLUNYa21GTjZjS2l1VENVZ2JKZ296TmdjUWZxY1gwclNsNkIwN2lObXdRbnp3SVRrSFVVRGNkQUpWZzlmeGE2ejBlWUl2Xy0zd2JkTFlsMVJsOGZQdkRYZXRvdEwtdmhHdmxBOGt1dEJrbkI2RWh0T1BoS3B1TU55RmlFUFBaLUxJcGlzQmJqMA?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "rtx-2026-12-08-001",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "RTX Outperforms Industry in the Past Month: Should You Buy? - Zacks Investment Research",
+      "companies": [
+        "rtx"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTTVndXcwaVozWkYxYUVZZFVhcTRBcXdmZEdDUTM5Y0JndjM4dndLMlNCZGdfNWdNLWY1MFFENVMzclI2OXFubkFlTHVfZTdZNGhqYjdnNlpTUDF1d1Y4ZUFxWlduMENpYkVJMWVPRm1hUm5ZRWE1ZExLU1VIMEdaTU1qSW8zNXhqOUZDNllfeE42b2xXcnVHQ1M3TkpYMTA?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "rtx-2026-12-08-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "The Zacks Analyst Blog Highlights CrowdStrike, Total Energies and RTX - Nasdaq",
+      "companies": [
+        "rtx"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcVlKSV9zUFhCV2JjNW9TbVFyNExsX0taaWtQRjRTOEhEdHY1LW5sQXhPTlJZaHBVLU9VbFJNTWJFMUt5TUdvd2RlMjdIVzBnQjd2d2t0Q3o1djFUcDVpbW5kXzZpV0libV9veVpSdXloUFR6RGlRakJnVDBqQ0VhaWhZZFNidmRLZkt1eXdpaVpmNThwTl93VXB6UmY?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "l3harris-2026-12-08-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "L3Harris wins US Army contract for counter-drone sensors - Army Technology",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drone_warfare",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSXNrc0o1cEVKSU9VQ3pIWjU2QTAzcjE2cGw3SUp5LUFaNFgwbF90TjVpVVQ4djh6cENmMmJMclppeENqV3BIdHJaMGN6cWNlbThXSVJjeVdWRjlVWV9vYndWZXllUTgyTXlkWUM1dlpfbnpiQW9jSkp1UEVaRWxRcVJ3?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "l3harris-2026-12-08-008",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "L3Harris says it won $544 million contract for F-16 Viper Shield electronic warfare systems - Defence Industry Europe",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ3BlSWpUYXl0c3BiWEVSTl9WbGVZNzFzSW43RDAwYkhhUXhQZFltUXYwdk9yQzQtTl9vdzVNeF9CMXhCUjl0NFNzOGh3VjlocllJby1mX1d4eGVhUXpRTHVUbDVXS2JxdHVCamVpaU5SWnVQdks2WGN5QkU0M0pwanJtcG9wWVFMaVNUdl9VbXg3TW5HT0ZsZDNHN1cycHJDT29nNVY5UU9jRzF4RGppZUs2ODZOc254al9V?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 25,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.04,
+      "sentiment_7d_avg": null
+    },
+    "drone_warfare": {
+      "today": 6,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 41,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.05,
+      "sentiment_7d_avg": null
+    },
+    "missile_defense": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "defense_budget": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 65,
+    "sentiment_distribution": {
+      "positive": 4,
+      "neutral": 61,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "elbit",
+        "count": 13
+      },
+      {
+        "id": "l3harris",
+        "count": 8
+      },
+      {
+        "id": "hanwha_aero",
+        "count": 8
+      },
+      {
+        "id": "rheinmetall",
+        "count": 4
+      },
+      {
+        "id": "palantir",
+        "count": 4
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 41
+      },
+      {
+        "id": "earnings",
+        "count": 25
+      },
+      {
+        "id": "drone_warfare",
+        "count": 6
+      },
+      {
+        "id": "missile_defense",
+        "count": 2
+      },
+      {
+        "id": "defense_budget",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 277,
+    "dup_title": 75,
+    "too_old": 62,
+    "gate1_blocked": 15,
+    "gate2_blocked": 21,
+    "passed": 104,
+    "pass_rate": "51.5%",
+    "gate2_block_rate": "10.4%",
+    "gate2_samples": [
+      "RTX Outperforms Industry in the Past Month: Should You Buy? - TradingView",
+      "RTX Corporation (RTX.MX) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "RTX Corporation (RTX.SW) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "RTX Corporation (RTX.SW) stock historical prices and data - Yahoo Finance Singapore",
+      "Dave Zack Named L3Harris Space & Mission Systems President - GovCon Wire"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 65 則事件，焦點為艾爾比特、L3Harris Technologies、韓華航太相關動態：「L3Harris Secures $544M Lockheed Martin Contract For Viper...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "L3Harris Secures $544M Lockheed Martin Contract For Viper Shield Electronic W...（財報）",
+        "level": "red"
+      },
+      {
+        "text": "RTX Outperforms Industry in the Past Month: Should You Buy? - Zacks Investmen...（財報）",
+        "level": "red"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

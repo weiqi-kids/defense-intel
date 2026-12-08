@@ -1,0 +1,16 @@
+{
+  "total_raw": 277,
+  "dup_title": 75,
+  "no_date": 0,
+  "too_old": 62,
+  "gate1_fail": 15,
+  "gate2_fail": 21,
+  "passed": 104,
+  "gate2_samples": [
+    "RTX Outperforms Industry in the Past Month: Should You Buy? - TradingView",
+    "RTX Corporation (RTX.MX) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "RTX Corporation (RTX.SW) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "RTX Corporation (RTX.SW) stock historical prices and data - Yahoo Finance Singapore",
+    "Dave Zack Named L3Harris Space & Mission Systems President - GovCon Wire"
+  ]
+}
