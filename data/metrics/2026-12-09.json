@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-09",
+  "total_events": 59,
+  "by_company": {
+    "l3harris": {
+      "count": 9,
+      "sentiment_avg": 0.06
+    },
+    "rheinmetall": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "aidc": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "hanwha_aero": {
+      "count": 12,
+      "sentiment_avg": 0.0
+    },
+    "elbit": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    },
+    "palantir": {
+      "count": 4,
+      "sentiment_avg": 0.38
+    },
+    "lockheed": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "drone_warfare": {
+      "count": 11,
+      "sentiment_avg": 0.0
+    },
+    "industry_general": {
+      "count": 43,
+      "sentiment_avg": 0.02
+    },
+    "earnings": {
+      "count": 23,
+      "sentiment_avg": 0.09
+    },
+    "missile_defense": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "defense_budget": {
+      "count": 2,
+      "sentiment_avg": 0.25
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}

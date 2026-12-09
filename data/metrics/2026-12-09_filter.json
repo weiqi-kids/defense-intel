@@ -1,0 +1,16 @@
+{
+  "total_raw": 278,
+  "dup_title": 103,
+  "no_date": 0,
+  "too_old": 61,
+  "gate1_fail": 19,
+  "gate2_fail": 22,
+  "passed": 73,
+  "gate2_samples": [
+    "RTX Outperforms Industry in the Past Month: Should You Buy? - Nasdaq",
+    "US lawmakers propose $12.5B to overhaul aging FAA systems (RTX:NYSE) - Seeking Alpha",
+    "RTX Corporation (RTX.MX) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "RTX Corporation (RTX.SW) stock historical prices and data - Yahoo Finance Singapore",
+    "Dave Zack Named L3Harris Space & Mission Systems President - GovCon Wire"
+  ]
+}
