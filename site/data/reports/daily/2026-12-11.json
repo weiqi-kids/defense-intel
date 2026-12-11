@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T00:56:04.373495Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "palantir-2026-12-11-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Cost of Palantir’s NHS data contract triples to £570m - The Guardian",
+      "companies": [
+        "palantir"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVFdBa3Fuc1FtVGNfWXRXX0otQkFaODl3bXBSWjVlWDVnUGVPUlJibUd0OFNaMlFTcVNpTkxPWmQxXzRwUDJkNEhGakhpVk1ESmFZamNxQ3MxaWdJeEJiUnlNTk9PeWltcHFOdzRETzFQZXJ0cy1KT29ybEZEbEJIQVlVOFVsTFo5cmxIUm1HdElINUJHRUh3WEd4Zw?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "palantir-2026-12-11-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Palantir’s Alex Karp Is Betting Against a Winner-Take-All AI Industry - 24/7 Wall St.",
+      "companies": [
+        "palantir"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQV2dHUUlOQ2JrMnNqZ3FDMUNxa3NUTDhnbmFsT0VPMTdBNW5aQm5wSnFEeElYQXRDaEFJTTIzM2FYNGJkX1BaQ21sdF9PanlaVmt6c29YOGxGbml2NS0xVEdHSS1keUkwNDJZc0tNWHJ4NWRWRVZ3OHJJbzV1d2ZzeXY1bTdGRVRvcGk4R2lDUWtPdGMxaFVUSWFVakpKVnZSLVN2UGtWM0Q3VEJJcVYyclVR?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "bae-2026-12-11-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "BAE wins 10-year, £3.85 billion contract to sustain UK’s Typhoon fleet",
+      "companies": [
+        "bae"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.defensenews.com/global/europe/2026/12/10/bae-wins-10-year-3-85-billion-contract-to-sustain-uks-typhoon-fleet/"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 3,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 3,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "palantir",
+        "count": 2
+      },
+      {
+        "id": "bae",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 2
+      },
+      {
+        "id": "industry_general",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 278,
+    "dup_title": 108,
+    "too_old": 63,
+    "gate1_blocked": 12,
+    "gate2_blocked": 18,
+    "passed": 77,
+    "pass_rate": "45.3%",
+    "gate2_block_rate": "10.6%",
+    "gate2_samples": [
+      "RTX Outperforms Industry in the Past Month: Should You Buy? - TradingView",
+      "RTX Corporation (RTX.MX) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "L3Harris Technologies (LHX) Stock Chart & Technical Analysis - StockTitan",
+      "Karman Gets $300 Million to Make Solid Rocket Motor Nozzles for L3Harris Missiles - Industrial Equip",
+      "Norway Picks Leonardo AW101 For Ship-Based Anti-Sub Warfare Duty - Aviation Week"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 3 則事件，焦點為Palantir Technologies、英國航太相關動態：「Cost of Palantir’s NHS data contract triples to £570m - T...」。主要關注主題為財報、國防航太通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Cost of Palantir’s NHS data contract triples to £570m - The Guardian（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "Palantir’s Alex Karp Is Betting Against a Winner-Take-All AI Industry - 24/7 ...（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

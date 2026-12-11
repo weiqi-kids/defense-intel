@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-11",
+  "total_events": 3,
+  "by_company": {
+    "palantir": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "bae": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "earnings": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "industry_general": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}

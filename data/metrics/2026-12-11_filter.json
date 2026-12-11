@@ -1,0 +1,16 @@
+{
+  "total_raw": 278,
+  "dup_title": 108,
+  "no_date": 0,
+  "too_old": 63,
+  "gate1_fail": 12,
+  "gate2_fail": 18,
+  "passed": 77,
+  "gate2_samples": [
+    "RTX Outperforms Industry in the Past Month: Should You Buy? - TradingView",
+    "RTX Corporation (RTX.MX) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "L3Harris Technologies (LHX) Stock Chart & Technical Analysis - StockTitan",
+    "Karman Gets $300 Million to Make Solid Rocket Motor Nozzles for L3Harris Missiles - Industrial Equip",
+    "Norway Picks Leonardo AW101 For Ship-Based Anti-Sub Warfare Duty - Aviation Week"
+  ]
+}
