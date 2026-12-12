@@ -1,8 +1,42 @@
 {
   "date": "2026-12-12",
-  "total_events": 0,
-  "by_company": {},
-  "by_topic": {},
+  "total_events": 11,
+  "by_company": {
+    "l3harris": {
+      "count": 2,
+      "sentiment_avg": -0.25
+    },
+    "rheinmetall": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "elbit": {
+      "count": 3,
+      "sentiment_avg": 0.33
+    },
+    "palantir": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "earnings": {
+      "count": 5,
+      "sentiment_avg": 0.0
+    },
+    "industry_general": {
+      "count": 6,
+      "sentiment_avg": 0.17
+    },
+    "arms_export": {
+      "count": 1,
+      "sentiment_avg": 1.0
+    },
+    "defense_budget": {
+      "count": 1,
+      "sentiment_avg": 1.0
+    }
+  },
   "baselines_used": {
     "companies": {},
     "topics": {}

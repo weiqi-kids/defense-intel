@@ -1,29 +1,228 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T01:01:37.548632Z",
-  "top_events": [],
+  "generated_at": "2026-12-12T23:34:14.722360Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "l3harris-2026-12-12-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "L3Harris Technologies (LHX) Secures $300 Million Missile Supply Agreement - Yahoo Finance",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMld3MlFOc3lSYVlLMFR0V3BOQkRZQjA5dDlhQU51Ulo4X0hvNFR2Y0g1VnVfME8wM1FsbDRoMW90bEw3UTFEc3ZBTFJmLVVFeXV5aWYyY3p2RkwwMGVBbHc5TDlzMGdaZXUtbFJrRmZVc3lfanpHS0Q2ZFFXRlJRTXM3dWpsTE1NNmdxQTl6SmJjWGJBQkRlblF1S2pXYllmVHBQeA?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "rheinmetall-2026-12-12-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Rheinmetall unveils new air defence missile vehicle for the first time - Asia Pacific Defence Reporter",
+      "companies": [
+        "rheinmetall"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ0tWMk5SR0JVUG1uZ1UyR3JOT2hqZTNWckNuT1FtTDFDSElaMU5DTW9IXy1Fa1BGTERlVFd0R2F0eE9hajl6MEVSQl9wRGcxdGF3aFJxdmE3YzdkOGF3aXMtbUJvdEFnX0FYV1poSGhJUW84dzdZWHhMQkNIZUsyZ19tbkIycUdFdDVnc01KRURsQ2t3RmJoVFRrT3h5bXh4YmdaSExzbEVkOE9iMVptMmwzQVFQQQ?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "elbit-2026-12-12-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Germany prepares €7 billion deal with Israeli defense company Elbit Systems — Jerusalem Post - UA.NEWS",
+      "companies": [
+        "elbit"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMldFWl9EczQ5cW1WdWNnaU04VTlrbkFRRDNSTzhGWTNnZkRZWEtPd055QnJCaWhUdHZhMFhMbUx2UENKZHVQcm1yMGdlYmZMQ2tielEtTTdjZXkxVUowSXBVT1VQc3Z6NVlmeEtyNlZWVEdHVEpFd0ludmYyVEZBNnBXSExsUmpRWGJSUVRkQ3NfMnVpcHVVcmZHd2ZwWm54WmlDb3FmcU5mRFozaDZZNTdTNXpEWmRZa21XamdaOWhiSktiVkthMGNnejAwWG9DbVR5Wg?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "palantir-2026-12-12-007",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Palantir Just Crossed A Historical Moment (NASDAQ:PLTR) - Seeking Alpha",
+      "companies": [
+        "palantir"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVFRyYnJyRno3RnhVMFBwS2FuQlJGOTlVWXRQX3hWYV9HYURFdnlaUlc4U3FUTHlDcldFQ2xTMlM2LXA2LU1ybkV6NnZXTnFjZ2g5MDJBRTUxUTI4TnZYU3pNNDZkc1NuTF96UWlCeGxpbjJhN0Jld0lmdjZqUFo4dUNUZGpLektFQ0E?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "palantir-2026-12-12-008",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Palantir, Anduril Crack World's Top 100 Arms Makers As AI Reshapes Defense - Benzinga",
+      "companies": [
+        "palantir"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS2tLZFFTMEQ1dzhuWE5vcUtGbS05UXVfNExwMTA5RVRLMVBISFJhZ2RoSjdjc2xxQW1fV3UwTnFZbll1eWFPbE1qaUhkb1ptSmlNRnRfemx6UUVwOFpmM3ZZRmVpSjJTajMwYllnRFFaV19QYUNPdDdRTkxWN3JmOGx4eU9GQlQtZDFEQW5pcGFYb0t2RkdXMXJyQmVQNGdvVHpYdFN1akM1QlVGSnIwMmZ0VmtaSXVZT2NRNldYazFhQk0?oc=5"
+    }
+  ],
   "anomalies": [],
-  "topic_trends": {},
+  "topic_trends": {
+    "earnings": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 6,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.17,
+      "sentiment_7d_avg": null
+    },
+    "arms_export": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 1.0,
+      "sentiment_7d_avg": null
+    },
+    "defense_budget": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 1.0,
+      "sentiment_7d_avg": null
+    }
+  },
   "supply_chain_activity": [],
   "stats": {
-    "total_events": 0,
+    "total_events": 11,
     "sentiment_distribution": {
-      "positive": 0,
-      "neutral": 0,
-      "negative": 0
+      "positive": 2,
+      "neutral": 8,
+      "negative": 1
     },
-    "top_companies": [],
-    "top_topics": []
+    "top_companies": [
+      {
+        "id": "elbit",
+        "count": 3
+      },
+      {
+        "id": "palantir",
+        "count": 3
+      },
+      {
+        "id": "l3harris",
+        "count": 2
+      },
+      {
+        "id": "rheinmetall",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 6
+      },
+      {
+        "id": "earnings",
+        "count": 5
+      },
+      {
+        "id": "arms_export",
+        "count": 1
+      },
+      {
+        "id": "defense_budget",
+        "count": 1
+      }
+    ]
   },
   "filter_audit": {
-    "total_raw": 237,
-    "dup_title": 113,
-    "too_old": 45,
-    "gate1_blocked": 12,
-    "gate2_blocked": 14,
-    "passed": 53,
-    "pass_rate": "42.7%",
-    "gate2_block_rate": "11.3%",
+    "total_raw": 514,
+    "dup_title": 273,
+    "too_old": 111,
+    "gate1_blocked": 26,
+    "gate2_blocked": 27,
+    "passed": 77,
+    "pass_rate": "32.0%",
+    "gate2_block_rate": "11.2%",
     "gate2_samples": [
       "RTX Outperforms Industry in the Past Month: Should You Buy? - TradingView",
       "RTX Sued Over Pension Offset For Early Retirees - Law360",
@@ -34,15 +233,15 @@
     "alert": false
   },
   "llm_analysis": {
-    "summary": "2026-12-12 無國防產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "summary": "今日共 11 則事件，焦點為艾爾比特、Palantir Technologies、L3Harris Technologies相關動態：「L3Harris Technologies (LHX) Secures $300 Million Missile ...」。整體情緒偏正面，市場信心回溫。",
     "signals": [
       {
-        "text": "今日無重大異常訊號，產業動態平穩。",
-        "level": "green"
+        "text": "L3Harris Technologies (LHX) Secures $300 Million Missile Supply Agreement - Y...（財報）",
+        "level": "yellow"
       },
       {
-        "text": "建議持續監控後續發展動態。",
-        "level": "green"
+        "text": "Rheinmetall unveils new air defence missile vehicle for the first time - Asia...（財報、國防航太通用）",
+        "level": "yellow"
       }
     ]
   },
