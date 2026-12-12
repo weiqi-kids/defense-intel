@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T01:01:37.548632Z",
+  "top_events": [],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 0,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 237,
+    "dup_title": 113,
+    "too_old": 45,
+    "gate1_blocked": 12,
+    "gate2_blocked": 14,
+    "passed": 53,
+    "pass_rate": "42.7%",
+    "gate2_block_rate": "11.3%",
+    "gate2_samples": [
+      "RTX Outperforms Industry in the Past Month: Should You Buy? - TradingView",
+      "RTX Sued Over Pension Offset For Early Retirees - Law360",
+      "Why Is Elbit Systems Stock Trading Higher Today? - Elbit Systems (NASDAQ:ESLT) - Benzinga",
+      "Elbit Systems Ltd (EB2.HA) Analyst Insights, Price Targets & Recommendations - Yahoo Finance - Yahoo",
+      "Elbit Systems Ltd (EB2.HA) Company Profile & Facts - Yahoo Finance - Yahoo! Finance Canada"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "2026-12-12 無國防產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "signals": [
+      {
+        "text": "今日無重大異常訊號，產業動態平穩。",
+        "level": "green"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
