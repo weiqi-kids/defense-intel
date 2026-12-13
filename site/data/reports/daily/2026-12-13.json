@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T23:23:04.825920Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "elbit-2026-12-13-009",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Germany set to approve record €7 billion arms deal with Israel’s Elbit despite domestic opposition - Ynetnews",
+      "companies": [
+        "elbit"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "arms_export",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2OXVDQ3VWQk1oSzN5MnRoamtfSUV2MTVORkxGenh2c09PTDlKdzVWQXMtTmdqZmpJRzVQbmE0X2duMzlka01GOXNqX3JGd3lLZ2Jta1BYaHRIUXZYYWhkczRR?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "l3harris-2026-12-13-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "L3Harris says ReconneX electronic support system demonstrated passive maritime tracking - Defence Industry Europe",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcFZwa2RWTVNLbGY0UXN1c0hHQkZFU3dMX3VYQVhBUTJIckxYYjRqWUtUcmNHRlVqX1Boa29mWHJCY2lpMTBXd1hnLWZoOWg2N25lVTV5cDVkTTRMNXNrdzRSejU0MFVRWGRxMk5VM0VtVERicUVXczdzcWxROFJxTnhQaUF6bUJCZkxUai1CNDJSTHRzSXRMcmVGZC1DY2VwVDFpR3FSUlJfWU8xZ1NuRFlIQ2lmdnM?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "rheinmetall-2026-12-13-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Rheinmetall says EU Parliament study uses its plan to gauge synthetic fuel output for military aviation - Defence Industry Europe",
+      "companies": [
+        "rheinmetall"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMjdGQ2ZfcHZrem4tXzFPUC1mM2o1Y2RiNGZJN3o5SERNQ1RBbTg4azRDM2FOS1E4Ym5STHBZOWE1QlBaem5zTWpsa0ZUVlJ3VFYxbW9fcE51NnJRYzNZSjhNR3FhdXdWcnNiMEdRbGkxTlc3MG1QM0FXOUNFX3lYZEV5YXB0YjdHR1pTN1gwQW03WHBQZXZrN2FBeDRZeHVENV9wUk5WSXctQ1lNQ05MWFNVNUwyeGhCaHdfWlRTNjVtLUhILUl0anV3YVg?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "elbit-2026-12-13-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Elbit in line for slice of €8b German munitions orders - Globes - Israel Business News",
+      "companies": [
+        "elbit"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZRVhYQ1hrRUItSWhIek5hODloQlc2ZXN0VXNVYnRmc00yQy0xRW95aDhlLTU4NVVmVGNhR0drNngwcEFrTUhPRW91QlNldWt0eEJZeHB3LS1jdHBtOGtuSHJoZVU4bi1zeE4tXzl4WjhYdnptRU9YdE5NV20?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "elbit-2026-12-13-008",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Victory For Palestine Action As Elbit Systems Close Staffordshire Factory - Aontacht Media",
+      "companies": [
+        "elbit"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRUx3aTA3Nkh5UU1INEI2eXhSZnVPQ2xaLWFuSlNGZmo1TFZUWmEwbTBQaGZnTnlIN1RSOHBMTzhxdWxndE5CVVR4SFMzZy1QTG9rQ0E2R2Yxa19rNGU3WlFiNUh6VmlsTXpQVHRXMnNkVW94VzVPN3VaWEJMYW9lb1lEc2Rtd2FsMzNTVTVWaGpYRVo1UDRpeWJvMXJnTmw5?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 15,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 12,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.08,
+      "sentiment_7d_avg": null
+    },
+    "drone_warfare": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "arms_export": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 1.0,
+      "sentiment_7d_avg": null
+    },
+    "defense_budget": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 22,
+    "sentiment_distribution": {
+      "positive": 3,
+      "neutral": 19,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "elbit",
+        "count": 10
+      },
+      {
+        "id": "l3harris",
+        "count": 2
+      },
+      {
+        "id": "palantir",
+        "count": 2
+      },
+      {
+        "id": "rheinmetall",
+        "count": 1
+      },
+      {
+        "id": "hanwha_aero",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 15
+      },
+      {
+        "id": "earnings",
+        "count": 12
+      },
+      {
+        "id": "drone_warfare",
+        "count": 3
+      },
+      {
+        "id": "defense_budget",
+        "count": 2
+      },
+      {
+        "id": "arms_export",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 277,
+    "dup_title": 151,
+    "too_old": 67,
+    "gate1_blocked": 15,
+    "gate2_blocked": 12,
+    "passed": 32,
+    "pass_rate": "25.4%",
+    "gate2_block_rate": "9.5%",
+    "gate2_samples": [
+      "RTX Outperforms Industry in the Past Month: Should You Buy? - TradingView",
+      "RTX Sued Over Pension Offset For Early Retirees - Law360",
+      "RTX Outperforms Industry in the Past Month: Should You Buy? - Yahoo Finance",
+      "L3Harris Completes Demonstration Advancing All-Weather Fire-and-Forget Capability - L3Harris® Fast. ",
+      "Is L3Harris Technologies Stock Underperforming the S&P 500? - Barchart.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 22 則事件，焦點為艾爾比特、L3Harris Technologies、Palantir Technologies相關動態：「Germany set to approve record €7 billion arms deal with I...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Germany set to approve record €7 billion arms deal with Israel’s Elbit despit...（軍售、財報）",
+        "level": "red"
+      },
+      {
+        "text": "L3Harris says ReconneX electronic support system demonstrated passive maritim...（財報、國防航太通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

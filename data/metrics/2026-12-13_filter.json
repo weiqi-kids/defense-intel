@@ -1,0 +1,16 @@
+{
+  "total_raw": 277,
+  "dup_title": 151,
+  "no_date": 0,
+  "too_old": 67,
+  "gate1_fail": 15,
+  "gate2_fail": 12,
+  "passed": 32,
+  "gate2_samples": [
+    "RTX Outperforms Industry in the Past Month: Should You Buy? - TradingView",
+    "RTX Sued Over Pension Offset For Early Retirees - Law360",
+    "RTX Outperforms Industry in the Past Month: Should You Buy? - Yahoo Finance",
+    "L3Harris Completes Demonstration Advancing All-Weather Fire-and-Forget Capability - L3Harris® Fast. ",
+    "Is L3Harris Technologies Stock Underperforming the S&P 500? - Barchart.com"
+  ]
+}
