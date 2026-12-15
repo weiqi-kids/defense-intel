@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T04:18:51.522488Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "palantir-2026-12-15-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Palantir Technologies (PLTR) Wins Pentagon Drone Fleet AI Prize Challenge - Yahoo Finance",
+      "companies": [
+        "palantir"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drone_warfare",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOazdDaHp6QkZWem9mLWZURVdUbUZaYXdQeWQ1cVBXM2x0OFh2UHZSTTlDR3JlZldKOVJyb1d0ajIzcUk5SkdzTy1UXzJac3Fic3U1WW9ONlRzamFBS1FVeFFOSnJ3dHQyaXZyWFdiN1hhUnNIOHVMT2ROdE5wMmhEcklUM2lfdEx5VXFqY3FCRXVfajVWa2hVTWhzX2c2cktZY0ZLd08zYw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "drone_warfare": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "palantir",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "drone_warfare",
+        "count": 1
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 276,
+    "dup_title": 122,
+    "too_old": 70,
+    "gate1_blocked": 19,
+    "gate2_blocked": 12,
+    "passed": 53,
+    "pass_rate": "34.4%",
+    "gate2_block_rate": "7.8%",
+    "gate2_samples": [
+      "RTX Corporation (RTXSTOCK) Stock Price | RTXSTOCKUSDT Live Market Data and Trading - WEEX",
+      "RTX Sued Over Pension Offset For Early Retirees - Law360",
+      "RTX Outperforms Industry in the Past Month: Should You Buy? - Yahoo Finance",
+      "L3Harris Successfully Completes Static Fire of Extended Range Motor - L3Harris® Fast. Forward.",
+      "Is L3Harris Technologies Stock Underperforming the S&P 500? - Barchart.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為Palantir Technologies相關動態：「Palantir Technologies (PLTR) Wins Pentagon Drone Fleet AI...」。主要關注主題為無人機作戰、財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Palantir Technologies (PLTR) Wins Pentagon Drone Fleet AI Prize Challenge - Y...（無人機作戰、財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "Palantir Technologies為今日主要關注企業。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,5 +1,937 @@
 [
   {
+    "id": "palantir-2026-12-15-001",
+    "date": "2026-12-15",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "drone_warfare",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Palantir Technologies (PLTR) Wins Pentagon Drone Fleet AI Prize Challenge - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOazdDaHp6QkZWem9mLWZURVdUbUZaYXdQeWQ1cVBXM2x0OFh2UHZSTTlDR3JlZldKOVJyb1d0ajIzcUk5SkdzTy1UXzJac3Fic3U1WW9ONlRzamFBS1FVeFFOSnJ3dHQyaXZyWFdiN1",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOazdDaHp6QkZWem9mLWZURVdUbUZaYXdQeWQ1cVBXM2x0OFh2UHZSTTlDR3JlZldKOVJyb1d0ajIzcUk5SkdzTy1UXzJac3Fic3U1WW9ONlRzamFBS1FVeFFOSnJ3dHQyaXZyWFdiN1hhUnNIOHVMT2ROdE5wMmhEcklUM2lfdEx5VXFqY3FCRXVfajVWa2hVTWhzX2c2cktZY0ZLd08zYw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rtx-2026-12-14-001",
+    "date": "2026-12-14",
+    "companies": [
+      "rtx"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "The Netherlands becomes first international customer for Collins Aerospace's MAPS Gen II navigation system - RTX Corporation",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOSm81T1Bob2w0YkJTUnpfQkphaTZmbnFFRkw0cnE4TUhXd0ZRRnVEQmV6Nkk5VUk5U0tINUVXTmtkNi04UDlKZTBtOXVrQnBVcl9uWFJrVmYtOGxEMVdIZEFJREFxcHBkalVfd041N2",
+    "sources": [
+      {
+        "name": "rtx",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSm81T1Bob2w0YkJTUnpfQkphaTZmbnFFRkw0cnE4TUhXd0ZRRnVEQmV6Nkk5VUk5U0tINUVXTmtkNi04UDlKZTBtOXVrQnBVcl9uWFJrVmYtOGxEMVdIZEFJREFxcHBkalVfd041N2U5UEt3VlVXemloQnVia1EzSzNveFUxSktIbjdrVTRxWVlLOTJZdDhZSUJLTUphVGxmTUdxX0xCVS1KWGp1RG9hYmdtTzZaU1UtTUhMdG9pZ0dsWmhuLXo0?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rtx-2026-12-14-002",
+    "date": "2026-12-14",
+    "companies": [
+      "rtx"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Weekly Recap: RTX sales rise 11% and Raytheon completes Andover facility expansion - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdC1uV2s1WllaWUxXVFMwbWl6WHJsQzRPc255YVIzcHcwcGlpRUd1Q0pVUk1uRmVKTFpQUm9aUFZJdUFEY0o3QXoyejBpRzJ1eGtDOHR2SGZONWZJY1B2bmNrT1dkSFRHTE5UYTZDcD",
+    "sources": [
+      {
+        "name": "rtx",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdC1uV2s1WllaWUxXVFMwbWl6WHJsQzRPc255YVIzcHcwcGlpRUd1Q0pVUk1uRmVKTFpQUm9aUFZJdUFEY0o3QXoyejBpRzJ1eGtDOHR2SGZONWZJY1B2bmNrT1dkSFRHTE5UYTZDcDR2dnpVTGp2dGM1NW83RVByZ0ctRXh0VVhJUUdLY2tWZktYM3ZoZ1V4MG80S19WNkFJVUNmY0o3WkcwTmt5MkVNNGJMMTZQcGozdThDYnp4aVRHTUNMSDNabFU0d0RuazY5Q3pMMGxWRU93dw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-003",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "missile_defense",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Can RKLB's HASTE Mission Expand Its Missile Defense Launch Business? - The Globe and Mail",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeHJwa0VhUk9LQTNqLXRaM3Z6d0JUNjVTb2tnWHpaWGdFQ3Jzdkx2M1FSSzNPVWp1MlpiaVhoNmQxNDk1U2xtMEw5NGRFbGFnclZXb284S2V5QTFhX1dyMm8tYVFoVVRRaTRzZWZoek",
+    "sources": [
+      {
+        "name": "rtx",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeHJwa0VhUk9LQTNqLXRaM3Z6d0JUNjVTb2tnWHpaWGdFQ3Jzdkx2M1FSSzNPVWp1MlpiaVhoNmQxNDk1U2xtMEw5NGRFbGFnclZXb284S2V5QTFhX1dyMm8tYVFoVVRRaTRzZWZoekhZVEM1ZFZjajM5Z1hNbVdselZFRFgyQ1N1b1dEWDNlaXFnM2RQNHlRaHpOdGNrNGxweVhscV9xQktGN3FRdlVOYU52Q2tyeHpDbkhnRFcySUIwRkVzZDFkWlBfeUM1cXQtRzRXcWJJbGhHYTZNUEJaeEYzUjY?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "l3harris-2026-12-14-004",
+    "date": "2026-12-14",
+    "companies": [
+      "l3harris"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "L3Harris Technologies unit secures $22.4M Navy comms and navigation contract - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQQUdJNm1FMlJCd1RiOEdQMXhvN29iUkVNMVJOSGdEZmUtUFl0VzA5ZHdYbmxVc2ZwdnVlUjFuNDE2dkhjTjA0cXgySjJrVnd6ZmpfMVVwSEdWWFZkM2JFSWtBVUdXTG5VaG9RVy1CVj",
+    "sources": [
+      {
+        "name": "l3harris",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQUdJNm1FMlJCd1RiOEdQMXhvN29iUkVNMVJOSGdEZmUtUFl0VzA5ZHdYbmxVc2ZwdnVlUjFuNDE2dkhjTjA0cXgySjJrVnd6ZmpfMVVwSEdWWFZkM2JFSWtBVUdXTG5VaG9RVy1CVjdaOG4wZGxiSFR5UHVscDRNdkdPVzJVa3o4RXBFeGV2bUpuTDZ5RGt0LVFxMnNKV3hQQzVOWG5iVkhHYWtaeG4xWm5R?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "l3harris-2026-12-14-005",
+    "date": "2026-12-14",
+    "companies": [
+      "l3harris"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "L3Harris test-fires company-funded rocket motor that could power the Extended-Range GMLRS - Defence Industry Europe",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNcVNWS1cxRktYR3QtQmpjNFFwRVZ6LWVaUE9iQWdqYzdmY0NPS1poTGt3dWxKd3FicFFEaUlhWmJwWWdBSlNNZVZOeEN6clFzOFoxQTdRM0FfYzl5SFVSNXJkT052UzR4Vjd4c04yVk",
+    "sources": [
+      {
+        "name": "l3harris",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcVNWS1cxRktYR3QtQmpjNFFwRVZ6LWVaUE9iQWdqYzdmY0NPS1poTGt3dWxKd3FicFFEaUlhWmJwWWdBSlNNZVZOeEN6clFzOFoxQTdRM0FfYzl5SFVSNXJkT052UzR4Vjd4c04yVk9raUtuZnRiMnQzNmFpTjkxTDFDanIwZkp4RnBfVmVqOEQ3S2xsVkhObXE1dUF5ZHhrNXBXN19hWkRLQ2FuejZYa0NPaTVocG0xVHc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "l3harris-2026-12-14-006",
+    "date": "2026-12-14",
+    "companies": [
+      "l3harris"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "L3Harris Secures $544 Million Contract to Supply Viper Shield Systems - Overt Defense -",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNRGdDTWRWOFFVY1pTSlpVZmZvT3ZHc2lodGZHVUl3YmRKZm5NOGZjdlJmbzcxd3dXRURrWXVCUjdaN1ZUVG4ya0RzVlhNOEpISVB4X0hJMGJRTW5wUnNrVmhYNThsd0hYUTRlWHdRWC",
+    "sources": [
+      {
+        "name": "l3harris",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRGdDTWRWOFFVY1pTSlpVZmZvT3ZHc2lodGZHVUl3YmRKZm5NOGZjdlJmbzcxd3dXRURrWXVCUjdaN1ZUVG4ya0RzVlhNOEpISVB4X0hJMGJRTW5wUnNrVmhYNThsd0hYUTRlWHdRWC02anM1OXZnTWpEZ0xLSUpxRmQ3M1FYY2w2Z0tfNWpIdW1LVlI5TUZfaW1lbF9MdG1NaFVIVm9KZTdTRW1WMXc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rheinmetall-2026-12-14-007",
+    "date": "2026-12-14",
+    "companies": [
+      "rheinmetall"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Rheinmetall says Bundeswehr rejected 10 Skyranger air-defence systems - Euronews.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPSzJOckRWM1B1eWtlNW9DaWxEcTBER3loNDR0VUU3UklDSy1MdzNCZzdYZjJ3ZnJVMWtSelhYZ0M2NzZ4R01kR2ZoemREdmJZTWVRaDhhT0E3V0o4NEFiWUNDSEFuQmczTnBoNWZxdz",
+    "sources": [
+      {
+        "name": "rheinmetall",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSzJOckRWM1B1eWtlNW9DaWxEcTBER3loNDR0VUU3UklDSy1MdzNCZzdYZjJ3ZnJVMWtSelhYZ0M2NzZ4R01kR2ZoemREdmJZTWVRaDhhT0E3V0o4NEFiWUNDSEFuQmczTnBoNWZxdzNyQ09aekZyYkMyaUtZR3V1NHQ1Z0JmdGNYN0lWVklHWWE2MDZpeWZ1eUJuaXgwbkdaYlFDS3hJaGhiQXNaSFRMeQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rheinmetall-2026-12-14-008",
+    "date": "2026-12-14",
+    "companies": [
+      "rheinmetall"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Bundeswehr reactivates Army Air Defence Troops, Rheinmetall unveils new air defence vehicle - Janes Defence Intelligence",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxOd3BFQ0VnSzhER280Q1RUYTYtcE8wQzg1RnlRcGRRbTFLRTZIaVhXekF0MUk0NjNFWXhOenZlUXQ1VG5vUHlLXzA0a0tYSHZNUl9QeXpOVXpCM0s2cUdQUnZyaVBnQXhyN0RPME1FRF",
+    "sources": [
+      {
+        "name": "rheinmetall",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOd3BFQ0VnSzhER280Q1RUYTYtcE8wQzg1RnlRcGRRbTFLRTZIaVhXekF0MUk0NjNFWXhOenZlUXQ1VG5vUHlLXzA0a0tYSHZNUl9QeXpOVXpCM0s2cUdQUnZyaVBnQXhyN0RPME1FRFJkX043dUFNNzdHYlMxa0ZoZEY1OVk5QnptMkpTLUFPTExOcDFRZ2xNVy1VZDlaenBuM1oxbkpaTVNsenl2blh1dE5scE1XWDlhN0VrWmJWd3ZsZ0JjUkJBTjZueE8yNmpNWEY0SHMzUWVTSmswbzlOUUk2TV9sZFVrZW0zdGY2dUNTOFQ5cmc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "aidc-2026-12-14-009",
+    "date": "2026-12-14",
+    "companies": [
+      "aidc"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Taiwan-based AIDC's advanced jet trainer program enters new phase - digitimes",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQTzcyOFB6bWVtRWtRb05KYTlrX2FLc2tsd3lLZlhmZTVjYzhBbmVtOWptMXpvZ2Q3X0FaUFVqblhwVTZ5cVp4ZHlFLWVyOWZnVmdRX1drVHBydkQ0YW4ySkRobm9mVmQwcWMzbGNRTV",
+    "sources": [
+      {
+        "name": "aidc",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTzcyOFB6bWVtRWtRb05KYTlrX2FLc2tsd3lLZlhmZTVjYzhBbmVtOWptMXpvZ2Q3X0FaUFVqblhwVTZ5cVp4ZHlFLWVyOWZnVmdRX1drVHBydkQ0YW4ySkRobm9mVmQwcWMzbGNRTVRlUnprQ0p3VXVWUTVvMi1IRDh2SEFmNmwzb2hCdnlkVVpVVVJ0Q1E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-010",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Norway Orders Four K9 Howitzer Turret Simulators - Halldale Group",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLXRIdTBUekhnNGNBWW0zem95ay1RenlxcG5nUTlQWXE3emFjUjQ3dU93MUVERjlwYk9ULTl4N0FXdm96NlVpcDhPYjJBdlBlSVU3VjNLSU1KbmZxajdvZVA2dzRQa2Y1ZGQ0eE1nM3",
+    "sources": [
+      {
+        "name": "hanwha_aero",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLXRIdTBUekhnNGNBWW0zem95ay1RenlxcG5nUTlQWXE3emFjUjQ3dU93MUVERjlwYk9ULTl4N0FXdm96NlVpcDhPYjJBdlBlSVU3VjNLSU1KbmZxajdvZVA2dzRQa2Y1ZGQ0eE1nM3BadUZMTnppUG45ekhKeDk5MEUybkVvb1Bf?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "elbit-2026-12-14-011",
+    "date": "2026-12-14",
+    "companies": [
+      "elbit"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Israel Awards Elbit $500 Million Contract for Aircraft-Mounted Laser System - Haaretz",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwJBVV95cUxOWlRXRFBXbUtLdnE5SzFpT04zU3ptMmRyM09xc003S3hORjRPM3FoZ3NYZjl5RkZRRGQyR29IdDV3SEVKczdnQ091T0NIZTJMX01semc5RXJKekVFYjJoLTBKY1FldG03Nlk4YW9KS0",
+    "sources": [
+      {
+        "name": "elbit",
+        "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOWlRXRFBXbUtLdnE5SzFpT04zU3ptMmRyM09xc003S3hORjRPM3FoZ3NYZjl5RkZRRGQyR29IdDV3SEVKczdnQ091T0NIZTJMX01semc5RXJKekVFYjJoLTBKY1FldG03Nlk4YW9KS0FleExhYWc4c0trci1QZE5XWjRGUDlhbG1IWDRzUnlMY1FxeEhoRDkyelp0ZGZYdVhha3lwRkt4bnlIOFZ3Q0FBTHR6WGdxNS1Lc204NFBTTnowRll3a041NnNnQUJ4anY4Z1duTUZ2RURxenRDb0Rwb3dUdVZBVDhVY1NkaHNkTjFLaVVoU3daWGpzbGxZUzIyWXpRdWYyR1YzWUpubURZSEhDQVlRNlpPSnpVMkpUQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-012",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "From Arrow 3 to artillery rockets, Germany is becoming a major customer of Israel's defense industry - CTech",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WcTM5NW5lZ0duMVBJcnBUdlJKSTNnMFVIcnRjYlljemhDOGI4R1c4SkMwUFhXMTlVZ0habnE2NzFpVEtITlNUaFo4ZXptM2RhZDhnc0FNZ1ZqNHJtdkJacUFETHNqUVE?oc=5\" targ",
+    "sources": [
+      {
+        "name": "elbit",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WcTM5NW5lZ0duMVBJcnBUdlJKSTNnMFVIcnRjYlljemhDOGI4R1c4SkMwUFhXMTlVZ0habnE2NzFpVEtITlNUaFo4ZXptM2RhZDhnc0FNZ1ZqNHJtdkJacUFETHNqUVE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "elbit-2026-12-14-013",
+    "date": "2026-12-14",
+    "companies": [
+      "elbit"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Israel awards Elbit $500 million contract for undisclosed defense systems - CTech",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QOGlmWW1XTENHcHJmT2h2bDZlTFBJd3FOeXhqN1lvQllJOWtEamx1V19mS0pCM0dIVnBrSDA0ZXF0aE5uV1R6RHBFMTg4d0ZmOW5jMXhJTDhZRklwSGFpWUJnX2pJNG8?oc=5\" targ",
+    "sources": [
+      {
+        "name": "elbit",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QOGlmWW1XTENHcHJmT2h2bDZlTFBJd3FOeXhqN1lvQllJOWtEamx1V19mS0pCM0dIVnBrSDA0ZXF0aE5uV1R6RHBFMTg4d0ZmOW5jMXhJTDhZRklwSGFpWUJnX2pJNG8?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "elbit-2026-12-14-014",
+    "date": "2026-12-14",
+    "companies": [
+      "elbit"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Germany Nears €7 Billion Missile Deal with Israeli Arms Maker Elbit – Report - Palestine Chronicle",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQWkVObWxjWUZGT201UlFQLWJLcFgxWl9GbGQ3OHdZR29TZ0JwZGo3Q1lqZjVDOTBFOHN1b3JTUkw0Q0VTQ0ZKdkNxR0lMdUZ2Um1JX0w5VWpYc0Fya0l5aTRHR0d1a0FPZmZnN1ZTaj",
+    "sources": [
+      {
+        "name": "elbit",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWkVObWxjWUZGT201UlFQLWJLcFgxWl9GbGQ3OHdZR29TZ0JwZGo3Q1lqZjVDOTBFOHN1b3JTUkw0Q0VTQ0ZKdkNxR0lMdUZ2Um1JX0w5VWpYc0Fya0l5aTRHR0d1a0FPZmZnN1ZTajJ1dVhNZ1FvTWE1d2FPMm16aHVJblRWZXhYLTlJZ00tc2tiQUN6VWhsREh6VE1rRHNQdUVvZDFqOXk0XzM0UVJB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "elbit-2026-12-14-015",
+    "date": "2026-12-14",
+    "companies": [
+      "elbit"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Elbit Systems Awarded Approximately $500 Million Contract by the Israel MOD to Supply Advanced Defense Systems - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQRkpQckhBVjFhZUFkNG91T3dEcWtoQ3JlLU5wVVBvTFhtbC1Ba01JbnUzV19ZOXFMRlVYZnVyZTRJbGNxVEh2M19jSlBRVDZ6TVBKOV8yUVY1MjVld21Zd2M2QTFHRkZmazBJa1VHSD",
+    "sources": [
+      {
+        "name": "elbit",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRkpQckhBVjFhZUFkNG91T3dEcWtoQ3JlLU5wVVBvTFhtbC1Ba01JbnUzV19ZOXFMRlVYZnVyZTRJbGNxVEh2M19jSlBRVDZ6TVBKOV8yUVY1MjVld21Zd2M2QTFHRkZmazBJa1VHSDZwRkdjYWRYYlc0ako1R0V6b1dkNnVtbC1hZUJUbTZEVFpLYWV3SUVsTld2T2RWRzdRSG9IaFl1U3hpZDZVT3RXWldGd0gtdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "elbit-2026-12-14-016",
+    "date": "2026-12-14",
+    "companies": [
+      "elbit"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Elbit Systems Secures $500 Million Defence Contract from Israeli Ministry of Defense - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQQmI1MzNFZEdPX3gxT3pZNjdDWkVyX2hqa2JDZl95QWptNi1BQU5vRVBGSnZybXlPalp5bXJaSF9BeE5pUnYtS2lrcVU2T0xQTGpuWmhzWkh6TkZ6T2V4MWROMG9BUHQ4WU14YlFvcG",
+    "sources": [
+      {
+        "name": "elbit",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQmI1MzNFZEdPX3gxT3pZNjdDWkVyX2hqa2JDZl95QWptNi1BQU5vRVBGSnZybXlPalp5bXJaSF9BeE5pUnYtS2lrcVU2T0xQTGpuWmhzWkh6TkZ6T2V4MWROMG9BUHQ4WU14YlFvcGtnN0ZfWHdQVHZoZWJ3ejZZc29XN1hGNEk2MWs1U05OcTBBOEgxa19CaDZZaG5Nd0U?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "elbit-2026-12-14-017",
+    "date": "2026-12-14",
+    "companies": [
+      "elbit"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Elbit Systems awarded approximately $500 million contract by the Israel MOD to supply advanced defense systems - Satellite Evolution",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVmNCbXRsT05CRnItTXhmZXNmT0ktRUw2eWJvSGh2YWhldVBTanJLY1g3MWd2WTZsTDRhenpTNHE3YlR6MWFzRFJWT1lYZmlRX1F2ZzBwSFgzeFNLY2V4ODEwQWNQX0tWSFd3VkN6cm",
+    "sources": [
+      {
+        "name": "elbit",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVmNCbXRsT05CRnItTXhmZXNmT0ktRUw2eWJvSGh2YWhldVBTanJLY1g3MWd2WTZsTDRhenpTNHE3YlR6MWFzRFJWT1lYZmlRX1F2ZzBwSFgzeFNLY2V4ODEwQWNQX0tWSFd3VkN6cmluXzZGZERtTEVIQ3V1ZW9BbjJzc3EtVnN1OWlTbGN0OG5Ha0k3TEdHeVF2YVV1bzRZbTFnb3ctUjdFRzdyc1VzMFNVaXc3YlAtVExyRllZY1ZodXY2V3R1VHN3MVVIOGItUXBXdW1B?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "elbit-2026-12-14-018",
+    "date": "2026-12-14",
+    "companies": [
+      "elbit"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Israel Awards Elbit $500 Million Contract for Unspecified Defense Systems - The Defense Post",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFA3SUhoRUFQMGdJWjI1YzVxSFl5NUFHXzczWHlZR0JWYTNHQlFxWW5ZRGUzODZyOHYteUpLTnYwS3dyR0F2QktlWVYya1RnSGZtRjNsT0xTNzVJZUcxUk5HU09qVUZ1QVR5dWlyNw?oc=",
+    "sources": [
+      {
+        "name": "elbit",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3SUhoRUFQMGdJWjI1YzVxSFl5NUFHXzczWHlZR0JWYTNHQlFxWW5ZRGUzODZyOHYteUpLTnYwS3dyR0F2QktlWVYya1RnSGZtRjNsT0xTNzVJZUcxUk5HU09qVUZ1QVR5dWlyNw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "elbit-2026-12-14-019",
+    "date": "2026-12-14",
+    "companies": [
+      "elbit"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Elbit Systems Scores $500 Million Defense Contract From Israel - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQbnk2SGkzdzU0WEZPS0JKZ0FMalowRmJLRTBkb05LRGVGMFhyREVtRG5mSW10U28tbkNsa3VLTG9lZlBYUG51VmhMX1ZQRE9uYWhEVlNvWF9QWGhUcW9jMXhoMV8zdlJ6QW1ERnJHa0",
+    "sources": [
+      {
+        "name": "elbit",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbnk2SGkzdzU0WEZPS0JKZ0FMalowRmJLRTBkb05LRGVGMFhyREVtRG5mSW10U28tbkNsa3VLTG9lZlBYUG51VmhMX1ZQRE9uYWhEVlNvWF9QWGhUcW9jMXhoMV8zdlJ6QW1ERnJHa0hObFdlSVQxWTNscDBOcDcyVlUyVjRiMVdGVzRFZXR6aTdQX1g2bGtpMkNFQ3pjRU9qbUlGRERQV3ZvTjI0cTZvRFNJZlJ6ckowbEo0Tg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "elbit-2026-12-14-020",
+    "date": "2026-12-14",
+    "companies": [
+      "elbit"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Elbit Systems wins $500 million defense contract - grafa.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPRUlmQm5PdnhOWGhZX0JBTlM4TGlEc2dIR1VTOVRHRzZ0WS1CQWY2VzE2YU5uX0R0TEVueDdvVXhpazlyMHJSSTdRd3BKNVRmekNrSnAtWmpJamVWVFhXb0QxY0s3bzhvSmlHZzE2OX",
+    "sources": [
+      {
+        "name": "elbit",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRUlmQm5PdnhOWGhZX0JBTlM4TGlEc2dIR1VTOVRHRzZ0WS1CQWY2VzE2YU5uX0R0TEVueDdvVXhpazlyMHJSSTdRd3BKNVRmekNrSnAtWmpJamVWVFhXb0QxY0s3bzhvSmlHZzE2OXphbnpsZldLNDUwMzVLMy1KZ19lMXdrV1dETExIeG5xMVRHX1E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "elbit-2026-12-14-021",
+    "date": "2026-12-14",
+    "companies": [
+      "elbit"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Elbit Systems jumps after announcing new Defense Ministry contract - Globes - Israel Business News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPdXdNMjNIbFJXbHdwUGlMWmJIdE1LNFl2bFVReHNPRGNBdUx0OUlSVEE2VEsxSkNqMVE4US13X2JQMWxUbU5OZHVtejdRbUliTUhfcmtmMlVnTnQ2YVZsTjJGcE1YLVE3bk1ySVVuWG",
+    "sources": [
+      {
+        "name": "elbit",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdXdNMjNIbFJXbHdwUGlMWmJIdE1LNFl2bFVReHNPRGNBdUx0OUlSVEE2VEsxSkNqMVE4US13X2JQMWxUbU5OZHVtejdRbUliTUhfcmtmMlVnTnQ2YVZsTjJGcE1YLVE3bk1ySVVuWGRiM1h3NjZJQ2dxazFHd3Vqd2hwaWxEeHY0em84V0RHdlZrVldtWGQ5NGNycEt3ajRRR3RxY192M1RpWTcwMXZzbGR3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "elbit-2026-12-14-022",
+    "date": "2026-12-14",
+    "companies": [
+      "elbit"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Elbit Systems Awarded $500 Million Israeli Defense Contract - marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPeTVuOFc2OThQTVVGSXdHc2xfOExEQWx0U2tfSXVadE9wWmk4M0R4eWZkUXhxQ3ZfNWJoX3B6R05rdl9Hdm5VVFp2YkUyOXhCVjliXzc2VVNLekl0aHZseUlyUy04OTA2eXlWY3F2VV",
+    "sources": [
+      {
+        "name": "elbit",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeTVuOFc2OThQTVVGSXdHc2xfOExEQWx0U2tfSXVadE9wWmk4M0R4eWZkUXhxQ3ZfNWJoX3B6R05rdl9Hdm5VVFp2YkUyOXhCVjliXzc2VVNLekl0aHZseUlyUy04OTA2eXlWY3F2VVUteFIzNkE2SGhJTVNmdFpDc0xSTmZROGpkdXhmMndrb3Q0U1cyZktUUkVZN3dJZDgwdTRUdFo0a3lsUGhZWjh2cg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2026-12-14-023",
+    "date": "2026-12-14",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Cathie Wood Is Pulling Millions From Palantir and Cloudflare Stocks. Here’s Why. - Barchart.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPcUF6aEZCX0hlY0FpN0NYZ3J0TVZjTkxLRGlxRUdCRko2NGlvb3lybkhQNzQ5VXlncFA2X3BrRXdQR1lNQUg0MlZYRTZZN1BiV0VGOHprbVNXWkhZMWhhMEQ2cllvTDJWbElLbWtBYX",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcUF6aEZCX0hlY0FpN0NYZ3J0TVZjTkxLRGlxRUdCRko2NGlvb3lybkhQNzQ5VXlncFA2X3BrRXdQR1lNQUg0MlZYRTZZN1BiV0VGOHprbVNXWkhZMWhhMEQ2cllvTDJWbElLbWtBYXJYNC04cjF3UU9VZTIzTjJEMjFHUzl0a2JFZE8wOWhFWnBiX19KOWJ5NUdSZTRSQ1phZFNCQzloV3JGaTd1Q01WWHNfalBoNEtoNTFBcTFB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2026-12-14-024",
+    "date": "2026-12-14",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Will Palantir Be Paying a Dividend in 5 Years? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPaFc1MDdnY2c3VmVyWnNIQ2Vld3pVSzI2YXNPUTRyV05aR3B3and6QkU3dTZoQXdmY0dpWmFSOEJUU0FxOEFPMjNxNDZiQnVrWWFwMzZQU1RBT1BXUVhCdXJZdDk3UmNqakNSbFJQeG",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaFc1MDdnY2c3VmVyWnNIQ2Vld3pVSzI2YXNPUTRyV05aR3B3and6QkU3dTZoQXdmY0dpWmFSOEJUU0FxOEFPMjNxNDZiQnVrWWFwMzZQU1RBT1BXUVhCdXJZdDk3UmNqakNSbFJQeGVqTzVIMjgwVjNXNXg4UjNhUm9FVHNNN25OeDJqUjNKdDI4azFJclBydDlyZkMtUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2026-12-14-025",
+    "date": "2026-12-14",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Palantir: The Thinking Machines Lab Deal Just Unlocked A Major Catalyst (NASDAQ:PLTR) - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNc2dROXliaXhqS2V0ekQtYkFVN05QQ2NZV0VXSl9oemJTelpnX24yXzlQMEF0N0hEc1BLcXh2SnM4ODRnQWpLOHZJNzdCUXlBaHFobkFVWTZZV08zZ0hrR2lDR00tUTlNZlhWSWc0bl",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc2dROXliaXhqS2V0ekQtYkFVN05QQ2NZV0VXSl9oemJTelpnX24yXzlQMEF0N0hEc1BLcXh2SnM4ODRnQWpLOHZJNzdCUXlBaHFobkFVWTZZV08zZ0hrR2lDR00tUTlNZlhWSWc0bldTNnhjMlRURDZtRFJmVFZUWWcyTUZXN1JyUmFYZHlVMHRzVnc0SEx0NEliakdDTmtBRzhVWGpUakJRSEE4aC1SVw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2026-12-14-026",
+    "date": "2026-12-14",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Is Palantir Stock Really Safe As Tech Falls? - Trefis",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNaTVidzU0MUQ1dTUwVmhLYWY1OU1BQmJVY1pIZzJ0bng1MVRKS1JqeU4xVWROd2NRVmxIWUhBNi12dm9rYnM2QnN5OERsNjJvczU3Q0U1bFBERFNwYnhlUXdaNnBOWEVOTUdjTzh4WU",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaTVidzU0MUQ1dTUwVmhLYWY1OU1BQmJVY1pIZzJ0bng1MVRKS1JqeU4xVWROd2NRVmxIWUhBNi12dm9rYnM2QnN5OERsNjJvczU3Q0U1bFBERFNwYnhlUXdaNnBOWEVOTUdjTzh4WUlJNkRTLXBVM0lzU0VvNkNoUFk3a1o2bkZFRnVNRnlXQm82d09xV2hYM2k0ZzlVWUc1QzNDb3ZWNA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-027",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "cybersecurity",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Government funding bill includes $27B boost for military",
+    "summary": "Legislation signed Friday by Trump to keep the federal government funded includes an additional $27 billion for the DoD for equipment, shipbuilding, cybersecurity and AI.",
+    "sources": [
+      {
+        "name": "defense_news",
+        "url": "https://www.defensenews.com/pentagon/2026/12/14/government-funding-bill-includes-27b-boost-for-military/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-028",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "drone_warfare",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Stealth jets, robots and combat drones headline splashy Chinese air show",
+    "summary": "Little-seen weapons systems, from stealth fighters to collaborative combat aircraft, were front and center at the recent six-day China International Aviation &#38; Aerospace Exhibition.",
+    "sources": [
+      {
+        "name": "defense_news",
+        "url": "https://www.defensenews.com/video/2026/12/14/stealth-jets-robots-and-combat-drones-headline-splashy-chinese-air-show/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-029",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Pay increases coming for troops? | Defense News Weekly Full Episode 12.15.26",
+    "summary": "Congress looks to nail down pay increases for service members amid budget negotiations. Plus, a conversation with the Army Material Command.",
+    "sources": [
+      {
+        "name": "defense_news",
+        "url": "https://www.defensenews.com/video/2026/12/14/pay-increases-coming-for-troops-defense-news-weekly-full-episode-12-15-26/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-030",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Global arms makers notch record sales | Defense Dollars",
+    "summary": "A new report says 2025 was a banner year for weapons manufacturers, with sales up nearly 8% over the prior year to $766 billion.",
+    "sources": [
+      {
+        "name": "defense_news",
+        "url": "https://www.defensenews.com/video/2026/12/14/global-arms-makers-notch-record-sales-defense-dollars/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-031",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "drone_warfare",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "China shows stealth jets, copters, drones at in-your-face air show for the world",
+    "summary": "Chinese officials hoped the likes of Taiwan, Japan and the United States noticed not just the unprecedented volume of weaponry at the show, but the modernity of it.",
+    "sources": [
+      {
+        "name": "defense_news",
+        "url": "https://www.defensenews.com/global/asia-pacific/2026/12/14/china-shows-stealth-jets-copters-drones-at-in-your-face-air-show-for-the-world/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-032",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "EU backs visa ban for foreign personnel who served with Russian military",
+    "summary": "<p><a href=\"https://breakingdefense.com/2026/12/eu-backs-visa-ban-for-foreign-personnel-who-served-with-russian-military/\"><img width=\"1024\" height=\"577\" src=\"https://breakingdefense.com/wp-content/up",
+    "sources": [
+      {
+        "name": "breaking_defense",
+        "url": "https://breakingdefense.com/2026/12/eu-backs-visa-ban-for-foreign-personnel-who-served-with-russian-military/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-033",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Space firm Katalyst to demo on-orbit fuel depot for Space Force",
+    "summary": "<p><a href=\"https://breakingdefense.com/2026/12/space-firm-katalyst-to-demo-on-orbit-fuel-depot-for-space-force/\"><img width=\"1024\" height=\"577\" src=\"https://breakingdefense.com/wp-content/uploads/sit",
+    "sources": [
+      {
+        "name": "breaking_defense",
+        "url": "https://breakingdefense.com/2026/12/space-firm-katalyst-to-demo-on-orbit-fuel-depot-for-space-force/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-034",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Oshkosh Defense tapped as second JLTV supplier for Marine Corps, firm says",
+    "summary": "<p><a href=\"https://breakingdefense.com/2026/12/oshkosh-defense-tapped-as-second-jltv-supplier-for-marine-corps-firm-says/\"><img width=\"1024\" height=\"576\" src=\"https://breakingdefense.com/wp-content/u",
+    "sources": [
+      {
+        "name": "breaking_defense",
+        "url": "https://breakingdefense.com/2026/12/oshkosh-defense-tapped-as-second-jltv-supplier-for-marine-corps-firm-says/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-035",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "The missing ingredient in AI-powered military intelligence is persistent satellite coverage",
+    "summary": "<p><a href=\"https://breakingdefense.com/2026/12/the-missing-ingredient-in-ai-powered-military-intelligence-is-persistent-satellite-coverage/\"><img width=\"800\" height=\"506\" src=\"https://breakingdefense",
+    "sources": [
+      {
+        "name": "breaking_defense",
+        "url": "https://breakingdefense.com/2026/12/the-missing-ingredient-in-ai-powered-military-intelligence-is-persistent-satellite-coverage/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-036",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "From Air Force One to Navy shipyards: A look at Rep. Joe Courtney’s congressional agenda",
+    "summary": "<p><a href=\"https://breakingdefense.com/2026/12/from-air-force-one-to-navy-shipyards-a-look-at-rep-joe-courtneys-congressional-agenda/\"><img width=\"1024\" height=\"576\" src=\"https://breakingdefense.com/",
+    "sources": [
+      {
+        "name": "breaking_defense",
+        "url": "https://breakingdefense.com/2026/12/from-air-force-one-to-navy-shipyards-a-look-at-rep-joe-courtneys-congressional-agenda/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-037",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "The Pentagon’s next base needs more than land",
+    "summary": "<p><a href=\"https://breakingdefense.com/2026/12/the-pentagons-next-base-needs-more-than-land/\"><img width=\"1024\" height=\"577\" src=\"https://breakingdefense.com/wp-content/uploads/sites/13/2018/07/M2A3-",
+    "sources": [
+      {
+        "name": "breaking_defense",
+        "url": "https://breakingdefense.com/2026/12/the-pentagons-next-base-needs-more-than-land/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-038",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "drone_warfare",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Beyond the tyranny of distance: Rethinking military readiness in the Pacific",
+    "summary": "<p><a href=\"https://breakingdefense.com/2026/12/beyond-the-tyranny-of-distance-rethinking-military-readiness-in-the-pacific/\"><img width=\"1024\" height=\"683\" src=\"https://breakingdefense.com/wp-content",
+    "sources": [
+      {
+        "name": "breaking_defense",
+        "url": "https://breakingdefense.com/2026/12/beyond-the-tyranny-of-distance-rethinking-military-readiness-in-the-pacific/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-039",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Defense tech industry bracing for funding contraction",
+    "summary": "<p><a href=\"https://breakingdefense.com/2026/12/defense-tech-industry-bracing-for-funding-contraction/\"><img width=\"1024\" height=\"577\" src=\"https://breakingdefense.com/wp-content/uploads/sites/13/2026",
+    "sources": [
+      {
+        "name": "breaking_defense",
+        "url": "https://breakingdefense.com/2026/12/defense-tech-industry-bracing-for-funding-contraction/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-040",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "USAF Accelerating 1,000-Mile-Range Air-To-Air Missile Program",
+    "summary": "<p>More about the Air Force Long Range Weapon is coming out into the light as the USAF looks to meet an \"aggressive\" delivery schedule.</p>\n<p>The post <a href=\"https://www.twz.com/air/usaf-accelerati",
+    "sources": [
+      {
+        "name": "the_war_zone",
+        "url": "https://www.twz.com/air/usaf-accelerating-1000-mile-range-air-to-air-missile-program",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-041",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "drone_warfare"
+    ],
+    "impact": "neutral",
+    "title": "Upgraded Tiger Mk III May Be This Attack Helicopter’s Last Roll Of The Dice",
+    "summary": "<p>The upgraded helicopter’s future may rest less on killing tanks than on intercepting one-way attack drones.</p>\n<p>The post <a href=\"https://www.twz.com/air/upgraded-tiger-mk-iii-may-be-this-attack",
+    "sources": [
+      {
+        "name": "the_war_zone",
+        "url": "https://www.twz.com/air/upgraded-tiger-mk-iii-may-be-this-attack-helicopters-last-roll-of-the-dice",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-042",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "drone_warfare"
+    ],
+    "impact": "neutral",
+    "title": "F-15EX Ordered FQ-44 To Fire AIM-120 At Live Target In Major Milestone For CCA Drone Program",
+    "summary": "<p>The F-15EX's role in the test is telling, as the jet is not even slated to control CCAs operationally, but it is clearly very well suited for the mission.</p>\n<p>The post <a href=\"https://www.twz.c",
+    "sources": [
+      {
+        "name": "the_war_zone",
+        "url": "https://www.twz.com/air/f-15ex-ordered-fq-44-to-fire-aim-120-at-live-target-in-major-milestone-for-cca-drone-program",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-043",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "defense_budget",
+      "arms_export",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ukraine's 2027 budget explained: Defense spending, social programs, and foreign aid gaps - The Kyiv Independent",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNQWF0ZlJNUjRXTHhRdVRUcFhJT01HVkNMUTdQTno2Mlh1M0tCVmNHZEVoRWpXUmxpcXlacjUzYVBTRHVUenl0cGliVGtwMTFwT05TdVhnSDVjTGdraGszTVV4aERiMi1acW5wLUFINU",
+    "sources": [
+      {
+        "name": "google_defense_budget",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQWF0ZlJNUjRXTHhRdVRUcFhJT01HVkNMUTdQTno2Mlh1M0tCVmNHZEVoRWpXUmxpcXlacjUzYVBTRHVUenl0cGliVGtwMTFwT05TdVhnSDVjTGdraGszTVV4aERiMi1acW5wLUFINUZHc1lyXzdMQWM5WG5WQ3R6QWRNYlg3U1VmVkhHamFSb2IxOGRnTUQyR25HeWIyRUJhS2ZoZy1ZM3dVMXpPbHEySXFmSQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-044",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "defense_budget",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "US Says Even a 54% Increase in Japan’s Defense Budget Is Not Enough: How China’s Military Buildup Is Reshaping Northeast Asian Security - economy.ac",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJd0ZtSlBYRk5KNEVUQ0VpY3UxczlBSzRsVGU0a1ltdTVZdnV1QlNrRTFnWE5nWVZDbVRIQ2c5OUE0WFlzRldNQk1SLXNyQ19KcVBFYTBWMA?oc=5\" target=\"_blank\">US Says E",
+    "sources": [
+      {
+        "name": "google_defense_budget",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJd0ZtSlBYRk5KNEVUQ0VpY3UxczlBSzRsVGU0a1ltdTVZdnV1QlNrRTFnWE5nWVZDbVRIQ2c5OUE0WFlzRldNQk1SLXNyQ19KcVBFYTBWMA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-045",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Trump threatens to veto defence budget bill over restrictions on war in Iran - Українська правда",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jTk9MeEhfMFo3XzRkWHg5OUF1MkRIN1N1dmRKNlJ1aDk5TWQtenNNMTVCZkZvZjM3ekFWdmtmWDVVRlZjNlhiMHUtYUZzOUllSzNweGh5YzM5RlJfaThPZk55U2_SAXBBVV95cUxNSV",
+    "sources": [
+      {
+        "name": "google_defense_budget",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jTk9MeEhfMFo3XzRkWHg5OUF1MkRIN1N1dmRKNlJ1aDk5TWQtenNNMTVCZkZvZjM3ekFWdmtmWDVVRlZjNlhiMHUtYUZzOUllSzNweGh5YzM5RlJfaThPZk55U2_SAXBBVV95cUxNSVoxXzBRRFNZcVBKS0cxbUZySVF5XzM4TzFBNm5YdENuMGZqb2QtLXAwaVd1cnc3cUNJTXh2Q0cwel9xaDJ0cnBtV1NFR3BXY2NROEFvWGthQndqNkxFWElrbGhwd29IM05xekNidnZ6?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-046",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "defense_budget",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Japan Increases Defense Budget 1.5-Fold as U.S. Demands More - 조선일보",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPVGkzZjF2alRMemJ1eEtGUVY3Q3RWOFZVOFZmaHh4RDB5cFlnMlJGZkstUWpURjlHWDNKZlVKNllXdEFGSG1CMVJIcFlBYUVjWVBqQ29obW81UjlhcWJOQkZVQ3pkczUtNDlZVTNxUT",
+    "sources": [
+      {
+        "name": "google_defense_budget",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVGkzZjF2alRMemJ1eEtGUVY3Q3RWOFZVOFZmaHh4RDB5cFlnMlJGZkstUWpURjlHWDNKZlVKNllXdEFGSG1CMVJIcFlBYUVjWVBqQ29obW81UjlhcWJOQkZVQ3pkczUtNDlZVTNxUTZHbkt2LW9BY1RCS0lEeUJsc0tFNUs?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-047",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Trump says he may veto defence spending Bill if it restricts military action in Iran - The Straits Times",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOdTB5N1pGZmh4WFJJdFJWUjFGdEl1RF81WG9obkgtWU1zX1JSdUhzWVlVdlBfaVVlRzdqYjZzbDVLYkhKR1JxSGNsRFVsMWxvMlJ2cHM2ZWpiT0xzSTZxVnJ4eGVCZTJ5SWk2OWNFaF",
+    "sources": [
+      {
+        "name": "google_defense_budget",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdTB5N1pGZmh4WFJJdFJWUjFGdEl1RF81WG9obkgtWU1zX1JSdUhzWVlVdlBfaVVlRzdqYjZzbDVLYkhKR1JxSGNsRFVsMWxvMlJ2cHM2ZWpiT0xzSTZxVnJ4eGVCZTJ5SWk2OWNFaFdYbEoxME1DSXlmRFNMd1doNll3M1VRTXV1OHh4X2c2X082aTRHZGFhZVZWUFpMdDlWalhaUUVGcFItSEROZlhwUDItT2Vzb2NHUUREaWlDRDNmTzZpNEVNX2x3WWYtdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "l3harris-2026-12-13-001",
     "date": "2026-12-13",
     "companies": [
@@ -436,6 +1368,24 @@
     ]
   },
   {
+    "id": "palantir-2026-12-13-023",
+    "date": "2026-12-13",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Will Palantir Be Paying a Dividend in 5 Years? - The Motley Fool",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOdkl0TnFJREhVaVBLUTE2MG9PYTFMU0dBR3JaVEE0SzdtSzF2WHp3MmpIZERnbkJNejBPNk1yQkZzSGR6R2ZPejYwMkN0V0hoVHI5alUxT2Fac2diXzJCLVp0S1ZQemxQR0tOZDk0WF",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdkl0TnFJREhVaVBLUTE2MG9PYTFMU0dBR3JaVEE0SzdtSzF2WHp3MmpIZERnbkJNejBPNk1yQkZzSGR6R2ZPejYwMkN0V0hoVHI5alUxT2Fac2diXzJCLVp0S1ZQemxQR0tOZDk0WF9KT29FX0pMTXpoTW41eFV4ZjVnQWlINUR6b3p3RkttdkJUdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "l3harris-2026-12-12-001",
     "date": "2026-12-12",
     "companies": [
@@ -667,6 +1617,26 @@
       {
         "name": "l3harris",
         "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ1FkaXJsRUNNRm5MajV4V0V6M194aHh5SzFfSmdEWGphN3Z2Z2pSTVZtZnBhRXhTQnR3SzlmWEN6VDdvLUswMklGWVZ1WUV1aXdiaVZpRFNXLTVLLWZ6S01lMDZNSUJxWERzd1UtLWNHc0tkdzQ2RUFiWjZNMmZtSVg3elVRbVQzeW52a2h4TEtVTTd3QTZyUnRlQXhuZngxa2dxaWhqWW5mOWYtY3ZfYjBkclBrZkpIaloyMi1LbGNFcWlFWVpWQTVVbWhySXFjdlE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2026-12-12-013",
+    "date": "2026-12-12",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Palantir CEO names two strongest AI stocks as Nvidia stock tumbles - TheStreet",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxONENiWkVpMFl4elo3SVd5NmtGREZnWEdsZ05RNUI0dUotdGlLWlpHb2dENXhsbFhkZjlVR1Q0NEVLZFhtT3V5SHJOQ1FObTZ0eER5OEpkNTB1dXNBSnNWMmdTNWxDaFN6UGxaaENPXz",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONENiWkVpMFl4elo3SVd5NmtGREZnWEdsZ05RNUI0dUotdGlLWlpHb2dENXhsbFhkZjlVR1Q0NEVLZFhtT3V5SHJOQ1FObTZ0eER5OEpkNTB1dXNBSnNWMmdTNWxDaFN6UGxaaENPXzBiQXp3MFJWWlB2MHJBQnJyRk1DTFJmQ3NzSzdqVUhwSV9tUUtlbU9KcjBZME5NVHZvcC03dTVxRVY?oc=5",
         "type": "rss"
       }
     ]
@@ -1753,6 +2723,67 @@
       {
         "name": "palantir",
         "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWFNfOTFCdjRoVjV2MHRIamhoMjU4cnN2bFpiSC1yWkV4WHZ4M0pUSElBMVQ4elVQb0hHNVE0MHYwMUlXbGYyM00wOUJaR1NlQUIyR3ZidjJvandhQTk3MHUtSWk0cnBtVU1Bc2U2VDBkelhjcDlUeUo2RVlXNHJXNmR6MWtRSGNmZHV6ZDllc1pvcG9YVkdNVVdidjNjYjh0YzJjRkJOOW1QOVZUc2QzNjZRbUwzNE03U2Vkc25ZR1ZCRkFvX2FHM0d0S29idHI2TlE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rtx-2026-12-11-057",
+    "date": "2026-12-11",
+    "companies": [
+      "rtx"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "RTX (RTX) Finished A $53 Million Massachusetts Radar Expansion - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQQXFoYnEtcXctUlNENXd0OFM3dFZuSWs3eld1elNLaUd3N3pUWGRrSXpnb3NSVlRLalFYOXliTVlNVVF3U0dRVGZIenFpdS1LV2FzYURQemx5cy1GMm9kbmdKOTIyeHV0ckV2VmFoMD",
+    "sources": [
+      {
+        "name": "rtx",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQXFoYnEtcXctUlNENXd0OFM3dFZuSWs3eld1elNLaUd3N3pUWGRrSXpnb3NSVlRLalFYOXliTVlNVVF3U0dRVGZIenFpdS1LV2FzYURQemx5cy1GMm9kbmdKOTIyeHV0ckV2VmFoMDlQcks3SEhEeF9rZDZNc1pjVzgyWVBBWFViN01ySjJIUHhzZjZzNUV3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hanwha_aero-2026-12-11-058",
+    "date": "2026-12-11",
+    "companies": [
+      "hanwha_aero"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Korens, Hanwha Aerospace join forces to target US defense market with auto parts technology - 헤럴드경제",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE9mX3JIZFYyNjFfbWQ2QmdGYzlNU1loZUtGMHVjMlhKclQzVWVCSGZBRmQxeF9zcUp0eDZpOWlodk4wdzRHdjRMTkN3Z3BvTEVlN3U2T1ctMA?oc=5\" target=\"_blank\">Korens, H",
+    "sources": [
+      {
+        "name": "hanwha_aero",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9mX3JIZFYyNjFfbWQ2QmdGYzlNU1loZUtGMHVjMlhKclQzVWVCSGZBRmQxeF9zcUp0eDZpOWlodk4wdzRHdjRMTkN3Z3BvTEVlN3U2T1ctMA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2026-12-11-059",
+    "date": "2026-12-11",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Embattled Brooklyn Arts Space Admits to ‘Grave Misstep’ After Palantir Party - The New York Times",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxObzFCRmIzQ3R5X3BnbWZ5TUMwRmJNNEhCVDNnaDVCYkN5MnctdWZPblVJVWxlNTZ1SVRwMFg3UUcyTzJ3bjctT2VJWktmZkg3RThLV3Q0V0s1WUVlVURnOWlNMFZDQWNKZXpHSm8xRV",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObzFCRmIzQ3R5X3BnbWZ5TUMwRmJNNEhCVDNnaDVCYkN5MnctdWZPblVJVWxlNTZ1SVRwMFg3UUcyTzJ3bjctT2VJWktmZkg3RThLV3Q0V0s1WUVlVURnOWlNMFZDQWNKZXpHSm8xRVl1MzlKYmN0Q0NpbGZHTEtXY0NlSQ?oc=5",
         "type": "rss"
       }
     ]

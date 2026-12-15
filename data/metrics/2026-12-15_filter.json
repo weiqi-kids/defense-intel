@@ -1,0 +1,16 @@
+{
+  "total_raw": 276,
+  "dup_title": 122,
+  "no_date": 0,
+  "too_old": 70,
+  "gate1_fail": 19,
+  "gate2_fail": 12,
+  "passed": 53,
+  "gate2_samples": [
+    "RTX Corporation (RTXSTOCK) Stock Price | RTXSTOCKUSDT Live Market Data and Trading - WEEX",
+    "RTX Sued Over Pension Offset For Early Retirees - Law360",
+    "RTX Outperforms Industry in the Past Month: Should You Buy? - Yahoo Finance",
+    "L3Harris Successfully Completes Static Fire of Extended Range Motor - L3Harris® Fast. Forward.",
+    "Is L3Harris Technologies Stock Underperforming the S&P 500? - Barchart.com"
+  ]
+}
