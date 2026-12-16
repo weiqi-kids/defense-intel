@@ -1,29 +1,246 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T03:22:04.162166Z",
-  "top_events": [],
+  "generated_at": "2026-12-16T18:34:28.306412Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "palantir-2026-12-16-024",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Mizuho maintains Palantir Technologies at Outperform, lowers price target to $230 from $245 - TradingView",
+      "companies": [
+        "palantir"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeDdLN05ReGl6M3A2V0NsSGF2NURMTjlkOVg0RXlsQUptekNiR21YYmVBcHFtN2pzaVlMX0E2Q0lSM1dtV0l3VnVfU2JPVEZkTHE4aFRiQ3haR05vNFNwd2kwci0zV19ZT3NyVFZya2t4RVdBSDV1aW5aRWl6WlU5X3hHQU9iUU9OQnhhYWdqMG5sQmFVczlLMFR1UFZScXZuNEhwbmJmLWRLRFJwTTU1U2dTU0h4ZnRWV3RuVjdfdUQ0UWRIRVZsUmJkX1ZIODhxbVZqTi0xWmRFWmN2a1p1UGtzTnc?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "l3harris-2026-12-16-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "L3Harris wins $6bn US Army tactical communications contract - Army Technology",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONVdwYTliZUZvUEQ0UjdQYk1iZEpnNHJZeUVyVmFMbUZKM1htOUdINHJlQmoyZHRQUDhvclFmTzhwRTZqeWZWTDFXS3c1LTh2M041cHNJcXg2SUNBMXZ6ZUd4MlltRjJjYWN1RkZnVldJZ2pvdUsxdEpwX2p0b1hzQ1gySQ?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "l3harris-2026-12-16-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "L3Harris Secures $6B Extension to U.S. Army Foreign Military Sales Communications Contract - Defense Mirror",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "arms_export",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc0psQlFKNVJEXzdqc01oOGZpTnV5aDFXNTY2OGNGNEpHNnlMczFaeUgxN2swR2NScm9RM25iWTQ0NkJjUFNDM2czMHY5REVtM0QydVZDbzdrQ3JER0FzN3ZLX3pxdVVYc29CYUxqVmtiWXJ4bUZOX3h2Y3Ftak5yTzNncFN3RkRHb3BnYnVvSkJNcFZvaTNUV3VkUWRvU0ZjQ0lXcHRsWXgzNllJaFZWWHdzb1k3MzdVV2gzOXI1MnpCc3BLTHc?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "rheinmetall-2026-12-16-009",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Rheinmetall tests uncrewed supply vehicle for U.S. Army - The Defence Blog",
+      "companies": [
+        "rheinmetall"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZE51QVpFWlZIbEtlT2lDMjV0bkRkYzRuTV9hbkRNX0FYOUJzUE8zRnhUc0dpdW85bnRUUkVTWDZpVFRMRUtuQ293cXlabmdJZ1BweHVuS2RzdHdBX3hHelZ4OVJEQ25zRE1HQ3pDX1VnNWdtZFhwY3VVc2JrY1lYQ2dFRk82OXPSAYwBQVVfeXFMTm1rMWVXR0hsaERhaGN3N1ZtR2ZNSkloX1o3UktaRUlnQU9PLXBxWkJ5bEFBbHUtNHVsSGVDWnB4RXVQTDZ2UkVjUzdmQVd3WjUwUTBkT1A0eGxkY3hrLUFjTTNPQXdQZS1wdUxRUHh4ZGR2MEJGOEg0a1lYQTZXeldLRy1yME9xYXh4MUo?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "rheinmetall-2026-12-16-012",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Rheinmetall Gets a New Order for Skyranger 35 Air Defense Systems, Which It Also Supplies to Ukraine - Оборонка",
+      "companies": [
+        "rheinmetall"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "missile_defense",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVzJCc0NQOVpId3E5Sk43TzQ4UHRLUHVBMzVpSkF2dVJ0X0NfTmlIS0tRVnRJRGUyd1I5T0p3SU80S21IWlAxczNIYlM5NWxLWXZNakVGOHF3RzNmRG85NU9HaTJKTzlYZ1R0ZXlfOWpQRVprSDVNLTl6Ni1IUFJDZDF0OEJNaWtWWDIzStIBkgFBVV95cUxQR1ZOeE43WXFiZlBVcENrSndfQW1NUmZVVjF6N183UWZqcTdldWk3NU9yOU45U3JjbVZkLTdNSERNR25iM2pnX2swQU92SFZELTNLcFZidXJ1ejVYZDNoTFBEQ1dkWGdPS0pyN24zWWZNZWY3ZHFyclhiQ29vV0FWOU42anlyLUVmUHhrNVBYenR1Zw?oc=5"
+    }
+  ],
   "anomalies": [],
-  "topic_trends": {},
+  "topic_trends": {
+    "industry_general": {
+      "today": 19,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 12,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.08,
+      "sentiment_7d_avg": null
+    },
+    "arms_export": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.5,
+      "sentiment_7d_avg": null
+    },
+    "missile_defense": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "drone_warfare": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
   "supply_chain_activity": [],
   "stats": {
-    "total_events": 0,
+    "total_events": 34,
     "sentiment_distribution": {
-      "positive": 0,
-      "neutral": 0,
-      "negative": 0
+      "positive": 2,
+      "neutral": 30,
+      "negative": 2
     },
-    "top_companies": [],
-    "top_topics": []
+    "top_companies": [
+      {
+        "id": "rheinmetall",
+        "count": 10
+      },
+      {
+        "id": "palantir",
+        "count": 7
+      },
+      {
+        "id": "l3harris",
+        "count": 5
+      },
+      {
+        "id": "elbit",
+        "count": 5
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 19
+      },
+      {
+        "id": "earnings",
+        "count": 12
+      },
+      {
+        "id": "missile_defense",
+        "count": 5
+      },
+      {
+        "id": "arms_export",
+        "count": 2
+      },
+      {
+        "id": "drone_warfare",
+        "count": 1
+      }
+    ]
   },
   "filter_audit": {
-    "total_raw": 273,
-    "dup_title": 122,
-    "too_old": 63,
-    "gate1_blocked": 15,
-    "gate2_blocked": 7,
-    "passed": 66,
-    "pass_rate": "43.7%",
-    "gate2_block_rate": "4.6%",
+    "total_raw": 546,
+    "dup_title": 264,
+    "too_old": 123,
+    "gate1_blocked": 33,
+    "gate2_blocked": 19,
+    "passed": 107,
+    "pass_rate": "37.9%",
+    "gate2_block_rate": "6.7%",
     "gate2_samples": [
       "Why Is Elbit Systems Stock Soaring Monday? - Elbit Systems (NASDAQ:ESLT) - Benzinga",
       "Palantir Billionaire Peter Thiel Buys an AI Index Fund That Can Crush the S&P 500 in 2027 (and Beyon",
@@ -34,15 +251,15 @@
     "alert": false
   },
   "llm_analysis": {
-    "summary": "2026-12-16 無國防產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "summary": "今日共 34 則事件，焦點為萊茵金屬、Palantir Technologies、L3Harris Technologies相關動態：「Mizuho maintains Palantir Technologies at Outperform, low...」。主要關注主題為國防航太通用、財報、飛彈防禦，市場情緒中性。",
     "signals": [
       {
-        "text": "今日無重大異常訊號，產業動態平穩。",
-        "level": "green"
+        "text": "Mizuho maintains Palantir Technologies at Outperform, lowers price target to ...（財報）",
+        "level": "red"
       },
       {
-        "text": "建議持續監控後續發展動態。",
-        "level": "green"
+        "text": "L3Harris wins $6bn US Army tactical communications contract - Army Technology（財報、國防航太通用）",
+        "level": "yellow"
       }
     ]
   },

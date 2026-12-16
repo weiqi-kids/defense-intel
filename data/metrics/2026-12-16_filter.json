@@ -1,11 +1,11 @@
 {
-  "total_raw": 273,
-  "dup_title": 122,
+  "total_raw": 546,
+  "dup_title": 264,
   "no_date": 0,
-  "too_old": 63,
-  "gate1_fail": 15,
-  "gate2_fail": 7,
-  "passed": 66,
+  "too_old": 123,
+  "gate1_fail": 33,
+  "gate2_fail": 19,
+  "passed": 107,
   "gate2_samples": [
     "Why Is Elbit Systems Stock Soaring Monday? - Elbit Systems (NASDAQ:ESLT) - Benzinga",
     "Palantir Billionaire Peter Thiel Buys an AI Index Fund That Can Crush the S&P 500 in 2027 (and Beyon",
