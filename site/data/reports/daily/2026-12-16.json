@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T03:22:04.162166Z",
+  "top_events": [],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 0,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 273,
+    "dup_title": 122,
+    "too_old": 63,
+    "gate1_blocked": 15,
+    "gate2_blocked": 7,
+    "passed": 66,
+    "pass_rate": "43.7%",
+    "gate2_block_rate": "4.6%",
+    "gate2_samples": [
+      "Why Is Elbit Systems Stock Soaring Monday? - Elbit Systems (NASDAQ:ESLT) - Benzinga",
+      "Palantir Billionaire Peter Thiel Buys an AI Index Fund That Can Crush the S&P 500 in 2027 (and Beyon",
+      "What's Going On With Palantir Tech Stock on Tuesday? - Benzinga",
+      "The 2027 AI Stock Playbook: What to Buy, Hold, and Avoid - The Globe and Mail",
+      "Fastly vs. Palantir Technologies: Which Stock Is a Better Buy for 2027? - Nasdaq"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "2026-12-16 無國防產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "signals": [
+      {
+        "text": "今日無重大異常訊號，產業動態平穩。",
+        "level": "green"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

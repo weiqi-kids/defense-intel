@@ -1,0 +1,16 @@
+{
+  "total_raw": 273,
+  "dup_title": 122,
+  "no_date": 0,
+  "too_old": 63,
+  "gate1_fail": 15,
+  "gate2_fail": 7,
+  "passed": 66,
+  "gate2_samples": [
+    "Why Is Elbit Systems Stock Soaring Monday? - Elbit Systems (NASDAQ:ESLT) - Benzinga",
+    "Palantir Billionaire Peter Thiel Buys an AI Index Fund That Can Crush the S&P 500 in 2027 (and Beyon",
+    "What's Going On With Palantir Tech Stock on Tuesday? - Benzinga",
+    "The 2027 AI Stock Playbook: What to Buy, Hold, and Avoid - The Globe and Mail",
+    "Fastly vs. Palantir Technologies: Which Stock Is a Better Buy for 2027? - Nasdaq"
+  ]
+}
