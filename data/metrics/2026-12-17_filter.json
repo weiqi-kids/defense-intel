@@ -1,0 +1,16 @@
+{
+  "total_raw": 274,
+  "dup_title": 117,
+  "no_date": 0,
+  "too_old": 61,
+  "gate1_fail": 20,
+  "gate2_fail": 17,
+  "passed": 59,
+  "gate2_samples": [
+    "RTX Corporation (RTX.SW) interactive stock chart - Yahoo Finance UK",
+    "RTX Corporation (RTX.SW) options chain - Yahoo Finance UK",
+    "RTX Corporation (RTX.SW) Stock Forum & Discussion - Yahoo Finance - Yahoo! Finance Canada",
+    "L3Harris Technologies, Inc. Stock 12‑Month Price Target Cut to $324.81, Implies 24% Upside - Trading",
+    "L3Harris Successfully Completes Static Fire of Extended Range Motor - L3Harris® Fast. Forward."
+  ]
+}
