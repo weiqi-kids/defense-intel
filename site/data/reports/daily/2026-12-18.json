@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T14:34:08.183594Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "rtx-2026-12-18-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "News | RTX's Raytheon awards GM Defense contract for Tomahawk components - RTX Corporation",
+      "companies": [
+        "rtx"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWkh1cHFFRWR2TUt0SkNiU3RiOFFmMmtaUldsYUtUS2VMX0lYalcteG5EbGx3dDR2YmxMc0RjZEplUUVmU28tS213M0I2eXpnLUJ4MjVnX0txSnV3SjU1dVZnVGFZd1g2aHJGajZMU2ZnYnp6cFM4WElyeV9tbS0zb0swNWJRSnFjSFdaMWR4aU1uWlZjQ3JKSGNzcmVGazIySDA4ZWxQbTRsdzZnalJ1UUpR?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "rtx-2026-12-18-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "RTX taps GM to make Tomahawk cruise missile parts (RTX:NYSE) - Seeking Alpha",
+      "companies": [
+        "rtx"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRXJOdk5BbkJCQ0FrbW96b21iUFFwLUN0dXRBa2trc1NFQThZay1Lbk16Vk93T2tBT0x6WUhzdXpyM2plVEpFQ1djYUZ4alk0OXV0QTBHcUJmU2JvVllock9lVmJaaWVxTWlnekVEZU83QUV6TWlVckpGVDZqNjBDdWpoUUFlODRBenVhRENrSFM?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "rtx-2026-12-18-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "GM to make Tomahawk missile parts for RTX - Breakingthenews.net",
+      "companies": [
+        "rtx"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd21hbXdrcVVPV1gyNVh6UVFad1BPelVOVC1KenlwU1lkQW1RZ1VyYXQzS3p4Y2VTcmpVQ0RLQzRhRl9XYTlScXBLcXB0N0tKWGtRVFN2Q2lhODhNUWdDTG9vbmxlSFhWR3JWck1yemRfQ1pwZC1lbmcxMDhpc3R6YXI3OTMwU1JzZ2xEc3ZPcw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-18-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Can LMT's PAC-3 Edge Development Boost Its Missile Defense Business? - Zacks Investment Research",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "missile_defense",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRjlocVpVdkQ0dmI0SUZMdVU0MTBwZFpaQXpJVXhVa1lBOXNLXzg1aEdpSXNsSHdzazNjVklQa2hVelFBVTFjUVhoM2lQVTlHLTZOZXpKQUhBUy1pc1d2Vk9sQ1ROckM1RnJtRnBJTjRxdUVyaktxZ25fellSb09ldGw1d19WMTJzd1R5QjhadTk0V2w3N3FQNDB1MFJrendhMVotZUtnYkw1MW8?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "rtx-2026-12-18-007",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "General Motors to Manufacture Tomahawk Cruise Missile Parts for Raytheon - www.marketscreener.com",
+      "companies": [
+        "rtx"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV28xWjRuSXMxNm1zZHFwNXVpWDdCN2J3cmZlS0w1SHVmUS00V0xqY21Nd1BrelZHTXZjc0EyWkN0WW9rdklSenNna1dSQTdCVDZKbGtSWTNTcWNuLVQ4aFBCZzR0eEpGOVRPc015SzhSbktUWmpTT0Ric1VtZlVNR3ZsbFMtdGZvcWZ4S3dTNjdLYmNfbGZXalBYdWI5RmlqV19iQ2diU3p5UmJ3cUJ5VEx6ZXE3Z05DRXU3TEhYRUtuTUk?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 21,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.02,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 19,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.03,
+      "sentiment_7d_avg": null
+    },
+    "missile_defense": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "drone_warfare": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 37,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 34,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "rheinmetall",
+        "count": 7
+      },
+      {
+        "id": "rtx",
+        "count": 6
+      },
+      {
+        "id": "palantir",
+        "count": 6
+      },
+      {
+        "id": "l3harris",
+        "count": 5
+      },
+      {
+        "id": "elbit",
+        "count": 3
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 21
+      },
+      {
+        "id": "industry_general",
+        "count": 19
+      },
+      {
+        "id": "missile_defense",
+        "count": 3
+      },
+      {
+        "id": "drone_warfare",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 277,
+    "dup_title": 105,
+    "too_old": 60,
+    "gate1_blocked": 21,
+    "gate2_blocked": 15,
+    "passed": 76,
+    "pass_rate": "44.2%",
+    "gate2_block_rate": "8.7%",
+    "gate2_samples": [
+      "GM said to make Tomahawk missile parts for RTX - Breakingthenews.net",
+      "RTX Corporation (RTX.SW) interactive stock chart - Yahoo Finance UK",
+      "RTX Corporation (RTX.SW) Seasonal returns chart - Yahoo Finance UK",
+      "RTX Corporation (RTX.SW) options chain - Yahoo Finance UK",
+      "L3Harris Technologies, Inc. Stock 12‑Month Price Target Cut to $324.81, Implies 24% Upside - Trading"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 37 則事件，焦點為萊茵金屬、RTX、Palantir Technologies相關動態：「News | RTX's Raytheon awards GM Defense contract for Toma...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "News | RTX's Raytheon awards GM Defense contract for Tomahawk components - RT...（財報、國防航太通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "RTX taps GM to make Tomahawk cruise missile parts (RTX:NYSE) - Seeking Alpha（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
