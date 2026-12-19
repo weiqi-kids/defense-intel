@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-19",
+  "date_range": {
+    "start": "2026-12-13",
+    "end": "2026-12-19"
+  },
+  "generated_at": "2026-12-19T13:45:27.532199Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "elbit-2026-12-13-009",
+      "date": "2026-12-13",
+      "title": "Germany set to approve record €7 billion arms deal with Israel’s Elbit despite domestic opposition - Ynetnews",
+      "importance_score": 0.9
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 78,
+      "last_week": 105,
+      "week_over_week_change": "-26%",
+      "sentiment_this_week": -0.02
+    },
+    "earnings": {
+      "this_week": 78,
+      "last_week": 64,
+      "week_over_week_change": "+22%",
+      "sentiment_this_week": 0.01
+    },
+    "drone_warfare": {
+      "this_week": 8,
+      "last_week": 17,
+      "week_over_week_change": "-53%",
+      "sentiment_this_week": 0.0
+    },
+    "arms_export": {
+      "this_week": 4,
+      "last_week": 3,
+      "week_over_week_change": "+33%",
+      "sentiment_this_week": 0.75
+    },
+    "defense_budget": {
+      "this_week": 3,
+      "last_week": 7,
+      "week_over_week_change": "-57%",
+      "sentiment_this_week": 0.0
+    },
+    "missile_defense": {
+      "this_week": 11,
+      "last_week": 5,
+      "week_over_week_change": "+120%",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "l3harris": {
+      "event_count": 19,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "rheinmetall": {
+      "event_count": 26,
+      "sentiment_avg": 0.0,
+      "rank": 2
+    },
+    "hanwha_aero": {
+      "event_count": 7,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "elbit": {
+      "event_count": 31,
+      "sentiment_avg": 0.16,
+      "rank": 1
+    },
+    "palantir": {
+      "event_count": 26,
+      "sentiment_avg": -0.08,
+      "rank": 3
+    },
+    "rtx": {
+      "event_count": 9,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "leonardo": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 361,
+        "last": 367,
+        "change_pct": -1.6
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-13",
+      "event_count": 25,
+      "sentiment_avg": 0.12
+    },
+    {
+      "date": "2026-12-14",
+      "event_count": 55,
+      "sentiment_avg": 0.03
+    },
+    {
+      "date": "2026-12-15",
+      "event_count": 68,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-16",
+      "event_count": 51,
+      "sentiment_avg": -0.02
+    },
+    {
+      "date": "2026-12-17",
+      "event_count": 82,
+      "sentiment_avg": 0.01
+    },
+    {
+      "date": "2026-12-18",
+      "event_count": 66,
+      "sentiment_avg": 0.02
+    },
+    {
+      "date": "2026-12-19",
+      "event_count": 14,
+      "sentiment_avg": 0.0
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-13 ~ 2026-12-19）共 361 則事件，重點為「Germany set to approve record €7 billion arms d...」。國防航太通用、財報、飛彈防禦為本週焦點話題。",
+    "watchlist": [
+      {
+        "company": "L3Harris Technologies",
+        "reason": "本週出現 19 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "萊茵金屬",
+        "reason": "本週出現 26 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "韓華航太",
+        "reason": "本週出現 7 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

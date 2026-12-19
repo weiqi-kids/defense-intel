@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T13:45:27.432972Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "l3harris-2026-12-19-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Grace Meng reports Alphabet buys and L3Harris stock sale - Investing.com",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYWxwZ0RJNURFa3BvZUZYRmtkbFp3aVF0b1lTOFctcGtlVW10RGQ2eG54Y2p4QjJsNmRjdW1mZWI2OTNmNThxZHFBVGFfMHhBTTlRRGJDSGpWNUxRMFFrdDNSR2F2VDhIY1J2dF9NUU1oVEtiUFdkbW1WaU93SjFUdVVOMk5vMjVqRFBDcU9mYTBIT2VKTThCVXc5dDYzczVXV2NKS1BidF84VFhtV1NSUTZ6RQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "l3harris-2026-12-19-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Grace Meng reports Alphabet purchases, L3Harris sale - Investing.com",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZGJfZEdlcEQ2Z2N3aEdMazhianFLMEV6ejhyc3pJQ2tkQUhMV28xQ1Utenl0M0RrbHZGTXlRY1VQd0gzQnQ2MXB1Nk5YRWFtZmFndVI1WTJGclM3SlVoUXM4RXBFNkZabUZGeDRZYWhjbFQyVUNPZkd4RzVXWDN3WUNwa0M3QXJCZ0d5VmRBYXNZT0NxdDhIMVZ2VTVmbktGWm15LTlWblJkTnNJ?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "rheinmetall-2026-12-19-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Rheinmetall Plans Florida Shipyard to Build Frigates for US Navy - The Defense Post",
+      "companies": [
+        "rheinmetall"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRkhjSU1xNkNPZmtmT2g2NmpmOGIwTkJVNEVPdTF5ZzNYbS1GZHJMeW9CRkQwTEdmaGJDdGpWNmZvcVNjeHQ0a2lIbFJIT1RqZTlMZExMSEZvMEZ2amEwOG1kUXBqTnpzUDB1bEtlN2lvSzZ6THc4RFI5V0VCcGxSbjdqaWdzYTVGLUd6MTJYcTI3Q29uWUJOdkFTM3VTZFVvTkRwYllR?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "rheinmetall-2026-12-19-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Indra signs an agreement with Rheinmetall to supply military trucks to the Armed Forces - Atalayar",
+      "companies": [
+        "rheinmetall"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQelFiV2JneXNhOTlidklOQXdaTFlhU1Zva3IzX3RjczU2VFdaWjBiZTQtNTFJcDJaUFJmdEsyTWxtOFFLcmNyUzk1eEdVNTFBVC0xMWc1S0RNZm55Wi03UFU1N052clQ1SnUwal9HcjZVOXFyNFkyV2xkd0tsS3lUd0RPQldhRERPejd6TjRJNk16REJOeF9mdkNXMW5NdDY4VE5yNlNmVXpRQ09vQUhMenZ1d1BfcDlaSzB6OGJlRFBnUVViQUNyM0xDSi1YMWdFTUpyR0REU0pfSk1uZkhZR3J5Z2dJTWh1R2VoRU54b25JZjhC?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "rheinmetall-2026-12-19-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Is Rheinmetall building a shipyard in Tampa? Only if the Navy buys its frigate; 1,700 jobs are projected - Nacionale",
+      "companies": [
+        "rheinmetall"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMnV2TVEwQVdxejBVSkUzWDdMRTQ4T1kzQ1UtTXJlaFZBQVIzVE0tRGhsRWY3UThGT2lmZ3lIR0o4S1ZROTFqNHlZTktBdG5COFQ5Y29sb0dIOGd5bE9zUXp5SHhFUVBzMDlYb0lqZ0J2eWs1ZEx6b0dDQ0xfWVhLblpibC1TbmpqQXB3Z09LME9aNWYzaWxFaUxRSEFTU2RIZ2Y2NzVDbFowTHJzUWc?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 11,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 14,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 14,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "palantir",
+        "count": 5
+      },
+      {
+        "id": "l3harris",
+        "count": 4
+      },
+      {
+        "id": "rheinmetall",
+        "count": 4
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 11
+      },
+      {
+        "id": "industry_general",
+        "count": 5
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 276,
+    "dup_title": 131,
+    "too_old": 54,
+    "gate1_blocked": 21,
+    "gate2_blocked": 18,
+    "passed": 52,
+    "pass_rate": "35.9%",
+    "gate2_block_rate": "12.4%",
+    "gate2_samples": [
+      "RTX Corporation (RTX.SW) interactive stock chart - Yahoo Finance UK",
+      "RTX Corporation (RTX.SW) Seasonal returns chart - Yahoo Finance UK",
+      "RTX Corporation (RTX.SW) options chain - Yahoo Finance UK",
+      "Grace Meng reports Alphabet buys, L3Harris stock sale - Investing.com",
+      "L3Harris Technologies, Inc. Stock 12‑Month Price Target Cut to $324.81, Implies 24% Upside - Trading"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 14 則事件，焦點為Palantir Technologies、L3Harris Technologies、萊茵金屬相關動態：「Grace Meng reports Alphabet buys and L3Harris stock sale ...」。主要關注主題為財報、國防航太通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Grace Meng reports Alphabet buys and L3Harris stock sale - Investing.com（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "Grace Meng reports Alphabet purchases, L3Harris sale - Investing.com（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
