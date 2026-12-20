@@ -1,0 +1,16 @@
+{
+  "total_raw": 276,
+  "dup_title": 153,
+  "no_date": 0,
+  "too_old": 56,
+  "gate1_fail": 21,
+  "gate2_fail": 17,
+  "passed": 29,
+  "gate2_samples": [
+    "RTX Corporation Price, RTXc Price, Live Charts, and Marketcap - Coinbase Argentina - Coinbase",
+    "RTX Corporation (RTX.SW) interactive stock chart - Yahoo Finance UK",
+    "RTX Corporation (RTX.SW) Seasonal returns chart - Yahoo Finance UK",
+    "RTX Corporation (RTX.SW) options chain - Yahoo Finance UK",
+    "L3Harris Technologies, Inc. Stock 12‑Month Price Target Cut to $324.81, Implies 24% Upside - Trading"
+  ]
+}

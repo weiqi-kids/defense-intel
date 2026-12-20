@@ -1,5 +1,263 @@
 [
   {
+    "id": "rtx-2026-12-20-001",
+    "date": "2026-12-20",
+    "companies": [
+      "rtx"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "RTX Corporation (RTX.SW) balance sheet – Yahoo Finance - Yahoo Finance Singapore",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wcWQtTU14bzZUd3hUa2g4VFlrbjNrX0VYNkRpZENydmxBanJVeURKRjFjX29RRlZvRzNuUWp0b1gyLXROYmZ2aWZ2blVtcy04T0M3bkw2OXBkT0lnYnVxY2pqbkxfR3M?oc=5\" targ",
+    "sources": [
+      {
+        "name": "rtx",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wcWQtTU14bzZUd3hUa2g4VFlrbjNrX0VYNkRpZENydmxBanJVeURKRjFjX29RRlZvRzNuUWp0b1gyLXROYmZ2aWZ2blVtcy04T0M3bkw2OXBkT0lnYnVxY2pqbkxfR3M?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "l3harris-2026-12-20-002",
+    "date": "2026-12-20",
+    "companies": [
+      "l3harris"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "What Does L3Harris Technologies (LHX) $1 Billion Virginia Expansion Mean? - Simply Wall St",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT3QzemZQTVVzbFl0ejVwTml2M0dQLUYydnI4emVvX0VhQzlIZmUzdFJGWGswV3hQX0xPVTJkUVpPLW5yOFFLZEJfb1pCUVNKVm1PTzhIUEFaNzdFc1diZWNRZy1vMlA4Sy1lbC0xbG",
+    "sources": [
+      {
+        "name": "l3harris",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT3QzemZQTVVzbFl0ejVwTml2M0dQLUYydnI4emVvX0VhQzlIZmUzdFJGWGswV3hQX0xPVTJkUVpPLW5yOFFLZEJfb1pCUVNKVm1PTzhIUEFaNzdFc1diZWNRZy1vMlA4Sy1lbC0xbGRSYlBNdHp4LUVkS080cDYzM09CUnM5ZEl0NDhVS0FteUd3Zm41N0FyeXl5Y3lTYTNyYlRYbWZ5UjVyQnpab1YyZWVld2E3RExLNjI0N2x1c2lfbjl1alhyV09jVElWd0swLW1JYVVxTk5sQdIB3wFBVV95cUxOX2tEdl9udVlEb3N3YThSdTlvQ25JdGlmNXFpRGZJMG5oSEhCeWQyRDFVR2QwMUdQblFCTEhEMTNvMWJKV3RzMFk4U1B4NXNrdWRvOElUZ0N1WmJockxZejZFTUVscXROdWM3T2gza2Etc0dPNFRUTGx2NlVNTUxvNXYzcHVfejVPRmZLdEZRNWVsRndGNEdrN3c2YzVGOE05TWF4REtvRFUzbVJSVlNscnpja2JBMWxzUUhubGd1TjdrZWo1NmFlYUtqNmtlLXZWdER2aVBhRUtudzUwTDlr?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "l3harris-2026-12-20-003",
+    "date": "2026-12-20",
+    "companies": [
+      "l3harris"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "L3Harris Starts $1 Billion Expansion to Triple Virginia Rocket Motor Campus - The Defense Post",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQVjFaSWNyR29wMVhPRmVZVXhRX1pYZ21KLVdENHEzeTRYYUVGZWVvVmV6V0NrZzM1bWJwRktzSXY1ZzZzdUVyQmhnTFhmeGRWUllSeURyRng1amdnSy1naURVaW9fdzVIbVNIdGdFN3",
+    "sources": [
+      {
+        "name": "l3harris",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVjFaSWNyR29wMVhPRmVZVXhRX1pYZ21KLVdENHEzeTRYYUVGZWVvVmV6V0NrZzM1bWJwRktzSXY1ZzZzdUVyQmhnTFhmeGRWUllSeURyRng1amdnSy1naURVaW9fdzVIbVNIdGdFN3pQOVNIa3RWb0lqcEZ5X3RIVzkzVkVxNFBvUUF4ZnFHOXQ2R0JDZjN0cUR1V1hGZTZqX2ZpVk95dUpMbUlpZnJVVkFsbw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "l3harris-2026-12-20-004",
+    "date": "2026-12-20",
+    "companies": [
+      "l3harris"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "L3Harris expands on two fronts: $1 billion rocket motor campus and doubled submarine power capacity - Defence Industry Europe",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNZXQ3RTFteXNoU0xIQ1ZFYWU5R05Nbm5yNi1XLWpHLUZqYUFlODZnSF93S3g5cnN6QUUwcEljYldqNWdHcTJ0SFF2U2R0ZURxd0E3NWw5OERubUpWMXNadDJ3VFZTVHZWdlFmY3pvU1",
+    "sources": [
+      {
+        "name": "l3harris",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZXQ3RTFteXNoU0xIQ1ZFYWU5R05Nbm5yNi1XLWpHLUZqYUFlODZnSF93S3g5cnN6QUUwcEljYldqNWdHcTJ0SFF2U2R0ZURxd0E3NWw5OERubUpWMXNadDJ3VFZTVHZWdlFmY3pvU1RWcXpnQm10eWgzLTloNF80allhSTV6Vi1ZVjhxR2t6ZFBfdVJMc1BXS0lod2NaYmhWbU5tZnF4Q01tNGFqUFBUUkg1WWR3bVQzdHYxbXp6MmV3eVZK?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rheinmetall-2026-12-20-005",
+    "date": "2026-12-20",
+    "companies": [
+      "rheinmetall"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Rheinmetall (XTRA: RHM) Shares Down Nearly 50% Over One Year As Kassel Acquisition Widens Valuation Debate - Foreign Policy Journal",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOTFSWEc0MUdjNnc4TDhFOG00ZWhMbWVGOGJwVkFpNVlCMHUxUFpfZ3JQcWduNHQ3dGI3T0tFN1NvRDZvUzRwNGhqTkdjTVMta2Z0dGtRV3U5QkptZks2X0hOQnVZeVlqbmxwU1ZyVU",
+    "sources": [
+      {
+        "name": "rheinmetall",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOTFSWEc0MUdjNnc4TDhFOG00ZWhMbWVGOGJwVkFpNVlCMHUxUFpfZ3JQcWduNHQ3dGI3T0tFN1NvRDZvUzRwNGhqTkdjTVMta2Z0dGtRV3U5QkptZks2X0hOQnVZeVlqbmxwU1ZyVU85SHpxRno5dTBUUm4yUXBkWi1uWS1DeDh0bzFvLUZ2T3BSTlFDakZiQl8wZUdma0Z6dXVlQ0hxamRWWVYtNjFFM0dJdm1HODBtWi1SckMzbEx2LXR2bmNXZWJlWW1UVGZTckc0Uk43MjdPVXFILVBPbnhMMFBHdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rheinmetall-2026-12-20-006",
+    "date": "2026-12-20",
+    "companies": [
+      "rheinmetall"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Indra Signs Deal for Over 200 Rheinmetall Trucks to Carry Spanish Army Systems - The Defense Post",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZFFJT1lmaGxUSThZczhYTjhsQm1iZk5pd1lTYmRsenZ4Y1NKMTdza0RDNUd3TmVTa3o2X0daaWd4ZTdIcTVBaXZyMjB2cElXNnhKa2FJTVFfSV93SHFsaEZwYWRSUDd0U2ZYV0k5T1",
+    "sources": [
+      {
+        "name": "rheinmetall",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZFFJT1lmaGxUSThZczhYTjhsQm1iZk5pd1lTYmRsenZ4Y1NKMTdza0RDNUd3TmVTa3o2X0daaWd4ZTdIcTVBaXZyMjB2cElXNnhKa2FJTVFfSV93SHFsaEZwYWRSUDd0U2ZYV0k5T1dXYm9QcWdubmxvZjhILVBHQmg0dWsxNFNWWXpfT09GTHhFYzdHWS1sM0FpQ0NoYXNJZmE0LUNTMDhDTU9sbFFieGZtV0VlbFc1?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rheinmetall-2026-12-20-007",
+    "date": "2026-12-20",
+    "companies": [
+      "rheinmetall"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Latvia wants to abandon Rheinmetall project. Estonia has already said no - Defence24.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQN0JJSjFDWVFFSWd3RFprZzRma3RWaWxPQ0tMUVNGd0Q1M1hiZUQzbmgzdjhUVnkzQ1BzbHlCaG9hOWtKOFhDMTVaQnNzRTVRSGhtNzFBNFFZTHlUUHVQVGFmeGx2aGcwYlJCRVo5TH",
+    "sources": [
+      {
+        "name": "rheinmetall",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN0JJSjFDWVFFSWd3RFprZzRma3RWaWxPQ0tMUVNGd0Q1M1hiZUQzbmgzdjhUVnkzQ1BzbHlCaG9hOWtKOFhDMTVaQnNzRTVRSGhtNzFBNFFZTHlUUHVQVGFmeGx2aGcwYlJCRVo5THE0ZXp1NElxczRPZ0VfTTRGR2xzSnNyZmhlYUc2SzFJNmUyb0NsLWNtVktxTHRubjhEcTNFcA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "elbit-2026-12-20-008",
+    "date": "2026-12-20",
+    "companies": [
+      "elbit"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Finland chooses Elbit's ATMOS despite political opposition to Israeli arms purchases - CTech",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIZHZPTjFyMmIwbzlJRVlIa3BoUEZnaHl0cXVOWVd2bkVZaXVHT0drV25WdktPdHFZOTB6eFJ4YlRoalh3dmVzZG9IV0ZxQWplMG1zeE54UWpQT0Q1QTBUTEkzMkk0WWs?oc=5\" targ",
+    "sources": [
+      {
+        "name": "elbit",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIZHZPTjFyMmIwbzlJRVlIa3BoUEZnaHl0cXVOWVd2bkVZaXVHT0drV25WdktPdHFZOTB6eFJ4YlRoalh3dmVzZG9IV0ZxQWplMG1zeE54UWpQT0Q1QTBUTEkzMkk0WWs?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-20-009",
+    "date": "2026-12-20",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Finland turns to Israeli artillery to deter Russia despite political backlash - The Jerusalem Post",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fS01uUDFuVldaZEw0cWZ0ZTRvc2lSWHEtVERDcVJBdnFFUFV1eEtGTXJyeWh5WGZEcmhMODR6ZVg0aXhudTRjeHo2cFZsLXpIOHE4M2ZQRnVaZDJ4TVQyeUQ2Zw?oc=5\" target=\"_",
+    "sources": [
+      {
+        "name": "elbit",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fS01uUDFuVldaZEw0cWZ0ZTRvc2lSWHEtVERDcVJBdnFFUFV1eEtGTXJyeWh5WGZEcmhMODR6ZVg0aXhudTRjeHo2cFZsLXpIOHE4M2ZQRnVaZDJ4TVQyeUQ2Zw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "elbit-2026-12-20-010",
+    "date": "2026-12-20",
+    "companies": [
+      "elbit"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Finland Acquires Elbit Systems' ATMOS Howitzers for Coastal Defense - Israel Defense",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTFAyMVFhOWN0Yk94ZXNNU0dxcUhCZVVWc1V1ZDZRcmdoTEFQaUtXb0k2b2VjVFpZQUNaN0w4UUpqUTBsTTZVd3hrQTU5UVA3Mll5MHBzbWlDU1Y?oc=5\" target=\"_blank\">Finland ",
+    "sources": [
+      {
+        "name": "elbit",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAyMVFhOWN0Yk94ZXNNU0dxcUhCZVVWc1V1ZDZRcmdoTEFQaUtXb0k2b2VjVFpZQUNaN0w4UUpqUTBsTTZVd3hrQTU5UVA3Mll5MHBzbWlDU1Y?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-20-011",
+    "date": "2026-12-20",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "Stanley Druckenmiller Hasn’t Returned to Nvidia Yet. But He Just Opened a Position in This High-Growth AI Big Spender. - The Globe and Mail",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwJBVV95cUxQcTZiUnJ6bGs3LWt2a3FZbWJwU21YcUxCWFg4ejFYU2FyUHJscC1iNzRSQVhUa2tGejNvNElfd19JMXFod3p4SWN5UWppNHBaaUdBc1F4Tm1FckxGNnRzVVQ1bDA5d1EyMmFsOE1vbG",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQcTZiUnJ6bGs3LWt2a3FZbWJwU21YcUxCWFg4ejFYU2FyUHJscC1iNzRSQVhUa2tGejNvNElfd19JMXFod3p4SWN5UWppNHBaaUdBc1F4Tm1FckxGNnRzVVQ1bDA5d1EyMmFsOE1vbGkzSFZFdDExekxTTmdLV2NhN1BUMVRGMmRQZTBFU01CYTQtaThFX1Z1dnZiYVpISXRvUFFZcEFlTmJ0dGR6RExPZzRmYnl6dUpfNHhXSFYzQThUUTdWZEh3SG9UWXV3cGREczFDRVNvYVFYRzQyVGFpemxPZzZUcXBxdVA2cFJuWTItUENxWDc5cnpUQXFDVk1hZWl3elo3c3EwRkJrWjluSGNwYVU1aDZubWJaZnUwbi01SXNLLTFF?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2026-12-20-012",
+    "date": "2026-12-20",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "DROP PALANTIR An open letter from civil society to the World Food Programme on its partnership with Palantir Technologies - Pressenza - International Press Agency",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxQalU0YlMtVWRSeWdyQkFKSWxDTUM1T2FvT2ExaHFqNDBUVDltYjdBTnhhcVNKaGx3ZG5fSC1EMHhMUlVQU0MtaUk0ZExuczJZVS1rZmZKSnFrMVVqZGZobnlKaWlHM1NuSHNZM21uck",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQalU0YlMtVWRSeWdyQkFKSWxDTUM1T2FvT2ExaHFqNDBUVDltYjdBTnhhcVNKaGx3ZG5fSC1EMHhMUlVQU0MtaUk0ZExuczJZVS1rZmZKSnFrMVVqZGZobnlKaWlHM1NuSHNZM21ucks2b0tXd195d2M1ZFhISTFkYVdrYmN0eGZXSHJVU1Q1WDVxNWdFTnhNZGtST2ZSQ2djOTFsRlRzOVpIV044aVRuTEgxWE9oUEpfTUh6RUZPV3MtMlFkNmo2TWpvNzNpQ2RNWExHWm4zaHd2dmFpT0lHOENNejZxMGtJQ1VFMg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2026-12-20-013",
+    "date": "2026-12-20",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Stanley Druckenmiller buys into SpaceX and returns to Palantir in Q3 filing - Crypto Briefing",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5wbVpDRWlQUTZpbEFNRHUxT1gwaHlLNmhwQ3lBeGNfRW9QeWhKeXZSb2JKM0ZfV0o4b1M1TjVYYmZEMnh2LUZBb25ON2tiMVVCWEdHblhHWFRQQUdNM0JUd29pNXhvTFNQM19jMC0yWW",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wbVpDRWlQUTZpbEFNRHUxT1gwaHlLNmhwQ3lBeGNfRW9QeWhKeXZSb2JKM0ZfV0o4b1M1TjVYYmZEMnh2LUZBb25ON2tiMVVCWEdHblhHWFRQQUdNM0JUd29pNXhvTFNQM19jMC0yWW85MUJ4a3VJel9raw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "l3harris-2026-12-19-001",
     "date": "2026-12-19",
     "companies": [
@@ -275,6 +533,104 @@
       {
         "name": "google_defense_budget",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBVnhyVEJjVE1takwwanc1NDNpeTA0RjVEMC16eWtTcXBraW90RzRWYjZtZENDa0R5bnd6N0xhM3F2dkFtcGpHUU9kdG1EbFpVbWV3d2lGa0JFZUU?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rheinmetall-2026-12-19-015",
+    "date": "2026-12-19",
+    "companies": [
+      "rheinmetall"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Rheinmetall and Port Tampa Bay partner on naval shipyard - Asia Pacific Defence Reporter",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPYTlBNzJPelRkazlsd0s0RlVUcGE0MUZnTFd6WHA0NHZ0dnNvX056aXByejhHdHBnaC01OUwzUktRLWNpN2ZNSllCNUNUWEMwS2VmUktfdFpHbkl6VXFvTXVjb2t1SDBRRzJlSkV0ek",
+    "sources": [
+      {
+        "name": "rheinmetall",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYTlBNzJPelRkazlsd0s0RlVUcGE0MUZnTFd6WHA0NHZ0dnNvX056aXByejhHdHBnaC01OUwzUktRLWNpN2ZNSllCNUNUWEMwS2VmUktfdFpHbkl6VXFvTXVjb2t1SDBRRzJlSkV0ekEzTlBRYmdHM0lwOGxsTkJuWWxVOXl5UmtST2hJMWhjcmhOMTJFc2tYSzJvb1RVTmtqWGlqZEJTQVpQeUdwVUtR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2026-12-19-016",
+    "date": "2026-12-19",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Palantir's Stock Is Back Where It Started 2026. Its Business Isn't. - The Motley Fool",
+    "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOdDdaTmpuNHpIMnRyWXZyZmdOVkszSHBUaTlFTUU3WE1WcExGZGFNLVdwZ2R6MGFEM1Bjc1pha1lUSWFNc1ozY09tRVVILVVsdkdFS0lwMTByYjVXU2xTa0lYOVNRU3l0bW",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdDdaTmpuNHpIMnRyWXZyZmdOVkszSHBUaTlFTUU3WE1WcExGZGFNLVdwZ2R6MGFEM1Bjc1pha1lUSWFNc1ozY09tRVVILVVsdkdFS0lwMTByYjVXU2xTa0lYOVNRU3l0bW42RWoyeGdETlhnWnNNTTBQQ3ZETEUtTkxrWDBqSDRPWFVTYXJrWXhVUDdPWVpZUFNhMnE1Nkk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2026-12-19-017",
+    "date": "2026-12-19",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Palantir Billionaire Peter Thiel Has 62% of His Portfolio Split Between a Mega-Cap AI Stock and an AI Index Fund - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOZWhRRDBzeG01cVRUNVEzQjZ5bGo4d0hzVlVBWXI1dEhKQmtac3R6Z253R1BON0ZwQnN3X2xDT3NMZFJFUEt5dFVnQ3ExbmVReXN2bDNtaENGeWxoSmVLOERnbm45bDlrbXFackx1WF",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZWhRRDBzeG01cVRUNVEzQjZ5bGo4d0hzVlVBWXI1dEhKQmtac3R6Z253R1BON0ZwQnN3X2xDT3NMZFJFUEt5dFVnQ3ExbmVReXN2bDNtaENGeWxoSmVLOERnbm45bDlrbXFackx1WFdHcVJxMlNhSGEyS1dpS2M3UldVa3cyVFktaFYyNGRYRC1lQ09xQkRMRjNNeHU4UEhT?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-19-018",
+    "date": "2026-12-19",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Japan approves record increase in defence spending - AsiaNews",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPenhfbWt5V3l6VGZYeGNTSUY5MmV6THJDeFNHU1ZDRGIxUHFGc2FUcTFQMVFQLVQ4YXlLek5adUowMTBlbzJ3ejZ5OGQzNVprZnowN3ZDYVVDM25tQjhUYnloUlB6SGw5ZWVvQTBlVl",
+    "sources": [
+      {
+        "name": "google_defense_budget",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPenhfbWt5V3l6VGZYeGNTSUY5MmV6THJDeFNHU1ZDRGIxUHFGc2FUcTFQMVFQLVQ4YXlLek5adUowMTBlbzJ3ejZ5OGQzNVprZnowN3ZDYVVDM25tQjhUYnloUlB6SGw5ZWVvQTBlVlFENFBOWEdTNTFTQk1MWjZTQml1R295WDcyb3pHUjR1RndNSUtqVUJFb2Vmcw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-19-019",
+    "date": "2026-12-19",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Japan approves record defence budget of 66.3 trillion yen - www.mojkraj.hr",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNQmFUTWp1NFE4Q0FxcTNOWGl5MFFkSnNyam9lVzJFSFVtVEtuZ2pvdlNObTYxd1BPdjk1U3JwN3VpSVNQY1FFeTdxN1o2NTVmQUx2bkVrU0NOaTR6ZzhYdDVfWVVldVRNZ3ZGUkx6TX",
+    "sources": [
+      {
+        "name": "google_defense_budget",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQmFUTWp1NFE4Q0FxcTNOWGl5MFFkSnNyam9lVzJFSFVtVEtuZ2pvdlNObTYxd1BPdjk1U3JwN3VpSVNQY1FFeTdxN1o2NTVmQUx2bkVrU0NOaTR6ZzhYdDVfWVVldVRNZ3ZGUkx6TXdRSE5rcTJzR0hFYUN6WjdHQ1ZBZFFrRUtuUkJvZlA1M0RJMTA?oc=5",
         "type": "rss"
       }
     ]
@@ -1562,6 +1918,63 @@
       {
         "name": "google_defense_budget",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0td3Jaa2NpM1Vqcm9FeVo4ZjdsOGRGeXJVVzBvZFlQck92Z003ME5ZREVBYlJ0NUJ1YkZUc3hVbkhiS1JPUjkzalNPNjRnb1B2NTVmaWVxRW0wWlVVTnpnMzJ6VmlBYS00c3ktb1NHUdIBb0FVX3lxTE5icUZ3VkVXZHBTM000Y3VEUnB2YzIwaW51Wm1iY3RXYXFSZkhuWEZUbVFfLXVNRjVsajctYTZoSmZjc0ZzaUlFTmZpcVRmSGN6Q01jb1lXdkozNVR4RmY3M1ZVRVZfVTRCMG40c0ZQVQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "l3harris-2026-12-18-067",
+    "date": "2026-12-18",
+    "companies": [
+      "l3harris"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "L3Harris Breaks Ground on $1 Billion Virginia Expansion - L3Harris® Fast. Forward.",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZGJwRWVxY0c0QTlOOHNxRFhnSm9XZTd4X3VYN3B0eHhvWW1tdUxGbnFENjAxMkgza04ycHZCWjY4bGlPNmRXb0d0ZWNNNEd5WW5fSGJBalFJYnNNblB6LWloS0JGX2hNVG1jeW5JZ0",
+    "sources": [
+      {
+        "name": "l3harris",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZGJwRWVxY0c0QTlOOHNxRFhnSm9XZTd4X3VYN3B0eHhvWW1tdUxGbnFENjAxMkgza04ycHZCWjY4bGlPNmRXb0d0ZWNNNEd5WW5fSGJBalFJYnNNblB6LWloS0JGX2hNVG1jeW5JZ0lfbHR2dnRKNVVNSUlqbnhGQkFWUHBYVFVNNHFsWkFaaExiSkRBeXZ6OV9xRTlFWVRpamV6aTNLTEg4MjA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2026-12-18-068",
+    "date": "2026-12-18",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Palantir Stock Nears 52-Week High As Chip Stocks Slide: What's Going On? - Palantir Technologies (NASDAQ - Benzinga",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPMG9TZ21yWDg4MUhPazdidzg5T0RrX3JZM3FhdzV5Mm44eHhZNURBZW91ZHNkd3Q3WGRpMVhJUTBnbTlLVDl1SDFkUDNIYjAxWExVbGxOZjRqWDhOUEN2WmRobTZRUHpDMmJpenJqZm",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMG9TZ21yWDg4MUhPazdidzg5T0RrX3JZM3FhdzV5Mm44eHhZNURBZW91ZHNkd3Q3WGRpMVhJUTBnbTlLVDl1SDFkUDNIYjAxWExVbGxOZjRqWDhOUEN2WmRobTZRUHpDMmJpenJqZmRqYkhNSndYeUp3ZDJaRkh1U2c2ZXdZa2pSY0J0S3dDQk5YV2QyWjQzS2VVWkpFZ1hNcTZCM2xkeUw0WUtJSnhiS1liSHdvZEZMWnhsa1BzUzl2YzRSX29aV2pR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-18-069",
+    "date": "2026-12-18",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Japan Accelerates Defense Buildup, With Wary Eye on China - The New York Times",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxORW1QcUxlSU5qX1ZhV3ZLMlQ2WGRnLXgwOUMtTzZwQ1A0QjZhOXlDaEpibTR2bW5ZN19TWjlTWEhiYXgzU1NwM0V1dDltdmwwTFU5aTRJY1JOVmlEbW5yc0RzZlRpeE9CenAtM0ZIV3",
+    "sources": [
+      {
+        "name": "google_defense_budget",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORW1QcUxlSU5qX1ZhV3ZLMlQ2WGRnLXgwOUMtTzZwQ1A0QjZhOXlDaEpibTR2bW5ZN19TWjlTWEhiYXgzU1NwM0V1dDltdmwwTFU5aTRJY1JOVmlEbW5yc0RzZlRpeE9CenAtM0ZIV3duUjVoMFY3XzVraExhRkwzUzB6OHRHMVpKaWgtMk9tRzZIZw?oc=5",
         "type": "rss"
       }
     ]
@@ -3160,6 +3573,106 @@
     ]
   },
   {
+    "id": "l3harris-2026-12-17-083",
+    "date": "2026-12-17",
+    "companies": [
+      "l3harris"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "L3Harris' $6B military contract extension brings more work to Rochester - RBJ - Rochester Business Journal",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOTExrRnl4ZUVmMDBXcFh0WTZKUnlINnhhSVBhb05OQzhLUTg3ZUQ4VUFiaDEyQVBFaUhON3o4Q0NUemxVNW4tZXVUSnB3N3BOWVlWSG9ZT2k0cXUtTHVobDFQY0FkWVJvU2ExVGRwUl",
+    "sources": [
+      {
+        "name": "l3harris",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTExrRnl4ZUVmMDBXcFh0WTZKUnlINnhhSVBhb05OQzhLUTg3ZUQ4VUFiaDEyQVBFaUhON3o4Q0NUemxVNW4tZXVUSnB3N3BOWVlWSG9ZT2k0cXUtTHVobDFQY0FkWVJvU2ExVGRwUlpjaHFoekx4SnlvYXVZSUJfV293UUl5NUJtUFQ5TXNBcGVzNG1TLWZxTUxUTGFoelhza2Q3alpmX1BDU1Mx?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hanwha_aero-2026-12-17-084",
+    "date": "2026-12-17",
+    "companies": [
+      "hanwha_aero"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Hanwha Aerospace unveils K-MPF light tank prototype with 105 mm gun in South Korea for export markets - Army Recognition",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxOczRfUDlvdXJ1QTU0TzR4UHBqcVBhR05KUHRvVXVCdVZleTQweGxXeUJOdEljTjVjT05IeFZ3TVljajZFRjEwbmVHLS1BcU1BVXEtbEJOMmN3WURBZFdxWTRlZWRXM2RwZ2hpbEUzVU",
+    "sources": [
+      {
+        "name": "hanwha_aero",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOczRfUDlvdXJ1QTU0TzR4UHBqcVBhR05KUHRvVXVCdVZleTQweGxXeUJOdEljTjVjT05IeFZ3TVljajZFRjEwbmVHLS1BcU1BVXEtbEJOMmN3WURBZFdxWTRlZWRXM2RwZ2hpbEUzVU9fX3NwNHl3bFdKUHFpbVhSZnhNUGNwZ3J3dUJwdzlHNkZWdGx0WFBkNjBxUGtFT0xFcU9pT3pCcjRidzM5X0tWS3VLT1pGSzNiNDRMNDIxTUZQS3RTeDRDRzdCN25WdHhvZGxXMDFjSTJzd0RrR0FQT3RPVHJrT3c3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "elbit-2026-12-17-085",
+    "date": "2026-12-17",
+    "companies": [
+      "elbit"
+    ],
+    "topics": [
+      "arms_export"
+    ],
+    "impact": "neutral",
+    "title": "Germany moves $5 billion Israeli arms deal for Elbit rockets - The Jerusalem Post",
+    "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tSUdsdk1XZWxDQVhsM3BFRXJBdm5pbkZsSFZ0NV9RbWxURU55SGJmeWFsN3o1SS05aDAxZ3B0bXI0Mk5idnlqZ3pRTG5udWtXdFFuR0F5QWRrZEhudS1F?oc=5\" target=",
+    "sources": [
+      {
+        "name": "elbit",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tSUdsdk1XZWxDQVhsM3BFRXJBdm5pbkZsSFZ0NV9RbWxURU55SGJmeWFsN3o1SS05aDAxZ3B0bXI0Mk5idnlqZ3pRTG5udWtXdFFuR0F5QWRrZEhudS1F?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2026-12-17-086",
+    "date": "2026-12-17",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Cathie Wood Sells $1.4M in Nvidia Stock; Trims Meta, Palantir, and Amazon - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNOVNfVndnb3R0QUMwajlYTzhDUUJadlE0ZmV2SWVENXdQanJ2ZmU1SmljVE55TXBNczVJVVFYSFcyVGdaNGg2Z2g4Q2U1VHc0ZXlUQkRMQmZULUN6MTlHWmRMTGJuVzZ1VDIwb0dXTF",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOVNfVndnb3R0QUMwajlYTzhDUUJadlE0ZmV2SWVENXdQanJ2ZmU1SmljVE55TXBNczVJVVFYSFcyVGdaNGg2Z2g4Q2U1VHc0ZXlUQkRMQmZULUN6MTlHWmRMTGJuVzZ1VDIwb0dXTFFPcVdkMUhfTUZ0SnpzdVpJM1hvc2sxeFpzM1BHSWVOdl8?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-17-087",
+    "date": "2026-12-17",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Russia spends 54% more than planned on military in 2026 - Reuters",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPcGNaMElNVkxmam1jcU9DN0RFVVJOdkJDTzdGaFAzV3MzOHRZOU1nVTZxS2V0Ri1FTzJId1RiWTZCc1pNOEtFaTNQVjYtSi1GSlF2LTJNdFpDQzVUX2JFYlBZQ1VEMFNqa3pzbEtSWG",
+    "sources": [
+      {
+        "name": "google_defense_budget",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcGNaMElNVkxmam1jcU9DN0RFVVJOdkJDTzdGaFAzV3MzOHRZOU1nVTZxS2V0Ri1FTzJId1RiWTZCc1pNOEtFaTNQVjYtSi1GSlF2LTJNdFpDQzVUX2JFYlBZQ1VEMFNqa3pzbEtSWGF2eTN4WGtqdWVqdDhyTnJIRWhSUXZudEdzSm9GLUJrRlFtLWdj?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "l3harris-2026-12-16-001",
     "date": "2026-12-16",
     "companies": [
@@ -4143,6 +4656,26 @@
       {
         "name": "l3harris",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbnJxbXZuUGUybWEzMG5sTUhkWTB1S3RvcnU0V21QOWV3VFZ2Y0RjcG1WcXdfNXJvVTdjM0JZTmtVU3Z4dHB6dnA0NFlwbzViUUJuNEtyUHBFajNxQWFqQkhjdXl0eE5SQlEwRzlyRU1UZkVrUklwUERzbktFX3cyZlJCRWZyUkJnaW9yVkZ6M3J5dklnTkFOQ0hHMWRpYUgta1JIMHlUblRYOUZTbi1hTllVWi1qT2dySDVRTWY4RkI?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "l3harris-2026-12-16-052",
+    "date": "2026-12-16",
+    "companies": [
+      "l3harris"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "L3Harris Technologies (LHX) Secured A $6 Billion Army Contract Extension - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNY2xEcEd4eXo4UnhkUVNsS0ZnMlBHTXZxOFh3QTROZV9QQ2txM0RSMWs0dTk1Zmh6ZVl6OHFkcEFRVTNOeExtek53dThjWS1HeW8zSzNDVGotZDlYY250bk5mNkhpYWV4Ql9paGFpcU",
+    "sources": [
+      {
+        "name": "l3harris",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY2xEcEd4eXo4UnhkUVNsS0ZnMlBHTXZxOFh3QTROZV9QQ2txM0RSMWs0dTk1Zmh6ZVl6OHFkcEFRVTNOeExtek53dThjWS1HeW8zSzNDVGotZDlYY250bk5mNkhpYWV4Ql9paGFpcUVGeUtjSi01Z2phbm5xMXo3YW9wZGh3WlUtRW1FVXVhX2FTYm1ob2loaEVFeC1HdDlqYXc?oc=5",
         "type": "rss"
       }
     ]
@@ -5460,6 +5993,28 @@
     ]
   },
   {
+    "id": "l3harris-2026-12-15-069",
+    "date": "2026-12-15",
+    "companies": [
+      "l3harris"
+    ],
+    "topics": [
+      "arms_export",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "L3Harris Receives $6B Foreign Military Sales Contract Extension for Mission-Critical Communications - L3Harris® Fast. Forward.",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNWXViTkwweGtzWkFUaGFfYmJ2R1BkZHA5bE9wZGhPNTZyM3NwOEhmRnZNd1RKdWo0djN4dkY0VHNCbTFYTWpXSGUyWkpJWkZ5R2ZjUG5JYkVVbzgxWHJwUWxtZ202YWNBQW0xeVM1T2",
+    "sources": [
+      {
+        "name": "l3harris",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWXViTkwweGtzWkFUaGFfYmJ2R1BkZHA5bE9wZGhPNTZyM3NwOEhmRnZNd1RKdWo0djN4dkY0VHNCbTFYTWpXSGUyWkpJWkZ5R2ZjUG5JYkVVbzgxWHJwUWxtZ202YWNBQW0xeVM1T25XNGZud1gxVDRGOTU3SThheElfVmhNVHA2MmJiSHRoYU5QQ3hqRUZRUkk3QlkwVi1fckVfQVRJYkdCeC14R3lKVGo3c2k3NVgwOHc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "rtx-2026-12-14-001",
     "date": "2026-12-14",
     "companies": [
@@ -6527,6 +7082,27 @@
       {
         "name": "google_defense_budget",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVXRyN29IMW1ydXpYZTFHb2owNHhINkNYZ1M2eV93UVQ5bjR5d1NOR0NfajJrWGgxLThOYlNKYlFDejFtQWhPbnFiel8yWEtyRzFzWllPRTJTMFdRdEtvem1LY2lQN0Utb05FSzF0dzhtTFpIQUdRajZCdVR1MjhfZ1ktdDI4SmcxZ0ZWbjZLaWxDZDdHRzQxSEN5Zms5QmRlOXJFQ3hB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rheinmetall-2026-12-14-056",
+    "date": "2026-12-14",
+    "companies": [
+      "rheinmetall"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Rheinmetall says Bundeswehr rejected 10 Skyranger air-defence systems - Euronews",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPSzJOckRWM1B1eWtlNW9DaWxEcTBER3loNDR0VUU3UklDSy1MdzNCZzdYZjJ3ZnJVMWtSelhYZ0M2NzZ4R01kR2ZoemREdmJZTWVRaDhhT0E3V0o4NEFiWUNDSEFuQmczTnBoNWZxdz",
+    "sources": [
+      {
+        "name": "rheinmetall",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSzJOckRWM1B1eWtlNW9DaWxEcTBER3loNDR0VUU3UklDSy1MdzNCZzdYZjJ3ZnJVMWtSelhYZ0M2NzZ4R01kR2ZoemREdmJZTWVRaDhhT0E3V0o4NEFiWUNDSEFuQmczTnBoNWZxdzNyQ09aekZyYkMyaUtZR3V1NHQ1Z0JmdGNYN0lWVklHWWE2MDZpeWZ1eUJuaXgwbkdaYlFDS3hJaGhiQXNaSFRMeQ?oc=5",
         "type": "rss"
       }
     ]
