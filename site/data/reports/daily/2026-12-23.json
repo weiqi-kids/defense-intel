@@ -1,0 +1,268 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T15:24:42.684316Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "rheinmetall-2026-12-23-009",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Rheinmetall chief sits on $4.6 million paper loss after nine share purchases - PRESS Insider",
+      "companies": [
+        "rheinmetall"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNODgzS0RLd0pXSkx3TUE5RERqMnl2UG9BazhGZEM0UTQ3bnkydmlLWnIyVm9Kc1IzNTdRdzhETVVFb1lTUlJjOVlXbHZCaGtOUVk5LURYbUNFOUJsU0t2QUhTSFFsWUJaUEIwLWcxVVRtWUk0R2dOQzFBYmVMRWxqNWdpM0dwUUxfaHN3?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "l3harris-2026-12-23-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "L3Harris Breaks Ground on $1 Billion Expansion Project - Assembly Magazine",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNekQ5d0JidDkyZzVxNE4wLXlzSjV3Wk13cmI2RnRFYTZRZWJtWFNzcDJleGxXNGp0RVpZaWhTUzVlVDlDMFRHNlZZc3hGakJQR1RJX2pPdFR1RmNrQzJGaVlKcmFIOG9rbFFXTGE5M2dpNzNfNVNER2tDakVfNWhjd1pCQ2FmUUNhTkpwX2hSM1lNLVBkUmZyTDltdkZCZw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "l3harris-2026-12-23-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "L3Harris conducts static-fire test of interceptor - Magnolia Reporter",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVkVBUmptWkdNRDg3UHhCR1RMd0hRTmEwdnRxVVNWa05nMnFXT1ViQ00yMFFLOXpCdjdtWTNXUGNucmZSZERYQ29qMDRyZVJFNTdObG5ZTEJ5MDJVOE5xR3F6Y1A2NmpLSkQ5dkYxdWdfalZYbnR5Q1RCR3VVc3VDeGNIV3BTT0dPajg5Ty05elpiWERVLWs5ZGktdzQ3bllnYjltaXQ5bUxSc3JHVk5xS2g3Nm1RMlk?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "rheinmetall-2026-12-23-007",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Rheinmetall secures Swiss contract for eight Skyranger 35 counter-drone systems - Unmanned airspace",
+      "companies": [
+        "rheinmetall"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drone_warfare",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTU4tVHR5M215cVh3TF9fUWlLb0lyQWVKTFl6MVVtNVdScVFwTEJQMmtWa1FHd3NHenZnUGF6MzVIUGRENWdXSzVsQWpETlVjVm1IUE5LSGljQ1hJMkFmZWRjT2VBeEYweERKS0VocVhpd3R2SWRSd05nbGhuUWhueVRxVncwUV9KaU5MYzduUFlLcXY1dnU3SlM1a25tX2c1NXZ6VTdhN08xY2hnOFZTMERZQzN4bnEzQ2dTYjdDT0tmSTRrNnlGdVdZT19RSXd5ZmRyS21vRlJibnZ1S1VONw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "rheinmetall-2026-12-23-008",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Swiss Army Orders Rheinmetall’s Skyranger 35 Air Defense System - Defense Mirror",
+      "companies": [
+        "rheinmetall"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "missile_defense",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUk1SOEs5bFJEY1VDNnF5NUJCMU5IMEpDYlEwWXl4REs3cFNkVVV4R3dkdTF0WXZCb1NOR0dIV0lRdTVXa0VxZ1RtLXpGZ2FKbHhRRDJiTWwwZHloYmplUXJCUEZvV09LamNGOXZoS3pvekNlVC1RQXJjTTNoRHNjYjhxN1ZfUzgzdURwZnhiQ1ZBWk5OSHhaeS01bExieHpoclI0NA?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "defense_budget": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.38,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 11,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.07,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 14,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.07,
+      "sentiment_7d_avg": null
+    },
+    "drone_warfare": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "missile_defense": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 23,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 21,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "palantir",
+        "count": 6
+      },
+      {
+        "id": "l3harris",
+        "count": 3
+      },
+      {
+        "id": "rheinmetall",
+        "count": 3
+      },
+      {
+        "id": "elbit",
+        "count": 2
+      },
+      {
+        "id": "leonardo",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 14
+      },
+      {
+        "id": "industry_general",
+        "count": 11
+      },
+      {
+        "id": "defense_budget",
+        "count": 2
+      },
+      {
+        "id": "missile_defense",
+        "count": 2
+      },
+      {
+        "id": "drone_warfare",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 276,
+    "dup_title": 134,
+    "too_old": 54,
+    "gate1_blocked": 21,
+    "gate2_blocked": 19,
+    "passed": 48,
+    "pass_rate": "33.8%",
+    "gate2_block_rate": "13.4%",
+    "gate2_samples": [
+      "RTX Corporation Market Cap – BIVA:RTX - TradingView",
+      "RTX Corporation (RTX.SW) interactive stock chart - Yahoo Finance UK",
+      "RTX Corporation (RTX.SW) Seasonal returns chart - Yahoo Finance UK",
+      "L3Harris Technologies Inc Market Cap – LSX:A2PM3H - TradingView",
+      "L3Harris Technologies (LHX) Up 3.1% and Still Undervalued - GuruFocus"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 23 則事件，焦點為Palantir Technologies、L3Harris Technologies、萊茵金屬相關動態：「Rheinmetall chief sits on $4.6 million paper loss after n...」。主要關注主題為財報、國防航太通用、國防預算，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Rheinmetall chief sits on $4.6 million paper loss after nine share purchases ...（財報）",
+        "level": "red"
+      },
+      {
+        "text": "L3Harris Breaks Ground on $1 Billion Expansion Project - Assembly Magazine（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

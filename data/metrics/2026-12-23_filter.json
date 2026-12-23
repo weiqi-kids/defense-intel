@@ -1,0 +1,16 @@
+{
+  "total_raw": 276,
+  "dup_title": 134,
+  "no_date": 0,
+  "too_old": 54,
+  "gate1_fail": 21,
+  "gate2_fail": 19,
+  "passed": 48,
+  "gate2_samples": [
+    "RTX Corporation Market Cap – BIVA:RTX - TradingView",
+    "RTX Corporation (RTX.SW) interactive stock chart - Yahoo Finance UK",
+    "RTX Corporation (RTX.SW) Seasonal returns chart - Yahoo Finance UK",
+    "L3Harris Technologies Inc Market Cap – LSX:A2PM3H - TradingView",
+    "L3Harris Technologies (LHX) Up 3.1% and Still Undervalued - GuruFocus"
+  ]
+}
