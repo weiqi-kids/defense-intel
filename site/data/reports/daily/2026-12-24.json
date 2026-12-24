@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T15:18:17.495531Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "elbit-2026-12-24-010",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Elbit Systems Secures Record $4.9 Billion German Artillery Missile Contracts - Overt Defense -",
+      "companies": [
+        "elbit"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV3p6UDNZcENIamdJTUJUZVJjMTVsM1hyWGdqMUFYb2JCYXZJU2dxc1Q0bHAtajV4Q1dBRGdtY1FBVERwSmw3NW5OVFBVbVV3V3BUMUt3UF8zTGZsUWE0aElXcDBwWGo0RVNsbjE4VktTbFo3YUJ2Z3B5Q3RTMVZtUnN2VjI0dTJVOHoyT25mdjJXNGY1RWpzdTRmNXhsZ1gyR1pkZW5RS0oxWnZwOHdGcEhvOGI2clE?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "rtx-2026-12-24-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Can RTX's GM Defense Deal Accelerate Tomahawk Production? - Nasdaq",
+      "companies": [
+        "rtx"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWjRUZWtNbEV2b01nenpFS1FMQUZBMWVMRFFBMU1tQ2lrOUV1SmRRZkJSczZ4UkFsX3BqZDQtay0wbkEtOERXb0pWejg3czNLcm9IUkVQa2FtdXJ2SFVydGNNOTdNX282YXE0T3lwZlB2aVJScmRRRzM0SXNlM3J2UkIzTDVMQWdTbGZoN2tBTWc?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "rtx-2026-12-24-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "What Did Howmet Do That RTX Stock Did Not? - Trefis",
+      "companies": [
+        "rtx"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ1ZEVmVpaW94T0F5YnFodWZNZ2thc1pEd2VVdTVOV3A1Q2NEWi1qemlNYnMtR0RXN3dHTHdPM0Z2bndVVW1aR1F5VFp1MHZMX0JUVFZEMXFlTG1MbThuZ3JJRXctemxtUFFtSG5DRExiRmNHZXNFbUpGRzRzQnYtVzBuVHFLaXFXQTJUZVpGR1FnUXB0SE5zQmZLVlBvbkVLTmRN?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "rtx-2026-12-24-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Rep. Unloads Shares of RTX Corporation (NYSE:RTX) - MarketBeat",
+      "companies": [
+        "rtx"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON3NlQmhYQ2dVenVvME54NmJnX3Nqa0F6NHMzdmpvMzdUXzRNc0ZjZnp1Ujh6ck5XN3kzWkNyYkpPUWV4bmVSdHlSWWY5Tk5QVURoX21zVEJnSlItVHQtZlN3Y1QyaXNrTnFGdy1GRkZkVnh0YXVMWEtMTzMzRm9VbXZQck93WHFXd3BZVjNUZzhrUEppRm0xSUhyLWZIeE80M1RLVWlmamc5LVpDdFE?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "l3harris-2026-12-24-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "L3Harris unit wins $49.3M Navy contract modification for undersea warfare training ranges - Seeking Alpha",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQUZzR2dVMmNpSl84cHZHTW9wcDJ3Vmt6WmJzalFSQjRiSU9kNTV3ZFNQR01YeTE1Vkh6THVJTmV6TE9iNHlwWFF3Z19pb1owbU1XaE9nTTJTcVJfOTRRLU1jc0oxdUdYTmVPX1M1MUNJMXpLbmNmdTYxNTZMM0JhSUdhMWhKWkgyME5XRUlTdnBEU0lHTS1FRGNUZkhzbG9TQ3ctNS1DR3YyVDdxSjkxQ09OZXlseEczQ0VZUld5Z0hYVk0?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 9,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.06,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 11,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.09,
+      "sentiment_7d_avg": null
+    },
+    "defense_budget": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 19,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 16,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "rtx",
+        "count": 4
+      },
+      {
+        "id": "palantir",
+        "count": 4
+      },
+      {
+        "id": "elbit",
+        "count": 2
+      },
+      {
+        "id": "l3harris",
+        "count": 1
+      },
+      {
+        "id": "rheinmetall",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 11
+      },
+      {
+        "id": "earnings",
+        "count": 9
+      },
+      {
+        "id": "defense_budget",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 275,
+    "dup_title": 144,
+    "too_old": 58,
+    "gate1_blocked": 16,
+    "gate2_blocked": 17,
+    "passed": 40,
+    "pass_rate": "30.5%",
+    "gate2_block_rate": "13.0%",
+    "gate2_samples": [
+      "RTX Corporation Market Cap – BIVA:RTX - TradingView",
+      "RTX Corporation (RTX.SW) interactive stock chart - Yahoo Finance UK",
+      "L3Harris Technologies (LHX) Stock: Electronic Warfare and Space Growth - Envanter Medya",
+      "L3Harris Technologies Inc Market Cap – LSX:A2PM3H - TradingView",
+      "L3Harris Technologies (LHX) Up 3.1% and Still Undervalued - GuruFocus"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 19 則事件，焦點為RTX、Palantir Technologies、艾爾比特相關動態：「Elbit Systems Secures Record $4.9 Billion German Artiller...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Elbit Systems Secures Record $4.9 Billion German Artillery Missile Contracts ...（財報、國防航太通用）",
+        "level": "red"
+      },
+      {
+        "text": "Can RTX's GM Defense Deal Accelerate Tomahawk Production? - Nasdaq（財報、國防航太通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

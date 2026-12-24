@@ -1,44 +1,44 @@
 {
   "lockheed": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-23",
-    "count": 6785,
+    "latest": "2026-12-24",
+    "count": 6786,
     "history_complete": true
   },
   "rtx": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-23",
-    "count": 6785,
+    "latest": "2026-12-24",
+    "count": 6786,
     "history_complete": true
   },
   "northrop": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-23",
-    "count": 6785,
+    "latest": "2026-12-24",
+    "count": 6786,
     "history_complete": true
   },
   "general_dynamics": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-23",
-    "count": 6785,
+    "latest": "2026-12-24",
+    "count": 6786,
     "history_complete": true
   },
   "l3harris": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-23",
-    "count": 6785,
+    "latest": "2026-12-24",
+    "count": 6786,
     "history_complete": true
   },
   "bae": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-23",
-    "count": 6867,
+    "latest": "2026-12-24",
+    "count": 6868,
     "history_complete": true
   },
   "thales": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-23",
-    "count": 6932,
+    "latest": "2026-12-24",
+    "count": 6933,
     "history_complete": true
   },
   "leonardo": {
@@ -55,20 +55,20 @@
   },
   "aidc": {
     "earliest": "2014-08-25",
-    "latest": "2026-12-23",
-    "count": 2965,
+    "latest": "2026-12-24",
+    "count": 2966,
     "history_complete": true
   },
   "hanwha_aero": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-23",
-    "count": 6742,
+    "latest": "2026-12-24",
+    "count": 6743,
     "history_complete": true
   },
   "elbit": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-23",
-    "count": 6785,
+    "latest": "2026-12-24",
+    "count": 6786,
     "history_complete": true
   },
   "saab": {
@@ -79,26 +79,26 @@
   },
   "palantir": {
     "earliest": "2020-09-30",
-    "latest": "2026-12-23",
-    "count": 1566,
+    "latest": "2026-12-24",
+    "count": 1567,
     "history_complete": true
   },
   "kratos": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-23",
-    "count": 6785,
+    "latest": "2026-12-24",
+    "count": 6786,
     "history_complete": true
   },
   "etf_ita": {
     "earliest": "2006-05-05",
-    "latest": "2026-12-23",
-    "count": 5192,
+    "latest": "2026-12-24",
+    "count": 5193,
     "history_complete": true
   },
   "etf_ppa": {
     "earliest": "2005-10-26",
-    "latest": "2026-12-23",
-    "count": 5323,
+    "latest": "2026-12-24",
+    "count": 5324,
     "history_complete": true
   }
 }
