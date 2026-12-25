@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-25",
+  "date_range": {
+    "start": "2026-12-19",
+    "end": "2026-12-25"
+  },
+  "generated_at": "2026-12-25T15:23:11.711718Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "unknown-2026-12-19-018",
+      "date": "2026-12-19",
+      "title": "Japan approves record increase in defence spending - AsiaNews",
+      "importance_score": 0.9
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 93,
+      "last_week": 79,
+      "week_over_week_change": "+18%",
+      "sentiment_this_week": 0.13
+    },
+    "earnings": {
+      "this_week": 103,
+      "last_week": 72,
+      "week_over_week_change": "+43%",
+      "sentiment_this_week": 0.05
+    },
+    "drone_warfare": {
+      "this_week": 9,
+      "last_week": 8,
+      "week_over_week_change": "+12%",
+      "sentiment_this_week": 0.16
+    },
+    "missile_defense": {
+      "this_week": 6,
+      "last_week": 11,
+      "week_over_week_change": "-45%",
+      "sentiment_this_week": 0.0
+    },
+    "defense_budget": {
+      "this_week": 7,
+      "last_week": 4,
+      "week_over_week_change": "+75%",
+      "sentiment_this_week": 0.32
+    },
+    "arms_export": {
+      "this_week": 1,
+      "last_week": 5,
+      "week_over_week_change": "-80%",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "l3harris": {
+      "event_count": 19,
+      "sentiment_avg": 0.05,
+      "rank": 3
+    },
+    "rheinmetall": {
+      "event_count": 29,
+      "sentiment_avg": -0.03,
+      "rank": 2
+    },
+    "palantir": {
+      "event_count": 35,
+      "sentiment_avg": 0.01,
+      "rank": 1
+    },
+    "rtx": {
+      "event_count": 9,
+      "sentiment_avg": 0.17,
+      "rank": 5
+    },
+    "elbit": {
+      "event_count": 9,
+      "sentiment_avg": 0.11,
+      "rank": 6
+    },
+    "hanwha_aero": {
+      "event_count": 18,
+      "sentiment_avg": 0.02,
+      "rank": 4
+    },
+    "leonardo": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 260,
+        "last": 381,
+        "change_pct": -31.8
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-19",
+      "event_count": 23,
+      "sentiment_avg": 0.08
+    },
+    {
+      "date": "2026-12-20",
+      "event_count": 21,
+      "sentiment_avg": 0.05
+    },
+    {
+      "date": "2026-12-21",
+      "event_count": 75,
+      "sentiment_avg": 0.05
+    },
+    {
+      "date": "2026-12-22",
+      "event_count": 54,
+      "sentiment_avg": 0.06
+    },
+    {
+      "date": "2026-12-23",
+      "event_count": 40,
+      "sentiment_avg": 0.01
+    },
+    {
+      "date": "2026-12-24",
+      "event_count": 30,
+      "sentiment_avg": 0.03
+    },
+    {
+      "date": "2026-12-25",
+      "event_count": 17,
+      "sentiment_avg": 0.35
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-19 ~ 2026-12-25）共 260 則事件，重點為「Japan approves record increase in defence spend...」。事件量較上週減少，市場進入觀望階段。",
+    "watchlist": [
+      {
+        "company": "L3Harris Technologies",
+        "reason": "本週出現 19 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "萊茵金屬",
+        "reason": "本週出現 29 則相關事件且情緒偏負面，需特別關注。"
+      },
+      {
+        "company": "Palantir Technologies",
+        "reason": "本週出現 35 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

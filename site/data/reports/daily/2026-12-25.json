@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T15:23:11.608338Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-25-016",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Japan approves a record $107.48 billion defence budget, ramping up drones and stealth strike - The Straits Times",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drone_warfare",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRy1ZYnFMd0R5WnF1ZDMxb1VYUmRLRjRlX3REcUdKZkFyd0FCb3hMUVdCcFZEc2dYY0tkOER4OWdYNER0N09Hb1Q4R3plSHhUMjZqS0NLdFhFM1JxU1gzUTFsdUIwRzFtRUtlWldpamdyQjJQdy1QN1JOVV9HSC1Fenl3SjJvOE11Z3VSbEVyd0MzcFpLS2Nvc2UzZVRLWUlIbF9MRS12ejc2d3c0LWZkTHZEOUlFbEctU0ZyY3A1WXVlOGdVUi01ZXQ5ajZ0Mms?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-25-017",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Japan plans record 44% jump in defence spending to $78.5 billion in FY27 - Business Standard",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQU0o1b21NSEp2Q2NtNkdrNnN0SGltc0x6d3diQ0FKblRVMXZaRTJjVUVPM2U1czFaUEU4azdkWTV5RkVxakdIV20wNFE1bDNLYkoyajA5STlLSk5mTXRicHgtY1Bhc05kZkw4WHBfalBIWTdyTzVQMFFXWHl6VkppUGUwMnQ3WG1ieU94TElJNDFYWVI4c1UyZll0TVhnMFJrWTF5UF81Nnk1bkNRdUxhdS1xSjB1bi05dE1DSWVBZ1ljUGFYNFU4aEtvV3V5VDJq0gHWAUFVX3lxTE1xQXFrck92RHp0dDBkWFdZcEhESTBMWU1CaDBJVlF4dXR4dXRSSWZDem9sNm8wSTFWX2NPalJEVkdDcVlZdGlWbHAyaFFNdnJ2RG0tVHEyMnNjam15dU9BQmFCQlhqYVN0RW5sYllZN0l4WTNuZ1JmWVl4ckZkWnNLNFhGVFdlUzZ2dzk4djhUSkQzS3VEaUw4bHFQRmZVM0lIeXRTd3U5NHFFV0w5cTJVUXRWdzdVbUNiWEF6ZUkwM2lfM09xdkNvMlN2M0RUbXVxQ1FXcmc?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-25-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Rolls-Royce vs Pratt & Whitney: History, Ownership and Industry Focus - Envanter Medya",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMSU40QWN4RWNkYmxmb1JOdHU0dUFiVG5UWDFXQ19QTzF4aUZKY2cxeHhrWlZtRDIxYlhPMWZHX0swN0ZrbEp3TmZIcTdtVnVhM3BKRHROamZPRWMxWDV2d0RHZE91SGdSVGVYLXdn?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "l3harris-2026-12-25-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "What Is L3Harris Technologies (LHX) Signaling With Its Missile And EW Progress? - Yahoo Finance",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQmdnRUt1cWhSX1JJTkhyVUNBaEJYOHRXcl9LTzVoejc2emxCcF9CME1VdWxpdzQ4QmNaYnBaN01sWG1Md2dkTS1GcE9RdTlnazhTN19qWFJkWFFyOTlSNnNPdmNQeE9JUEVTdlNzNk5mb2o4NWF1TTg4QV9pMjV1YVJkajFYUWE0YjVXNFZhX0JZMkl4d2dMZHc5R3JaRWs3VUhBVHhkVURCY2kx?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "l3harris-2026-12-25-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "L3Harris (LHX) Stock Could Be 36% Undervalued After $6b Contract Extension - Yahoo Finance",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTXptMkh2TkhobzBYT1J5bF9zNE5oUGt3MnhuZ0Q1RlgwbS1yNFpycEhZamNxdVRZMkdIVF95Y01XQVNsTGEwUkVYa2FONFQ5b211dDAyWWpobXFWc0VfNy1QQmVsMnJ6bVRIMXBCWWZjUUM3czhXNXJCeGFlRmNsN3FlQ3h3TFE4TUhyOWJ0QXh5MzZGSlo4?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 11,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.18,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 8,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.75,
+      "sentiment_7d_avg": null
+    },
+    "defense_budget": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 1.0,
+      "sentiment_7d_avg": null
+    },
+    "drone_warfare": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 1.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 17,
+    "sentiment_distribution": {
+      "positive": 6,
+      "neutral": 11,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "palantir",
+        "count": 5
+      },
+      {
+        "id": "l3harris",
+        "count": 2
+      },
+      {
+        "id": "elbit",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 11
+      },
+      {
+        "id": "industry_general",
+        "count": 8
+      },
+      {
+        "id": "defense_budget",
+        "count": 1
+      },
+      {
+        "id": "drone_warfare",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 256,
+    "dup_title": 144,
+    "too_old": 47,
+    "gate1_blocked": 13,
+    "gate2_blocked": 19,
+    "passed": 33,
+    "pass_rate": "29.5%",
+    "gate2_block_rate": "17.0%",
+    "gate2_samples": [
+      "RTX Corporation Market Cap – BIVA:RTX - TradingView",
+      "RTX Corporation (RTX.SW) recent insider transactions - Yahoo Finance UK",
+      "L3Harris Technologies Inc Market Cap – LSX:A2PM3H - TradingView",
+      "L3Harris Technologies (LHX) Stock: Electronic Warfare and Space Growth - Envanter Medya",
+      "L3Harris Technologies (LHX) Up 3.1% and Still Undervalued - GuruFocus"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 17 則事件，焦點為Palantir Technologies、L3Harris Technologies、艾爾比特相關動態：「Japan approves a record $107.48 billion defence budget, r...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Japan approves a record $107.48 billion defence budget, ramping up drones and...（無人機作戰、財報、國防航太通用）",
+        "level": "red"
+      },
+      {
+        "text": "Japan plans record 44% jump in defence spending to $78.5 billion in FY27 - Bu...（財報、國防航太通用）",
+        "level": "red"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
