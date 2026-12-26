@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T14:36:46.675802Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-26-011",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Japan's defence spending hits record $82.8 bn, focuses on drones and missiles - Firstpost",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drone_warfare",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMU9mRlUxR0tEaFlhaTc0M1RRdEJiS2xOMVZ2d3NXQlpHRWxEMHl3aEhzZHNvaTZSdm5UaWtBQmZXQ1dBMVNyaE9QREh6NEIzUmJUNXBrX0JTSVcwWHUwYy1hOGlmZkQxV1hhYWI4d3lTTkxKNFkxNmFnSlB5WXd5ek1wa2N1SzltalJObnVCaWFEWHB0QnkyUkE3cEY0Nko1TXhiTHUyUFFPRllFWE9pNF9wcDVXNTgtQ1FnNkF5a0RkTVHSAcgBQVVfeXFMTzFyYU5RaFZFSm1kRFcxQldWRDVqWVJlYU9XbjZRb3pmR0c1STJHeC1YQ3dCR1FTODJZTm9NYlVUTkZyOXQyR0loYzVySi12ZldxTnZUeU1sSDU1dW9Qck5UT2RnU3V4amVlYXBoS3EzanhVUzhYSi1OdGFvVFhsem4ySld0eGtYMjhLY1E5MnYxaFZJVTZTaG5kVC1tMGZ5ck9sdi1Gc1UxamJTc2lYdF9VM2ZtUWxubmFJY0I3dHZmNlZ1NmstU08?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "l3harris-2026-12-26-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "L3Harris receives $544M contract to deliver Viper Shield electronic warfare systems - Defense and Munitions",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ3U0bHNYLW0zZWNiVEZ0YWcwZ0xxaGRLRGFlVEMxeXJXOHl4WUwwN3pkZWJKMUJHaVE1c0hmcHhqNzNXY1lmVkVia191Ti1ORVRZOVY1SG8tT1RJSE81dDJtdGtnRkFHQlFINlppallKMnRjSndhT3FwelNnOW5WNTd5bjEtWnZfMnVJRHBOLXVrQ3pHemdLRnhfXzRCakVYVDdpT2NsLUxxRk9GUmlPalo2ODlJUlFfQzJRRV9hbHdNeWRsdU9lN3ZpRldDcjNKUHk2Ng?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "l3harris-2026-12-26-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "US Army awards L3Harris $500M IDIQ counter-UAS contract - Defense and Munitions",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "drone_warfare",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWmtFUllFSDJIMHBkRm9xcmpYV1hlSmNLZVFjdlV0SHFZU1h4SllQdXNFNER3T21oV0hOOHJrbXhMcmROZFRQM21aUXZCakZXQmwtMmtTUDFVSU83YkZXTTI2LWdpam5EZmRrSUdIa1BSMnJWWU9jTmVxNG5Kc2xQbXVWdXB0MXhoSGs0dXlKYzJ2YlZHZC1fci1KaVBxS3Q4dTVFVEtYWjNEUE1EbnZZ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "l3harris-2026-12-26-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "L3Harris expands public-private partnership with Naval Surface Warfare Center Indian Head Division to advance Tomahawk production - Defense and Munitions",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUlNoUEx4VGVyaE0wemRtdm50anNzUHV1ZHJabGwtZzdzUXFpa2VYLXhldEZFRF8yazk1cmhkZ1JvUnVHLWpZQl93ekNpeU5JS3ktOGR1WW1RbHlNSDlENVdIVXM3UWxjZmk0a2FpQlVTT3AyUnRZbVpSX3NieWRIaVVUckd2Vi1aZWFVaDE4MEpKWXk0MUhKUXQwTWQ4ZWxsUHRpbUFDSWlyRVVpcUxZbDZCelc2aGo2UWw2RVlod28tQzd5SGFLU3BvUHZMd3lRTmFWQ1NFVkFzVXlOXzdfZTQyYlcyN3AyMnJ1MTI0ZDRlczJHU3NkVnBBb1pVU2Vs?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "palantir-2026-12-26-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Palantir Technologies CEO Alex Karp believes that Americans will be willing to accept AI risks, if they k - The Times of India",
+      "companies": [
+        "palantir"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPV2M0X1EtS29PX21iWWN3N0J0WlFmY1lPMV9GaFhvS0o1MGVXbDBaa3JnbWJ5Ri1aT2FjTlFHdkZDaUVUUnE2Q1JId1h1TXdlQTNQQ2haTVphY1VBMm9tZHhUU2tuSlh2Nks3TjY4MzB4akxDeXUxVnkxVDNGM0dURDRpNEpHbmctNzM0WnU2d3RGdzZRaEx4eWNTYmZiN2hHVHdJb1pWTHpReEJ5Y3JwRmNjYWpCQk9WVEg2SG5zV3l3MEFITGRLN1piUXNOU1JtdXh2bmFaNkZ3c1JMV3V6Y01aNWJOWGxZbUIwQ0lYdWk0dWtDbTVRWTZ2d0IxNEFWaTZZd0g3dXN4LWFYdWktTW8wQnBldzZhNVZ2NVpqX0ZhMjlqUi1oQk1TdVZUb0RFME82bVoyTFJNX0x1VWw3akZPdlBueUp5RGsyZzBTM3PSAdYCQVVfeXFMTmVENnpIQXZkQlI0VS1hazgzM3gtXzg0RS1EeVNvbzJBbHNnTEl2bUR1VkZxbENhdmk2ZVhTMkpqQTdfaVRqdC1ORmZULTBLa3ByTXF5OW1aZktTTnVmbWRHbDlZVk5YRGlfc3hmdmJoXzJsc25lLXdZX3lNRnVXRnhMWU9VYm9kTnVyWVVocDh3aFNTOGNJWDNpS0dJNVRRNml3TVVuZW9zNWktU0RseUk0NHQ2MDg0eWJsbzZyS2dZOXZoZ2Fzd2Jlanp1aEtib29Ta21WTDJLSmtOVVRLM1Zxc2YxZjZKcEdNM3JxaGotbVJYa05sd1dqNjh1OHZjSmI4ZTJwMkVseE5OdWo5VEF3enhtUktPNWwyN19FeGRnM0lUNTNjU2tCZE1ZMjhKR0g1cEtsQ2RmcHdNemlKVzkxcUdJMFNaZGI2N2NEV0VEa3RhZXB3?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.14,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 10,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.33,
+      "sentiment_7d_avg": null
+    },
+    "drone_warfare": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.33,
+      "sentiment_7d_avg": null
+    },
+    "defense_budget": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.67,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 12,
+    "sentiment_distribution": {
+      "positive": 5,
+      "neutral": 6,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "l3harris",
+        "count": 3
+      },
+      {
+        "id": "palantir",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 10
+      },
+      {
+        "id": "earnings",
+        "count": 7
+      },
+      {
+        "id": "drone_warfare",
+        "count": 3
+      },
+      {
+        "id": "defense_budget",
+        "count": 3
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 286,
+    "dup_title": 158,
+    "too_old": 78,
+    "gate1_blocked": 11,
+    "gate2_blocked": 13,
+    "passed": 26,
+    "pass_rate": "20.3%",
+    "gate2_block_rate": "10.2%",
+    "gate2_samples": [
+      "Here is What to Know Beyond Why RTX Corporation (RTX) is a Trending Stock - Yahoo Finance",
+      "RTX Corporation Stocks - Oninvest",
+      "RTX Corporation (RTX.SW) recent insider transactions - Yahoo Finance UK",
+      "L3Harris Technologies Inc Market Cap – LSX:A2PM3H - TradingView",
+      "L3Harris Technologies Inc (HRS.HA) balance sheet - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 12 則事件，焦點為L3Harris Technologies、Palantir Technologies相關動態：「Japan's defence spending hits record $82.8 bn, focuses on...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Japan's defence spending hits record $82.8 bn, focuses on drones and missiles...（無人機作戰、財報、國防航太通用）",
+        "level": "red"
+      },
+      {
+        "text": "L3Harris receives $544M contract to deliver Viper Shield electronic warfare s...（財報、國防航太通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

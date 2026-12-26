@@ -1,0 +1,16 @@
+{
+  "total_raw": 286,
+  "dup_title": 158,
+  "no_date": 0,
+  "too_old": 78,
+  "gate1_fail": 11,
+  "gate2_fail": 13,
+  "passed": 26,
+  "gate2_samples": [
+    "Here is What to Know Beyond Why RTX Corporation (RTX) is a Trending Stock - Yahoo Finance",
+    "RTX Corporation Stocks - Oninvest",
+    "RTX Corporation (RTX.SW) recent insider transactions - Yahoo Finance UK",
+    "L3Harris Technologies Inc Market Cap – LSX:A2PM3H - TradingView",
+    "L3Harris Technologies Inc (HRS.HA) balance sheet - Yahoo Finance UK"
+  ]
+}
