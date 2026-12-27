@@ -1,0 +1,16 @@
+{
+  "total_raw": 286,
+  "dup_title": 169,
+  "no_date": 0,
+  "too_old": 81,
+  "gate1_fail": 10,
+  "gate2_fail": 12,
+  "passed": 14,
+  "gate2_samples": [
+    "Here is What to Know Beyond Why RTX Corporation (RTX) is a Trending Stock - Yahoo Finance",
+    "RTX Corporation Stocks - Oninvest",
+    "RTX Corporation (RTX.SW) recent insider transactions - Yahoo Finance UK",
+    "L3Harris Technologies Inc (HRS.HA) balance sheet - Yahoo Finance UK",
+    "Rheinmetall boss loses €4mn betting on his own company - Financial Times"
+  ]
+}
