@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T18:22:56.165893Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "lockheed-2026-12-28-002",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "Zacks Industry Outlook Highlights GE Aerospace, RTX and Lockheed - TradingView",
+      "companies": [
+        "lockheed",
+        "rtx"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcklDQUlXM0VjbTV5clZsRXVkRjZjbVdGeWFGYlZyNzVvekQ5ckxQNUF4OHQ0WjBXdndfOUFwSXJUd1JUdzhiQ1A0WlAweE5BUWZiRG1DRXRkZEd3R1VGSHNSUDlFOEtONTVBYmEzNlRzdjNWY0FDY09WZ0lPU0FzVzJxa2ZINGE3TlM0TEtsa08xQ2RrLUhvVWJEWUxJNjBsUnpQUEVidktGelRBREQtb2JyMUFYMWJiZEJF?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "palantir-2026-12-28-012",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Palantir Technologies Sees Slight Decline in New York Trading Session - 재경일보",
+      "companies": [
+        "palantir"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWQjhxWUlQZ3pUWTU2NGNZSlBtMU82LTN5UnVzRjY2UHlMZ2hBbzQ3S3VodURpQ2d4NFg4MWRLOUVZTTdtR3NTVGhxMlJ1XzFsZDc0T2dOWERCekltVVM4UlhB?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "l3harris-2026-12-28-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "L3Harris groundbreaking - The Daily Progress",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBXLUZZMXY4eWxLOGdrTzJIS2ZtNEVveGpJdVdEaG5ZMEJFZWI5VV90bktKb0FCZ0VxY0o2WklDSnhtamg1Mm5wWVV1TFI3Y3lGd2x3cmtLbWpNbXV4ODIwTmpSSHJTQ2R0U0JqWnh3U2t5NS1SMm1yaFY1WTVVdw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "rheinmetall-2026-12-28-007",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "The Competition Council announces that Rheinmetall’s takeover of Damen Mangalia Shipyard does not fall under the Competition Law - Informat.ro",
+      "companies": [
+        "rheinmetall"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMm1yQmswbFc5X0Z5TlVtSV9kVm5DVTNhamlVeGJOeFZ0SERuMUhnTzRKaEFJamtLNDlrSWtUaDdZLVVKVVEwQ0VFV2dHazZGanFWdHRvRUU5WlNIVXVYaGxMdVpxa0hDbWhPbURZeHZYOHd6VGRhblBvSFQ2aDNld3ZkUmQzNjFVUlRqOHlJS1cyY0txZVpOUlRFN1BqNThEZmtWS0FGQjhxY3JjS0xrUnBXaHlLT3ZVSXZvaHl5Rnc1Z1Fu?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-28-008",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Hanwha Systems wins $124 million follow-on contract for Cheongwang laser air defence weapon - Defence Industry Europe",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOczZzbWJsaGVGdU4xYnk3aWR3a0NiSnhkbDREclVKbjRNeVN1dXFENkN0Zmc5M0JOaXpuVy04Q3puVVRRSGJGYjM1RkVIUkpWUzU2QlI0WkdjOXJXZHpudm8ydm03dFgxSjNwNjJJNHM3YmtiQVhzYzZUOTdQZ3d5VWQ4cGF0bFBremFqRFBVVURmdlVWSzgydkpsRzlXazNQQUVwUkVBQXN3YUpOQ2ctUjZ0RXEwZWFqQ05z?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 9,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.11,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 15,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "drone_warfare": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "l3harris",
+      "to": "lockheed",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 24,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 22,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "l3harris",
+        "count": 4
+      },
+      {
+        "id": "palantir",
+        "count": 4
+      },
+      {
+        "id": "lockheed",
+        "count": 3
+      },
+      {
+        "id": "rtx",
+        "count": 2
+      },
+      {
+        "id": "rheinmetall",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 15
+      },
+      {
+        "id": "earnings",
+        "count": 9
+      },
+      {
+        "id": "drone_warfare",
+        "count": 3
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 274,
+    "dup_title": 144,
+    "too_old": 71,
+    "gate1_blocked": 10,
+    "gate2_blocked": 15,
+    "passed": 34,
+    "pass_rate": "26.2%",
+    "gate2_block_rate": "11.5%",
+    "gate2_samples": [
+      "Here is What to Know Beyond Why RTX Corporation (RTX) is a Trending Stock - Yahoo Finance",
+      "RTX Corporation Stocks - Oninvest",
+      "RTX Corporation (RTX.SW) recent insider transactions - Yahoo Finance UK",
+      "L3Harris Attributes November 13 Nationwide FAA Ground Stop to Router Incompatibility - Avi-Go",
+      "L3Harris Technologies Inc (HRS.HA) balance sheet - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 24 則事件，焦點為L3Harris Technologies、Palantir Technologies、洛馬相關動態：「Zacks Industry Outlook Highlights GE Aerospace, RTX and L...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Zacks Industry Outlook Highlights GE Aerospace, RTX and Lockheed - TradingView（財報、國防航太通用）",
+        "level": "red"
+      },
+      {
+        "text": "Palantir Technologies Sees Slight Decline in New York Trading Session - 재경일보（財報）",
+        "level": "red"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
