@@ -1,0 +1,253 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T16:07:34.041044Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "rheinmetall-2026-12-29-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Rheinmetall plans American frigate shipyard in Florida - UK Defence Journal",
+      "companies": [
+        "rheinmetall"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMVRINEVzTDRMdktGVzgyLUhDNkNQRzlRQ1BhTHNIaWRIVExINjZtR1o3MmdiREk2bzl3QTVpNEpVSlYwbGlPcEJ4SEE1cFc2Z2M3RWNSeHpsR0FlWWJPelNnc2RLNHpPVmZnTVpzczJkQnpNUEE0REswa050bzR4dkl4Rks5bVc3TUszdkNya3E?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "hanwha_aero-2026-12-29-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Hanwha Aerospace to use startup's methane engine for new space rocket - The Korea Times",
+      "companies": [
+        "hanwha_aero"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZnhOUE9lc2ZrWVUzVFVtWUlYMENoQ281WmZWOW1hT1hTQWtiMDdnbW4wYXo4RlFXVUxIZXJ0YXBNUTRObGtWOFU4M2xVa0l4dFVTVm9JUTVDREV1YjFWZkV5VTQ0dk9VTER4ajExR3NGQXdmNUV3YjJiNy1uVHVwVFh2QUZ6bDdTNFptWTFMWmkydXpXaERJYmxuUHg2czctSTdKaDk4ampsakZuTjVNZ0xmSzFWUFk3Z1J3blRwcE5FdTYyWmp0U9IByAFBVV95cUxPZnhOUE9lc2ZrWVUzVFVtWUlYMENoQ281WmZWOW1hT1hTQWtiMDdnbW4wYXo4RlFXVUxIZXJ0YXBNUTRObGtWOFU4M2xVa0l4dFVTVm9JUTVDREV1YjFWZkV5VTQ0dk9VTER4ajExR3NGQXdmNUV3YjJiNy1uVHVwVFh2QUZ6bDdTNFptWTFMWmkydXpXaERJYmxuUHg2czctSTdKaDk4ampsakZuTjVNZ0xmSzFWUFk3Z1J3blRwcE5FdTYyWmp0Uw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "hanwha_aero-2026-12-29-009",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Perigee Aerospace to supply 3-ton methane engine for Hanwha Aerospace’s HLV upper stage - DongA Science",
+      "companies": [
+        "hanwha_aero"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNWmFhZDN2T2REVzJrX0RHVEpHNUk1cGVrOFItajZXa2tHMWVSV0gwRDFRM2w0LXNNQ1NFUDJXOHNNMVlwdFRRTzhvYWlmVFl3MTVKcw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "hanwha_aero-2026-12-29-013",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Hanwha Aerospace partners with Perigee on HLV upper-stage engine - Chosunbiz",
+      "companies": [
+        "hanwha_aero"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQnhPeGdrc1lRNWFQU2l3dDlKVGx6Wngtdm4ycmVRanpuMG4zUDFGTFh5S2M3cHlmR2FIUnJtci1LWHVXYWtiSmxiSWs5YU5tWVZoRTZzcDBvbGpSYVQzSzR4SnNUYUZaalV4QmtWd1dTWUVqazBWdzdBTlIzcm56WjR30gGWAUFVX3lxTE80YUFuaG5lcno4dDJ0YlZfVWprOXBIQ2F2VVl4RmpNMEFnOVNlMWQ1aEEwczZLbFZpc2thZDVma0lIRXBmcVRmRDQtWUY5ZHBLcHFRZ2NCRkpzblhZQ3R0dmFKOTNNWS1iYkhxOUo0eEtnM2dQZ2xENVB4V1Z2Um1EekJPcmxwdnkteDI3eE11Z0ljS1d6Zw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-29-015",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "South Korea's NaraSpace Wins 10 Billion Won Order for Two Space Surveillance Satellites, Partners with Hanwha Systems on K-SSA - BigGo Finance",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MSlR2a0MxT0pBRVpXZGJzZmhUXzh0a3R4MHNNVmlyZzVlOFNXWWRkQV94ei1IS051YUFONXdvRnRidm9rQkpBTjJmTDNaUkNzMlN1R3V6aEk3Q3UxS0ZDcnRsMlUzN1Z6cmJoeGhSclh0RWlRU3c?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 13,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 21,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.02,
+      "sentiment_7d_avg": null
+    },
+    "drone_warfare": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "defense_budget": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 31,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 28,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "hanwha_aero",
+        "count": 10
+      },
+      {
+        "id": "palantir",
+        "count": 4
+      },
+      {
+        "id": "elbit",
+        "count": 3
+      },
+      {
+        "id": "l3harris",
+        "count": 2
+      },
+      {
+        "id": "rheinmetall",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 21
+      },
+      {
+        "id": "earnings",
+        "count": 13
+      },
+      {
+        "id": "drone_warfare",
+        "count": 1
+      },
+      {
+        "id": "defense_budget",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 272,
+    "dup_title": 132,
+    "too_old": 67,
+    "gate1_blocked": 14,
+    "gate2_blocked": 18,
+    "passed": 41,
+    "pass_rate": "29.3%",
+    "gate2_block_rate": "12.9%",
+    "gate2_samples": [
+      "RTX Corporation (RTX.SW) recent insider transactions - Yahoo Finance UK",
+      "RTX Corporation Stocks - Oninvest",
+      "L3Harris Attributes November 13 Nationwide FAA Ground Stop to Router Incompatibility - Avi-Go",
+      "Rheinmetall boss loses €4mn betting on his own company - Financial Times",
+      "Rheinmetall: Why Is the Stock Down, and What Could Trigger a Rebound? - Morningstar"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 31 則事件，焦點為韓華航太、Palantir Technologies、艾爾比特相關動態：「Rheinmetall plans American frigate shipyard in Florida - ...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Rheinmetall plans American frigate shipyard in Florida - UK Defence Journal（財報、國防航太通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Hanwha Aerospace to use startup's methane engine for new space rocket - The K...（財報、國防航太通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

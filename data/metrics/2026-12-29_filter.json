@@ -1,0 +1,16 @@
+{
+  "total_raw": 272,
+  "dup_title": 132,
+  "no_date": 0,
+  "too_old": 67,
+  "gate1_fail": 14,
+  "gate2_fail": 18,
+  "passed": 41,
+  "gate2_samples": [
+    "RTX Corporation (RTX.SW) recent insider transactions - Yahoo Finance UK",
+    "RTX Corporation Stocks - Oninvest",
+    "L3Harris Attributes November 13 Nationwide FAA Ground Stop to Router Incompatibility - Avi-Go",
+    "Rheinmetall boss loses €4mn betting on his own company - Financial Times",
+    "Rheinmetall: Why Is the Stock Down, and What Could Trigger a Rebound? - Morningstar"
+  ]
+}
