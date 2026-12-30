@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T15:42:45.535979Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "saab-2026-12-30-017",
+      "importance_score": 0.85,
+      "importance_reasons": [
+        "多公司提及",
+        "情緒極端"
+      ],
+      "title": "Europe’s 2026 defense winners include BAE, Saab, ICEYE; FCAS collapses",
+      "companies": [
+        "saab",
+        "bae"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.defensenews.com/global/europe/2026/12/30/europes-2026-defense-winners-include-bae-saab-iceye-fcas-collapses/"
+    },
+    {
+      "rank": 2,
+      "event_id": "rtx-2026-12-30-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "RTX’s Raytheon awarded $137.4M logistics contract for ALR-67(V)3 systems - Seeking Alpha",
+      "companies": [
+        "rtx"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUjByVUlvUkxCa2ZpOG5SSjNNOG5PTWlPbzRoRzlldnFoNHgtM3pIYU5vUmN1dm9Sazk2OHVMVUFrLUxqV1gxNVV4eVFYb1JBdC10OGtwQXROQlE0U0hSSWNXOVlBbW0xRXBtZkZueV9tZk91dWdQNmp5YkJUNjdwb2pZUmhUb2FSNm45WFhTT09pZWkxY1B5RzdwVUlRU2g2WHZxQ2xvSTY?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "rheinmetall-2026-12-30-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Rheinmetall (RHM) Gave Lenders Shares at €308; Now Near €860 - FourWeekMBA",
+      "companies": [
+        "rheinmetall"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lWW5wd2J0Y3M4SFFWZDVIVERvRGFYSmdrYjMtVWpUNG14ZjRaQnhFbTluXzIxVEI2Uzg3RGhwMDVTVHlXcTlkU25JXzdkcjh2VTRlLUl1VHpNUlVRTVZjQ1lUN0NmSUtxTHFuVA?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "hanwha_aero-2026-12-30-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Hanwha Aerospace starts delivery of Korea's first homegrown helicopter missile - The Korea Times",
+      "companies": [
+        "hanwha_aero"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZndnX1c4RlVwWnZjeFZoYUJBSjFyNFhGeGtJWVYyNHVrM25xdVhZOU8zMHU3SF9jOWJiOXlyN3M5eVI0TldHTVQ2ZUxiQ0oyVmtGU1B1THBsbWF1UGJKbFJZazcxVmhCQWt5LWU3OVhwb2tlYkZHb0w3bEtuQ1UwbEJ0TWs4VVFBeXFBM0pyeG8xQklVdjhfUlhIVnVRVmVBSU5yNEdOcnhvQ29mZFVpbUZWVGNYc3J4Ny1OZ21aSXo5NU1EdGZmeUVaX1p1d03SAdQBQVVfeXFMUFRNeF9zaHJWT0F4bzJUV1RVTUQ2Q01XMzhnRWxLLWozVE9tTTFNOU90TFdUQmNZMkV2S1pzd0hUZ1lsbVJJU1g0QXJ0LUdXX1dYQllSVEs2LXA4aXd0VHEwNUl1UUc0RmhZc3cwUURlLW83TnJDWVdrSGlLeWNYUVBRTTJBdDA2a2p4S0hxaXBFQk1IQWpqSDg0bFZCS1ptRDQ3dEJqUUpqWEdfenZyeUFlNlYwOFdzR3EzbjZ4NXBiVS1rUGdUSXpUdEZYaF82b05lX2s?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "hanwha_aero-2026-12-30-009",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Hanwha Aerospace holds shipment ceremony for 'Cheongeom' missile, calling it milestone in technological independence - 머니투데이",
+      "companies": [
+        "hanwha_aero"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JLWtFYVdEQTBjc3FFTmt4R2VZMVl6LUNDVFhDQ3pHb2hFb2NhYVF5SkFaWExnUTVtTVFPSTM0WTcyZXo2RUYzRW5YOGd6V0VrLU5oVU9iWW5pWkFacU1TVVBIUlAxclgwZUxBSHJVWW4?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 8,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.06,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 12,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.08,
+      "sentiment_7d_avg": null
+    },
+    "missile_defense": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 20,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 18,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "hanwha_aero",
+        "count": 6
+      },
+      {
+        "id": "palantir",
+        "count": 3
+      },
+      {
+        "id": "rheinmetall",
+        "count": 2
+      },
+      {
+        "id": "rtx",
+        "count": 1
+      },
+      {
+        "id": "aidc",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 12
+      },
+      {
+        "id": "earnings",
+        "count": 8
+      },
+      {
+        "id": "missile_defense",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 284,
+    "dup_title": 134,
+    "too_old": 74,
+    "gate1_blocked": 13,
+    "gate2_blocked": 22,
+    "passed": 41,
+    "pass_rate": "27.3%",
+    "gate2_block_rate": "14.7%",
+    "gate2_samples": [
+      "Here is What to Know Beyond Why RTX Corporation (RTX) is a Trending Stock - Yahoo Finance",
+      "RTX Corporation (GEM) Market Cap – EURONEXT:1RTX - TradingView",
+      "RTX Corporation (RTX.SW) recent insider transactions - Yahoo Finance UK",
+      "RTX Corporation (RTX) - What Are Analysts Saying About This Stock? - MarketBeat",
+      "L3Harris Starts Construction on Virginia Propulsion Facility - Advanced Manufacturing"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 20 則事件，焦點為韓華航太、Palantir Technologies、萊茵金屬相關動態：「Europe’s 2026 defense winners include BAE, Saab, ICEYE; F...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Europe’s 2026 defense winners include BAE, Saab, ICEYE; FCAS collapses（國防航太通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "RTX’s Raytheon awarded $137.4M logistics contract for ALR-67(V)3 systems - Se...（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,0 +1,16 @@
+{
+  "total_raw": 284,
+  "dup_title": 134,
+  "no_date": 0,
+  "too_old": 74,
+  "gate1_fail": 13,
+  "gate2_fail": 22,
+  "passed": 41,
+  "gate2_samples": [
+    "Here is What to Know Beyond Why RTX Corporation (RTX) is a Trending Stock - Yahoo Finance",
+    "RTX Corporation (GEM) Market Cap – EURONEXT:1RTX - TradingView",
+    "RTX Corporation (RTX.SW) recent insider transactions - Yahoo Finance UK",
+    "RTX Corporation (RTX) - What Are Analysts Saying About This Stock? - MarketBeat",
+    "L3Harris Starts Construction on Virginia Propulsion Facility - Advanced Manufacturing"
+  ]
+}
