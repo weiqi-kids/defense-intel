@@ -1,0 +1,16 @@
+{
+  "total_raw": 274,
+  "dup_title": 130,
+  "no_date": 0,
+  "too_old": 73,
+  "gate1_fail": 12,
+  "gate2_fail": 13,
+  "passed": 46,
+  "gate2_samples": [
+    "RTX Corporation (GEM) Market Cap – EURONEXT:1RTX - TradingView",
+    "L3Harris Technologies Inc (GEM) Statistics – EURONEXT:1LHX - TradingView",
+    "L3Harris Starts Construction on Virginia Propulsion Facility - Advanced Manufacturing",
+    "Rheinmetall: Why Is the Stock Down, and What Could Trigger a Rebound? - Morningstar",
+    "Elbit Systems: Bezhalel Machlis Sells $98 Million In Stock - Benzinga"
+  ]
+}

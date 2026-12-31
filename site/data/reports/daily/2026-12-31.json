@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T15:54:58.387479Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "lockheed-2026-12-31-005",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Lockheed Martin Outperformed RTX And L3Harris In 2026. What Powered The Rally? - Stocktwits",
+      "companies": [
+        "lockheed",
+        "l3harris",
+        "rtx"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNamxIWnV2amFZck82Z0JjUVZOYkYtT0lCQm0tYnJqdWVVTEFMYUpyYlZNbTdmOUZLM0FDZ0lBSDJXSzliVllUaGhGR3RCMjZDSVFpdmRRa21SbHZTcFFROV9WM0NUY2NVV1JvR1QwMkxfUE5FRmQ0X0lsZzR4Tk9GUlI4VlY1Q29tMTk4QWlLYkctUU5PRW9UN2xjNHVrZUJNbDJnSk01UkctWWZsLUhRQ0VFdTRMaVlPSXZ4UGVpaEtsdE9FZnJRMHJpc19VelVfcS1yRzhleVBFbDJiNDEzbw?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "rtx-2026-12-31-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Can RTX's $53M Expansion Scale Its Advanced Radar Production? - Yahoo! Finance Canada",
+      "companies": [
+        "rtx"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdEd4dURRbTZ6MHpLeTdGNEtuSGl2ako4dWFqUURWQ2Uza0g3c1pKZlBzcGcwVFlSVjVfckNGbTBKR3hacmoxdDJGZnhrX2RNSzhoTVIwd2w1Q1RkRFcwTkM4TUg5azExQzJ1WGJJSVdLUUxPdjhHNEZRX1hXc1JHZXJOLXJMOTkwYlE?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "rtx-2026-12-31-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "RTX's Raytheon awarded $548.5M Navy jammer contract, $20.7M SM-6 modification - Seeking Alpha",
+      "companies": [
+        "rtx"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNlRVRDZfRTJQNTFpQm0tOUd5NGlFWWRYYlFJbktja1dxdmJnWTR5MXdNN2UzQVdRQndqQ0VYU2stM0hxU0Z3amlQVnVId3VNOWQ1X090OU1fV01lcWhXa1FmZnpUbXBodTB6bzRheUxfQVdrZF96aW5DeVhpak55U182STNaUnliSkh0a2liSjhSRlFadDBRZFBBMEhYUmlxblJ5VzEzc290cHFiZ0E?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "l3harris-2026-12-31-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "L3Harris Breaks Ground on $1.27 Billion Virginia Expansion, With 350+ Jobs on the Way - Clearance Jobs",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTjhteWl4ZFhuSnMzcmg0bEh3S0lFYmtjR0dVUlVUZUNzYlE3VWI5Z2pzT2ZGVE9RN2EyTUZzVlRFQ2ROSFBVOFpHZkk5RU9LbC01WjI4R3I4MlItSHowc1VLN01PV2VoNG00R2F6QWtaT2NkNnhON282NDRWbGNFYldMUEZQV3k4ekdyR0ZWNFNfMzNmSXhKYVk4YzBUNlZMRjJYVTktdlRwLTlRMXF2M3A3UV9KbzYzUjM0ZGlYSndpQzA?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "l3harris-2026-12-31-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Why L3Harris Investors Could Turn To ETFs After Its $1b Expansion - Simply Wall St",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUxybHdEa0FkLXQyeXk2RkZSLTlPcl9nbjBFcWZaWEdRM1AzVXhicGktX0xyb2laU01DVFA2NkNtUS1ZeGI4cVR6cnpYZ1hyTGZMU2tYdjRwNjU0ZTRSOFBqZ2kzSVJWYWJfYnZyVHhmRzd4cmwxRkgzRERaR0JPaXNPQ3NjN3BISE52cjd5djNUMnZselJpbThpU1dJb2ttRFhJTHM2ak1Hd0xXN3fSAbMBQVVfeXFMTURpUWEtbmpqUVphb3d5ZVQzTnNDaV9qMUI2TWFoZ3pzLW5mb2tGME9MWV9wbXcxUmJ6bXRsd09HelduY3RXb2lNTGszMVFzeXYwQ1VYVmNTYU94OFNYUGZNMG9ocnFOYzZXQ24wUjBpRW9jWDJETEQtQkJLTm9BbjBNSDVWZHpaSFRDdURxNEdTRnV1c1lsZ05aTFh4TW1Sd3c0V2hWY21jZ2JISlNuTW9IMnM?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 18,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.11,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 16,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.09,
+      "sentiment_7d_avg": null
+    },
+    "drone_warfare": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 27,
+    "sentiment_distribution": {
+      "positive": 4,
+      "neutral": 23,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "hanwha_aero",
+        "count": 8
+      },
+      {
+        "id": "palantir",
+        "count": 6
+      },
+      {
+        "id": "rtx",
+        "count": 4
+      },
+      {
+        "id": "l3harris",
+        "count": 3
+      },
+      {
+        "id": "lockheed",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 18
+      },
+      {
+        "id": "industry_general",
+        "count": 16
+      },
+      {
+        "id": "drone_warfare",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 274,
+    "dup_title": 130,
+    "too_old": 73,
+    "gate1_blocked": 12,
+    "gate2_blocked": 13,
+    "passed": 46,
+    "pass_rate": "31.9%",
+    "gate2_block_rate": "9.0%",
+    "gate2_samples": [
+      "RTX Corporation (GEM) Market Cap – EURONEXT:1RTX - TradingView",
+      "L3Harris Technologies Inc (GEM) Statistics – EURONEXT:1LHX - TradingView",
+      "L3Harris Starts Construction on Virginia Propulsion Facility - Advanced Manufacturing",
+      "Rheinmetall: Why Is the Stock Down, and What Could Trigger a Rebound? - Morningstar",
+      "Elbit Systems: Bezhalel Machlis Sells $98 Million In Stock - Benzinga"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 27 則事件，焦點為韓華航太、Palantir Technologies、RTX相關動態：「Lockheed Martin Outperformed RTX And L3Harris In 2026. Wh...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Lockheed Martin Outperformed RTX And L3Harris In 2026. What Powered The Rally...（財報）",
+        "level": "red"
+      },
+      {
+        "text": "Can RTX's $53M Expansion Scale Its Advanced Radar Production? - Yahoo! Financ...（財報、國防航太通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
