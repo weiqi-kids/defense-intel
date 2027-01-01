@@ -1,5 +1,87 @@
 [
   {
+    "id": "northrop-2027-01-01-001",
+    "date": "2027-01-01",
+    "companies": [
+      "northrop",
+      "rtx",
+      "lockheed"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Defense Contractors' Record Backlogs Set Up a Decade of Growth for Lockheed, RTX and Northrop - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE01bnJMc0Y5RllzS1otcHF5d3hmUVkwNjZISXRobFFOcWNVZXBZUHRvYlFJSkloc3dUU1V6ME5HQU9ONG1xblM0ektUNG81VWRrdFN3UGdGdWt4RmY0bWgxSi1YZzBjMlRnOVQwQ0VGOW",
+    "sources": [
+      {
+        "name": "rtx",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01bnJMc0Y5RllzS1otcHF5d3hmUVkwNjZISXRobFFOcWNVZXBZUHRvYlFJSkloc3dUU1V6ME5HQU9ONG1xblM0ektUNG81VWRrdFN3UGdGdWt4RmY0bWgxSi1YZzBjMlRnOVQwQ0VGOWE1M1BKZHc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rheinmetall-2027-01-01-002",
+    "date": "2027-01-01",
+    "companies": [
+      "rheinmetall"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Did Rheinmetall (XTRA:RHM)'s Fall Catch You Out? What Bears Saw - Simply Wall St",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb0o4WEJNLUc2SjlPWi16dWZ4UnJRMkcyc19peGU5R3pnNEJjbFpaMFQ3RGdHNFlNcHdVTjg5TUh5Z0xwbDhtbEFOeTFQWGttUTlGZ24yNTVFMDc0ZFJ6LWtKczRUQUFkcWQ1U0dwSX",
+    "sources": [
+      {
+        "name": "rheinmetall",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb0o4WEJNLUc2SjlPWi16dWZ4UnJRMkcyc19peGU5R3pnNEJjbFpaMFQ3RGdHNFlNcHdVTjg5TUh5Z0xwbDhtbEFOeTFQWGttUTlGZ24yNTVFMDc0ZFJ6LWtKczRUQUFkcWQ1U0dwSXctaVRwRnROcnpUNDItd0s3aU9wRHE0cDgtMnVKMTZVUzVpT0JOOTFkS2toWUhwZ21RNmZ2eUlsajM0VWZiNmIzUGhsbjJSSFc2RkVGYjJqV3FNOUFJZXlsLS16X2NPdjdGc0HSAdcBQVVfeXFMTXRzSTVCQlNyc1VneUIyYzI0MG9QTzAyaGJ6T0VXdF8tNERUYkw1TkRNS2hLMHNpNHozbnFnUUJCSFVwS1VaSU8wTkZsbEFTUjlBaWt2VHg4SE8yeTJpTVM0S3MxVWF5NmFWMlk2SzF4Ql9tVVVUaG9xbWFuOFExdkpHNHFEUk11REJQYmhjQ3NwZzhGbWFVbDJWTF8xZG1MTjNBOENKQ19qZEs5Y3lGWFgxT1RnbG50Rms4MW9JVUIyVURhaWlTb0wtcGs2Q3duYVhObmFveWc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2027-01-01-003",
+    "date": "2027-01-01",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Palantir Crosses a $500 Billion Valuation as Its Biggest Pentagon Contract Surges. So What’s the Catch? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxONWVSTUlRMWdsc0Z3YXBRMTJEdE1hc01kbUlUWTF3Q3RSNENhWFdqUFMzRS15UFpNTEgxVHRzUmRENnktemF2WUVDRjgweVgwSWhOa3ByR2s0V3BIOS1Rd3BwLUhuR1lzV25mZWl2WE",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONWVSTUlRMWdsc0Z3YXBRMTJEdE1hc01kbUlUWTF3Q3RSNENhWFdqUFMzRS15UFpNTEgxVHRzUmRENnktemF2WUVDRjgweVgwSWhOa3ByR2s0V3BIOS1Rd3BwLUhuR1lzV25mZWl2WERTd2FNVDZBNTlNQnVTRzAycERKZzJrZDlGSU1BbXhrUk80ekR0dU83cGp1MkFEempINGNraWR3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2027-01-01-004",
+    "date": "2027-01-01",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "Palantir Guided to 91% Revenue Growth, but Its Stock Is Up Just 18% in a Year. Time to Buy? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNOElEUDhvODNhankyTzk1X2YwMmx4QVgyM2U4Vk04dks5LXlmQW9aTUpUMW13Tmh2Q1p4MTA4ekpWTzUyU1FuZVF6MVhfSVRvOGoxWFYyU3BzeTBXNXZTMW43WjUzcXBsZS1LU0lYeU",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOElEUDhvODNhankyTzk1X2YwMmx4QVgyM2U4Vk04dks5LXlmQW9aTUpUMW13Tmh2Q1p4MTA4ekpWTzUyU1FuZVF6MVhfSVRvOGoxWFYyU3BzeTBXNXZTMW43WjUzcXBsZS1LU0lYeUo0SjMxMmt2YTE3ZWpscjR0WWwwNGR2MDM3N1Vzd0stU0ZXd3RtREdQaWdYZ21aWFU?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "rtx-2026-12-31-001",
     "date": "2026-12-31",
     "companies": [
@@ -532,6 +614,139 @@
       {
         "name": "breaking_defense",
         "url": "https://breakingdefense.com/2026/12/space-force-braces-for-congressional-scrutiny-and-turbulence-abroad-2027-preview/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rtx-2026-12-31-028",
+    "date": "2026-12-31",
+    "companies": [
+      "rtx",
+      "l3harris"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "RTX Has Paid Dividends Since 1936 but L3Harris Offers Retirees a Higher Yield Today - 24/7 Wall St.",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ1NRVk1lTm5CVUluSHRlcEYta2FXUmd5TkJUMmpPTll3Y1JheGpmUmtUOVVaN3I1azRaZzZtZnM3WE5uRXF6TFRfYzFpdXdFaWYzdmgzRzNYbnZUYnBmMGV2anRYN3ZnaXF3cUlrNU",
+    "sources": [
+      {
+        "name": "rtx",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ1NRVk1lTm5CVUluSHRlcEYta2FXUmd5TkJUMmpPTll3Y1JheGpmUmtUOVVaN3I1azRaZzZtZnM3WE5uRXF6TFRfYzFpdXdFaWYzdmgzRzNYbnZUYnBmMGV2anRYN3ZnaXF3cUlrNUJHWkt3WnBtZkVZeG1La3gtRDFvQ0JVX2VXYWpRNGNtSExCWDVvLXpMSm9uZWxGSXBxRlFLM0toWll0MFV5SG9JY09YOFpUWFJURnBibHFQbkxKVnhrUEE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2026-12-31-029",
+    "date": "2026-12-31",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "Palantir stock hits record high as its biggest Pentagon contract surges - Yahoo Finance",
+    "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPYWE1SEpjT3hxZnllSEZmU1BGZVYxc25WaTA4eC1PMEdJdmd3Qm9FY0drTHUxVWstNjczVGpmT21lc2FxVjc5U0dEMGZMLVVLUnozczlDbl9iR0Y4QVdhRXpwV1RnYWlLR1",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYWE1SEpjT3hxZnllSEZmU1BGZVYxc25WaTA4eC1PMEdJdmd3Qm9FY0drTHUxVWstNjczVGpmT21lc2FxVjc5U0dEMGZMLVVLUnozczlDbl9iR0Y4QVdhRXpwV1RnYWlLR1hvOHZfUGtwZ0hkemtING9MQ3pGM1Y4WnBtWkl3eXBzVGJBNTN1NDhMU05mc0xfR1dCRnpkVlgxT3lERFRuSzdoSEU1MFEtYWtfYXZCdHYxTVhPZ0JIamY1VGhJSmkzemFoQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2026-12-31-030",
+    "date": "2026-12-31",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Figma vs. Palantir Technologies: Which Tech Stock Is a Better Buy for 2027? - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNNzdzZVVZa2ZyZF9SWVZrXzl3enBNRmFLUVNtX1ZyS0FZRjNVUmNfV19pMzgtQkNReEpwNFlsS0NJUjV6ekVSNmVIbUVtaDlGX3RrWUtRMFBzdEwyVkRsUDk4ZHdiVlJCbWd6Nl9Ga1",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNzdzZVVZa2ZyZF9SWVZrXzl3enBNRmFLUVNtX1ZyS0FZRjNVUmNfV19pMzgtQkNReEpwNFlsS0NJUjV6ekVSNmVIbUVtaDlGX3RrWUtRMFBzdEwyVkRsUDk4ZHdiVlJCbWd6Nl9Ga1hiTzRSdUdjbVk2czZvN2ZlTE5iMC1ma1B4a1NwYk9kRERMUS0xby1vbWJKSQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-031",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "drone_warfare",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Slowed by SpaceX, jammed by Russia: Ukraine and allies need a Starlink satellite substitute fast",
+    "summary": "Ukrainian troops say they are losing drones as Russian EW cuts access and Starlink service slows, adding urgency to Europe’s search for an alternative to Elon Musk’s network.",
+    "sources": [
+      {
+        "name": "defense_news",
+        "url": "https://www.defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-032",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "DARPA explores mining asteroids for rocket propellant",
+    "summary": "The military research agency said mining propellant from asteroids would make space travel significantly more practical. ",
+    "sources": [
+      {
+        "name": "defense_news",
+        "url": "https://www.defensenews.com/space/2026/12/31/darpa-explores-mining-asteroids-for-rocket-propellant/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-033",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "defense_budget",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Democrats take the defense budget reins: 2027 preview",
+    "summary": "<p><a href=\"https://breakingdefense.com/2026/12/democrats-take-the-defense-budget-reins-2027-preview/\"><img width=\"1024\" height=\"577\" src=\"https://breakingdefense.com/wp-content/uploads/sites/13/2026/",
+    "sources": [
+      {
+        "name": "breaking_defense",
+        "url": "https://breakingdefense.com/2026/12/democrats-take-the-defense-budget-reins-2027-preview/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-034",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Will Europe’s CCA push instill industry confidence? 2027 preview",
+    "summary": "<p><a href=\"https://breakingdefense.com/2026/12/will-europes-cca-push-instill-industry-confidence-2027-preview/\"><img width=\"1024\" height=\"576\" src=\"https://breakingdefense.com/wp-content/uploads/site",
+    "sources": [
+      {
+        "name": "breaking_defense",
+        "url": "https://breakingdefense.com/2026/12/will-europes-cca-push-instill-industry-confidence-2027-preview/",
         "type": "rss"
       }
     ]
@@ -1184,6 +1399,84 @@
       {
         "name": "google_defense_budget",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSmlkTDczZFBSSFVNRm5idGxMaGtHQ1dOck9wM3NhRGNYWm1obEFCWWIyRXlONVExeWxRUEdEQmc4X3Brbk45WXAyUEdKc2dxblJETHp2cU9MY1ctd0RiTWNDVDVNcDYwY1BuRERjdHFwYXdjM1BvT0VFX2hNcEdwNzJLZXhxUFM2UXZqdFhRMlpUX2I4UldqZUdNWk5NMDBtUDhTVVFDUi04VEkySUd3bzFiUmNMRElwSU1DeXZ4VQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rheinmetall-2026-12-30-035",
+    "date": "2026-12-30",
+    "companies": [
+      "rheinmetall"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Rheinmetall share price outlook after a 44% slump - IG Bank",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxObU5OSW0yUTZzRzNBcGludmJfUkItWXdxZEZUd3JWX21PZS02OVFtMmtFa2RhR0NoSXBXS2pUaXFQV2N4TDYwdXNpbDJabUVGeVdqYWpuaFBCR2lpWk4ycmFvMnJKWFlmWkJfY0pDa0",
+    "sources": [
+      {
+        "name": "rheinmetall",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObU5OSW0yUTZzRzNBcGludmJfUkItWXdxZEZUd3JWX21PZS02OVFtMmtFa2RhR0NoSXBXS2pUaXFQV2N4TDYwdXNpbDJabUVGeVdqYWpuaFBCR2lpWk4ycmFvMnJKWFlmWkJfY0pDa0ZCaUVma1B0X0wwWTd3T09Fc3JKWldhS3UtLW9ieWxiZTFYSlRMWUE0c0FEVQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-036",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "South Korea's Hanwha targets commercial space launches in 2029 - NewsBreak: Local News & Alerts",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQNkk3LXJWVUtic2tUQW5aMTlZOEMyRlN6S1RKenRyVWk1T1hlb0RXTEprS2Q2ZlpHTTdIRDJOTENKRFZBd1ZZZDgyYVNYZE9CQlV0Z1Y5MVY4UzhjT29xeEY5MWNrUXhvdXlrTWREQ2",
+    "sources": [
+      {
+        "name": "hanwha_aero",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNkk3LXJWVUtic2tUQW5aMTlZOEMyRlN6S1RKenRyVWk1T1hlb0RXTEprS2Q2ZlpHTTdIRDJOTENKRFZBd1ZZZDgyYVNYZE9CQlV0Z1Y5MVY4UzhjT29xeEY5MWNrUXhvdXlrTWREQ2xZbzZ0SXd4RDhNdk1heU9nYm5maXZKNkJNaDM3WTBydU92YmNqbjA4M09yMjZyT01Fb2Qtc3pITHRaQzBYVk9VN19VX0oxbk54SXc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hanwha_aero-2026-12-30-037",
+    "date": "2026-12-30",
+    "companies": [
+      "hanwha_aero"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Hanwha Aerospace holds delivery ceremony for Cheongeom anti-tank guided missile - 헤럴드경제",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tY0VWaDI1NWNXNzF6S19nUzNpdDBsQ09vZjNyQmtyTWQyRXBacEpwZ2NjYW5DMjc3UHdaeDlVVFZDRjVnUXFYT2ZuUTVmeHNJRnJSMHJYdw?oc=5\" target=\"_blank\">Hanwha Ae",
+    "sources": [
+      {
+        "name": "hanwha_aero",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tY0VWaDI1NWNXNzF6S19nUzNpdDBsQ09vZjNyQmtyTWQyRXBacEpwZ2NjYW5DMjc3UHdaeDlVVFZDRjVnUXFYT2ZuUTVmeHNJRnJSMHJYdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2026-12-30-038",
+    "date": "2026-12-30",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Palantir Technologies Inc. (PLTR) Gains As Market Dips: What You Should Know - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0VmZWo1N3FqRG1tUHYycld2RndLQ1gxd2xITUktb3hua09oakc5MFpqaFBlMW5relJpTHUxcTRfUFo1cmZsUU9tY0dnWmpzWnlETlQ0ek92aVA1c3JjUEdXQzZUay01UG5WYnVXNl",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0VmZWo1N3FqRG1tUHYycld2RndLQ1gxd2xITUktb3hua09oakc5MFpqaFBlMW5relJpTHUxcTRfUFo1cmZsUU9tY0dnWmpzWnlETlQ0ek92aVA1c3JjUEdXQzZUay01UG5WYnVXNlZYXzI4T3JldVVEaUllT21IcjExNklOcG1TYi12XzI5eV85ZW9OalpWR1NWLUFIU1pzclp3?oc=5",
         "type": "rss"
       }
     ]

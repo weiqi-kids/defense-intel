@@ -1,0 +1,200 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T16:16:18.370753Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "rheinmetall-2027-01-01-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Did Rheinmetall (XTRA:RHM)'s Fall Catch You Out? What Bears Saw - Simply Wall St",
+      "companies": [
+        "rheinmetall"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb0o4WEJNLUc2SjlPWi16dWZ4UnJRMkcyc19peGU5R3pnNEJjbFpaMFQ3RGdHNFlNcHdVTjg5TUh5Z0xwbDhtbEFOeTFQWGttUTlGZ24yNTVFMDc0ZFJ6LWtKczRUQUFkcWQ1U0dwSXctaVRwRnROcnpUNDItd0s3aU9wRHE0cDgtMnVKMTZVUzVpT0JOOTFkS2toWUhwZ21RNmZ2eUlsajM0VWZiNmIzUGhsbjJSSFc2RkVGYjJqV3FNOUFJZXlsLS16X2NPdjdGc0HSAdcBQVVfeXFMTXRzSTVCQlNyc1VneUIyYzI0MG9QTzAyaGJ6T0VXdF8tNERUYkw1TkRNS2hLMHNpNHozbnFnUUJCSFVwS1VaSU8wTkZsbEFTUjlBaWt2VHg4SE8yeTJpTVM0S3MxVWF5NmFWMlk2SzF4Ql9tVVVUaG9xbWFuOFExdkpHNHFEUk11REJQYmhjQ3NwZzhGbWFVbDJWTF8xZG1MTjNBOENKQ19qZEs5Y3lGWFgxT1RnbG50Rms4MW9JVUIyVURhaWlTb0wtcGs2Q3duYVhObmFveWc?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "palantir-2027-01-01-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Palantir Crosses a $500 Billion Valuation as Its Biggest Pentagon Contract Surges. So What’s the Catch? - Yahoo Finance",
+      "companies": [
+        "palantir"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONWVSTUlRMWdsc0Z3YXBRMTJEdE1hc01kbUlUWTF3Q3RSNENhWFdqUFMzRS15UFpNTEgxVHRzUmRENnktemF2WUVDRjgweVgwSWhOa3ByR2s0V3BIOS1Rd3BwLUhuR1lzV25mZWl2WERTd2FNVDZBNTlNQnVTRzAycERKZzJrZDlGSU1BbXhrUk80ekR0dU83cGp1MkFEempINGNraWR3?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "palantir-2027-01-01-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Palantir Guided to 91% Revenue Growth, but Its Stock Is Up Just 18% in a Year. Time to Buy? - Yahoo Finance",
+      "companies": [
+        "palantir"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOElEUDhvODNhankyTzk1X2YwMmx4QVgyM2U4Vk04dks5LXlmQW9aTUpUMW13Tmh2Q1p4MTA4ekpWTzUyU1FuZVF6MVhfSVRvOGoxWFYyU3BzeTBXNXZTMW43WjUzcXBsZS1LU0lYeUo0SjMxMmt2YTE3ZWpscjR0WWwwNGR2MDM3N1Vzd0stU0ZXd3RtREdQaWdYZ21aWFU?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "northrop-2027-01-01-001",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Defense Contractors' Record Backlogs Set Up a Decade of Growth for Lockheed, RTX and Northrop - BigGo Finance",
+      "companies": [
+        "northrop",
+        "rtx",
+        "lockheed"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.25
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01bnJMc0Y5RllzS1otcHF5d3hmUVkwNjZISXRobFFOcWNVZXBZUHRvYlFJSkloc3dUU1V6ME5HQU9ONG1xblM0ektUNG81VWRrdFN3UGdGdWt4RmY0bWgxSi1YZzBjMlRnOVQwQ0VGOWE1M1BKZHc?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.17,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 4,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 2,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "palantir",
+        "count": 2
+      },
+      {
+        "id": "northrop",
+        "count": 1
+      },
+      {
+        "id": "rtx",
+        "count": 1
+      },
+      {
+        "id": "lockheed",
+        "count": 1
+      },
+      {
+        "id": "rheinmetall",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 3
+      },
+      {
+        "id": "industry_general",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 192,
+    "dup_title": 114,
+    "too_old": 41,
+    "gate1_blocked": 9,
+    "gate2_blocked": 13,
+    "passed": 15,
+    "pass_rate": "19.2%",
+    "gate2_block_rate": "16.7%",
+    "gate2_samples": [
+      "Here's What $10,000 Split Across Lockheed Martin, RTX, and Northrop Grumman Could Be Worth by 2035 -",
+      "Here's What $10,000 Split Across Lockheed Martin, RTX, and Northrop Grumman Could Be Worth by 2035 -",
+      "RTX Corporation (GEM) Market Cap – EURONEXT:1RTX - TradingView",
+      "Rheinmetall: Why Is the Stock Down, and What Could Trigger a Rebound? - Morningstar",
+      "Microsoft, Palantir, Apple, CrowdStrike and Amazon are Dan Ives’ top tech picks for 2027 (MSFT) - Se"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 4 則事件，焦點為Palantir Technologies、諾格、RTX相關動態：「Did Rheinmetall (XTRA:RHM)'s Fall Catch You Out? What Bea...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Did Rheinmetall (XTRA:RHM)'s Fall Catch You Out? What Bears Saw - Simply Wall St（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "Palantir Crosses a $500 Billion Valuation as Its Biggest Pentagon Contract Su...（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
