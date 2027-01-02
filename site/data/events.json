@@ -1,5 +1,182 @@
 [
   {
+    "id": "rtx-2027-01-02-001",
+    "date": "2027-01-02",
+    "companies": [
+      "rtx"
+    ],
+    "topics": [
+      "defense_budget",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "RTX: Positioned To Profit From Defense Spending Boom (RTX) - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNcTU2bnE4WWNUSVZ1bUs5MVNIeGh4TGd3eGZJNDFpUnAxRFBIQ3ZmWHplWU4yUEI3NENxc0ZaZ1g2VkVINHJxdjV6MVJrdG8takRhX2hiVHZMUk9JeEJWYTRaOFB1R0QwNmc2czBoVl",
+    "sources": [
+      {
+        "name": "rtx",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcTU2bnE4WWNUSVZ1bUs5MVNIeGh4TGd3eGZJNDFpUnAxRFBIQ3ZmWHplWU4yUEI3NENxc0ZaZ1g2VkVINHJxdjV6MVJrdG8takRhX2hiVHZMUk9JeEJWYTRaOFB1R0QwNmc2czBoVlUwRHhsbTRVSTFmNjdkYlh3NjE3T1p2UXNWeFdrMHhlS3A5ZnFGdGpZ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-02-002",
+    "date": "2027-01-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "From Chunmoo to Taipers, the Origins of K-Defense Weapon Names - 조선일보",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSWpnTmdGVWVodUExRWNMRUpXSExEMnAzcmJ2LWJ5VmNRYXBTUDZIeE9fWWpkNUpzdWRRcnlhZ0hlYXVSUjJvejhDZzZRZ2w0SHJtZ1VONVFoaGRlSlRhV2F0UUhmbkR1azN6UzhMQm",
+    "sources": [
+      {
+        "name": "hanwha_aero",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSWpnTmdGVWVodUExRWNMRUpXSExEMnAzcmJ2LWJ5VmNRYXBTUDZIeE9fWWpkNUpzdWRRcnlhZ0hlYXVSUjJvejhDZzZRZ2w0SHJtZ1VONVFoaGRlSlRhV2F0UUhmbkR1azN6UzhMQm83M1gxbEt6T1FuVXdBcVE4VEZYRmF0QzB4?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hanwha_aero-2027-01-02-003",
+    "date": "2027-01-02",
+    "companies": [
+      "hanwha_aero"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "CJ CheilJedang, Hanwha Aerospace, and Others Set for New Year Corporate Bond Demand Forecasts - 재경일보",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jZk9Ub3JtdnJlSUpVbXdfTHg2MU9LRkEzaU9mcGNnRE83WDYwdm84XzVROWZ0SFhQQnZVWXFfY3I5dk1ra0NZSEFTaVROeTdwTU5KN2MxeExWRGJMTnBra0ZR?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "hanwha_aero",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jZk9Ub3JtdnJlSUpVbXdfTHg2MU9LRkEzaU9mcGNnRE83WDYwdm84XzVROWZ0SFhQQnZVWXFfY3I5dk1ra0NZSEFTaVROeTdwTU5KN2MxeExWRGJMTnBra0ZR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2027-01-02-004",
+    "date": "2027-01-02",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Prediction: $1,000 Invested in Palantir Will Be Worth This Much By The End of 2027 - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQQU9Qdk1fVTBTclZIX3RrNmNoQk1BaWpFNlh0dVRDd1Z6aEUyTnp0TDh3dENINlFFQTNIcXQzTTVrdXNtNTFuQ2hBbENPS09Fb0FaeUhIUXFjVzFncUpZLXZ4Z1Z0WGhTaTFoQ3pfcE",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQU9Qdk1fVTBTclZIX3RrNmNoQk1BaWpFNlh0dVRDd1Z6aEUyTnp0TDh3dENINlFFQTNIcXQzTTVrdXNtNTFuQ2hBbENPS09Fb0FaeUhIUXFjVzFncUpZLXZ4Z1Z0WGhTaTFoQ3pfcE1KSGhBQl9waXE3eXhQVVZSVGI5TjEyck1WMlVUeEp6Um1zaC11bEk4anZLSmZ1UUd2?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2027-01-02-005",
+    "date": "2027-01-02",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Palantir Stock at 92 Times Forward Earnings Needs More Than the Pentagon - 24/7 Wall St.",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQS3FyQzg4eG04cTJobGF0V0pkWTliQjMwVHpuYnVUM1ZTWF9ncmxXMHd2X1RXZl9USmJEMV9ydzFuZE1fUVJfTkJ6ZVF4MnBNcmI1QmhBcUJDUF9Xem5kN1BBQlNQbElnZThUQUNfbT",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS3FyQzg4eG04cTJobGF0V0pkWTliQjMwVHpuYnVUM1ZTWF9ncmxXMHd2X1RXZl9USmJEMV9ydzFuZE1fUVJfTkJ6ZVF4MnBNcmI1QmhBcUJDUF9Xem5kN1BBQlNQbElnZThUQUNfbTcxYnhyT2lBdGU0dVJId0tlckZvV3NpUmswVEo4cjl6cWk4Wk1iTHJEM0Q4ZnVPZklsbGtsT2hkN21QQkZIcVVWN3ptdmJ6Ym8?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2027-01-02-006",
+    "date": "2027-01-02",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Prediction: $1,000 Invested in Palantir Will Be Worth This Much By The End of 2027 - The Globe and Mail",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSVY4NVlMWmN6SWQzVlBUd2JBRk91X1FIRXhPOXEwdVItQktnb1dqalpCdkdOcGxkQnB0a21XU3dqajhtWlZ6QnFlc0I1X1FmUjdVTnBWYURBc0ZQTGgxQ2NHOXlpX2M4NUY2YWt2eT",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSVY4NVlMWmN6SWQzVlBUd2JBRk91X1FIRXhPOXEwdVItQktnb1dqalpCdkdOcGxkQnB0a21XU3dqajhtWlZ6QnFlc0I1X1FmUjdVTnBWYURBc0ZQTGgxQ2NHOXlpX2M4NUY2YWt2eTI5RDVVWDk1elRQZGVidEQ3dHZQWEdWc3l0WTdRd24xQXNTZkx2SllsUDE5VXY1RWlyREo4bWRhMDRxU0pEcEhlWFVJaHdxM2xpcFg1b1FlSGdJSDQwSXVGNjVJWGg2Qks0OXVnTHlHMlZwSTRZOWg1WU1DMUhOc3NTaUEwT1I1eEFkOW1YWjJJ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2027-01-02-007",
+    "date": "2027-01-02",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Benzinga Bulls and Bears: Eli Lilly, Palantir, Oracle - Benzinga",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQRkVoQjNCZzU5SktLZ0xSNk9tcF94b3kwVXh4cFJhSW44TXZLQ3JqeWpnUzV0M0hhTWtYeG1Qd1JjRjUwdzBBdlFhMWNnTEY4eU00YWFMVElwWTJxaElXM0owR0YxVThGRGtjemlFNl",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRkVoQjNCZzU5SktLZ0xSNk9tcF94b3kwVXh4cFJhSW44TXZLQ3JqeWpnUzV0M0hhTWtYeG1Qd1JjRjUwdzBBdlFhMWNnTEY4eU00YWFMVElwWTJxaElXM0owR0YxVThGRGtjemlFNlBBMTlBX290clFsSlVLSElpbXV6MnF0Y2htQnl6WVJTZ0lqa1V4Wnd2TUZ5N2czQlJGWlE5T3dUMWxCNU5Yank1bGxVNA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-02-008",
+    "date": "2027-01-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "US drops ‘Mother of All Bombs’ on target in Iran",
+    "summary": "In renewed strikes on Iran, the U.S. deployed it’s largest non-nuclear bomb, the Massive Ordnance Air Blast weapon, commonly referred to as the ‘Mother of All Bombs,’ on Farsi Island off the coast of ",
+    "sources": [
+      {
+        "name": "defense_news",
+        "url": "https://www.defensenews.com/video/2027/01/02/us-drops-mother-of-all-bombs-on-target-in-iran-2/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-02-009",
+    "date": "2027-01-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+    "summary": "U.S. and Israel struck targets in Iran on Friday in a major resumption of military hostilities after months of deadlocked talks.",
+    "sources": [
+      {
+        "name": "defense_news",
+        "url": "https://www.defensenews.com/news/your-marine-corps/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "northrop-2027-01-01-001",
     "date": "2027-01-01",
     "companies": [
@@ -77,6 +254,46 @@
       {
         "name": "palantir",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOElEUDhvODNhankyTzk1X2YwMmx4QVgyM2U4Vk04dks5LXlmQW9aTUpUMW13Tmh2Q1p4MTA4ekpWTzUyU1FuZVF6MVhfSVRvOGoxWFYyU3BzeTBXNXZTMW43WjUzcXBsZS1LU0lYeUo0SjMxMmt2YTE3ZWpscjR0WWwwNGR2MDM3N1Vzd0stU0ZXd3RtREdQaWdYZ21aWFU?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rtx-2027-01-01-005",
+    "date": "2027-01-01",
+    "companies": [
+      "rtx"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "RTX Corporation Edges Lower Amid Broad Defense Sector Consolidation - 재경일보",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE05T2pvcWdTWlcxRDN4UEx5eERMdHhyWEtlWkJOdUZjSFdsS1NYWFBQNFcwWTNKVTNwTUs3bkxjYWFKSnlWZS1NNDgxSXo3eDFWODhpTmVMYkVFYnRxX1RQeERR?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "rtx",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05T2pvcWdTWlcxRDN4UEx5eERMdHhyWEtlWkJOdUZjSFdsS1NYWFBQNFcwWTNKVTNwTUs3bkxjYWFKSnlWZS1NNDgxSXo3eDFWODhpTmVMYkVFYnRxX1RQeERR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "l3harris-2027-01-01-006",
+    "date": "2027-01-01",
+    "companies": [
+      "l3harris"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Learn Why The Bull Case For L3Harris Technologies Stock Could Change Following Rocket Motor Expansion - Simply Wall St",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOU94aVFDSUFtbDJhcjdwYUhiOEJYcEt1NlZxbEJnTGhfYXJubFBzRDFwVHJZdWtQcVVXRGZERy1iVmNYUVg4UXNYUThMUGZhY1lhR1ptRGtyQ2JVT1VZYXlIWEl0Vk5Welo3Q2RVZm",
+    "sources": [
+      {
+        "name": "l3harris",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOU94aVFDSUFtbDJhcjdwYUhiOEJYcEt1NlZxbEJnTGhfYXJubFBzRDFwVHJZdWtQcVVXRGZERy1iVmNYUVg4UXNYUThMUGZhY1lhR1ptRGtyQ2JVT1VZYXlIWEl0Vk5Welo3Q2RVZmpBOXdwMHBfVzkwNWdsbHZiSzlUTTFNdmUzMC0zb0NIbkRoUDVia3ozWTN4WExBRmhJaldNbmdzN3E4QWN6bHozZWRwTFBaNno3T0M3YVlaaGllUDR4T19mYk5BMngzc0QyOFlKMmZJWXhSZ9IB3wFBVV95cUxOajhOTWp0aUlUSUpoLU82Rl9vMHBXUjRtTWFpOWtycHQxS3JGTVlpMnRGRlg5Wk12MXpkZnhPRUJCNGF2T0NEUjI1WEdSakJsbGZHU1lxVVNsUmJORkdZSFNLQk9XSnBXLWd6c3VmbjFoMnZpdEdyOURuMVZQSGQxd3l4VEZpX3NVenFpVnhSUXdhRF9QVkhoSmNrOUM4U0x3NHVvUzhXUDVKVHNMalJ3SWlUalhORzFob2dzN0RtYnRhdU5GbFJUTFlTb2JUWjdCRXc2Y1VXdlJPd3UySFZN?oc=5",
         "type": "rss"
       }
     ]
@@ -747,6 +964,43 @@
       {
         "name": "breaking_defense",
         "url": "https://breakingdefense.com/2026/12/will-europes-cca-push-instill-industry-confidence-2027-preview/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-035",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Buy 5 Aerospace Giant Stocks to Enhance Your Portfolio Returns in 2027 - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNeUthemhFZGdmU1NfSG5qYlN6RWlTX0RVaW9yUTRTTnEwLXlpS3VmbXd2WTlQd05VUTVkcUZ6Ty1SdUVUUUpfYTRSYkx0dFNnelVaNWR2QURYZW5kbzl3Z0VCaXdzZnVGQXBYQWtWYz",
+    "sources": [
+      {
+        "name": "elbit",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeUthemhFZGdmU1NfSG5qYlN6RWlTX0RVaW9yUTRTTnEwLXlpS3VmbXd2WTlQd05VUTVkcUZ6Ty1SdUVUUUpfYTRSYkx0dFNnelVaNWR2QURYZW5kbzl3Z0VCaXdzZnVGQXBYQWtWYzB1UFh0Uk9qcTlGLUVabnhsZE5UZUozRWVNTFZILWk5MG43Mmwyb1pISUt2cFE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-036",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Cuba’s aging, Soviet-era arsenal faces the military might of the United States - EL PAÍS English",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxNbnRwUFVsRHUzTTExVnAzMUEtV1FybkFCZ3ZScVQ1UFluMm5QREJvcTBLU01jQzNqVG1vYWQ1R2RjdDNpR05fTjhFSnFaQXJnZEVRem9ad2p0eTJDSzlNeEZBT0RfNG1DOHBrVWFvTH",
+    "sources": [
+      {
+        "name": "google_defense_budget",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbnRwUFVsRHUzTTExVnAzMUEtV1FybkFCZ3ZScVQ1UFluMm5QREJvcTBLU01jQzNqVG1vYWQ1R2RjdDNpR05fTjhFSnFaQXJnZEVRem9ad2p0eTJDSzlNeEZBT0RfNG1DOHBrVWFvTHVwR0VJQVF2eUVtXzRhcnQ3dHhiODN3Q29GS1liUUJkb2RDcFFPTW1LQUFQOTY4ckxlRU1WazJqMGFxczNrQVpoZjdyQi1Jc3NMM0dTMmFlUjBNLXdQNTY5ZFVHeThVd9IB4gFBVV95cUxPT1hMVFFPOWtVVC0wTUJ0SzNxVWJ2VEhFNE9vMUdrRFNTd2lhaTB5a0VDaWt3Z284eUJsS2ZaSGVyNjJNdmNZbG81RzRmU1owb2EtdWlaQkhwajNlNkpxeXg3QXJEU2o2R1BOMWlTNDFjckFBcUxwaGVta3FlZXhXbGZKSzVCV0NNdTc1b1RaNmY5dU9jb3V5a1Y1YnItS195YkN4TWp6WlRjajZDNTN2UjJidXZnQk5ZdE1QZTBuWWJfMGJLTHZQNmI2SXBuYTRWLVJrTFNoSXhUR2dQQ2ZwNS1B?oc=5",
         "type": "rss"
       }
     ]
@@ -1477,6 +1731,64 @@
       {
         "name": "palantir",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0VmZWo1N3FqRG1tUHYycld2RndLQ1gxd2xITUktb3hua09oakc5MFpqaFBlMW5relJpTHUxcTRfUFo1cmZsUU9tY0dnWmpzWnlETlQ0ek92aVA1c3JjUEdXQzZUay01UG5WYnVXNlZYXzI4T3JldVVEaUllT21IcjExNklOcG1TYi12XzI5eV85ZW9OalpWR1NWLUFIU1pzclp3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2026-12-30-039",
+    "date": "2026-12-30",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "8 Companies the New Democratic-Majority Congress Could Target: From Palantir to McDonald's to Nvidia (Updated) - Benzinga",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMDVwRGYzTVpTbl9ySkJ3NGZVcUx3OWIzSXFQNFNJTDQ0VGlHX0lCa0NKOGx6S3NXMk1lX0FFT3ZlTnI1Vlhma2xiMmFRd2xqelRPajZpd2ZmdTF2RUduNGJaTV9vb0tITWdNbWctQ2",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMDVwRGYzTVpTbl9ySkJ3NGZVcUx3OWIzSXFQNFNJTDQ0VGlHX0lCa0NKOGx6S3NXMk1lX0FFT3ZlTnI1Vlhma2xiMmFRd2xqelRPajZpd2ZmdTF2RUduNGJaTV9vb0tITWdNbWctQ2c2Tzl4Ym1kRE4xU3o5bG82Z3J5bkJrS0xNWTdnM3JVSEltODlkRDgtNlc2OWtSZmVqb0xQRzN5Q1F5OFFGRmE1NWtqSXIyd0FNeFROTW9LaG1sZzhzNFlEQWtSSUZKS29IX3R1MW1VOTVNM0JrRy1hcUZRZ18ydDA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2026-12-30-040",
+    "date": "2026-12-30",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "What Do Palantir's Contract Liabilities Reveal About Future Growth? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPVU5LQVVlSnUyNXZLaGU0aEM4T2J5VUpHUG5ncy1mLTl5LXl1U1h3OVpYTUc2SC1jRW1zRGtqdWM5eUR0bVliUzNUVDlReHI3ZXlGd2dfWlVxRjlSa1pWcXZ0dlg1UkhEU3drNGVTdn",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVU5LQVVlSnUyNXZLaGU0aEM4T2J5VUpHUG5ncy1mLTl5LXl1U1h3OVpYTUc2SC1jRW1zRGtqdWM5eUR0bVliUzNUVDlReHI3ZXlGd2dfWlVxRjlSa1pWcXZ0dlg1UkhEU3drNGVTdnhJby1xLWd2eFluXzJQYmUtVnNsODF1SlZyeFVLTzhiVjNhXzRFLU9pRTNzMWYwems1SlR4SUJPcTNxbklHT3c?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "palantir-2026-12-30-041",
+    "date": "2026-12-30",
+    "companies": [
+      "palantir"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Palantir Technologies (PLTR) Draws Fresh Short Interest, Is The AI Upside Already Priced In? - Yahoo Finance Australia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNdUQxSzhOSUloYUhybFlKaEZTa1BzY3Q3WDRaZ0lEN3NyT1BjWmRIaU1pSGkzTEpIMkotNzVSdFVOWlNMRFNhVUpnYUNvZEtpNmx0NDBwcDR1VmdlYTJ6RlZPNVNob2pWaWl0U2tHdG",
+    "sources": [
+      {
+        "name": "palantir",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdUQxSzhOSUloYUhybFlKaEZTa1BzY3Q3WDRaZ0lEN3NyT1BjWmRIaU1pSGkzTEpIMkotNzVSdFVOWlNMRFNhVUpnYUNvZEtpNmx0NDBwcDR1VmdlYTJ6RlZPNVNob2pWaWl0U2tHdG0wVzBwYW5fUVYzQXhIdW4zYTVoVHd1b0ltbVRMdnpsT2w?oc=5",
         "type": "rss"
       }
     ]

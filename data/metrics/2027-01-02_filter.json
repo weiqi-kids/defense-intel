@@ -1,0 +1,16 @@
+{
+  "total_raw": 236,
+  "dup_title": 121,
+  "no_date": 0,
+  "too_old": 74,
+  "gate1_fail": 13,
+  "gate2_fail": 12,
+  "passed": 16,
+  "gate2_samples": [
+    "Here's What $10,000 Split Across Lockheed Martin, RTX, and Northrop Grumman Could Be Worth by 2035 -",
+    "RTX Corporation (GEM) Market Cap – EURONEXT:1RTX - TradingView",
+    "L3Harris Technologies Inc (GEM) Statistics – EURONEXT:1LHX - TradingView",
+    "AIDC Terminates NTD 471,513,967 Land Lease One Year Early - The Globe and Mail",
+    "Elbit Systems Ltd (ESLT) Stock Price and Data - Business Insider"
+  ]
+}

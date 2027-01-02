@@ -1,0 +1,186 @@
+{
+  "date": "2027-01-02",
+  "date_range": {
+    "start": "2026-12-27",
+    "end": "2027-01-02"
+  },
+  "generated_at": "2027-01-02T14:59:21.394414Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "lockheed-2026-12-31-005",
+      "date": "2026-12-31",
+      "title": "Lockheed Martin Outperformed RTX And L3Harris In 2026. What Powered The Rally? - Stocktwits",
+      "importance_score": 1.0
+    },
+    {
+      "type": "emerging_relation",
+      "company_a": "lockheed",
+      "company_b": "rtx",
+      "co_mention_count": 3,
+      "rank": 2
+    },
+    {
+      "type": "emerging_relation",
+      "company_a": "l3harris",
+      "company_b": "lockheed",
+      "co_mention_count": 3,
+      "rank": 3
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "earnings": {
+      "this_week": 60,
+      "last_week": 99,
+      "week_over_week_change": "-39%",
+      "sentiment_this_week": 0.07
+    },
+    "industry_general": {
+      "this_week": 72,
+      "last_week": 98,
+      "week_over_week_change": "-27%",
+      "sentiment_this_week": 0.04
+    },
+    "defense_budget": {
+      "this_week": 3,
+      "last_week": 10,
+      "week_over_week_change": "-70%",
+      "sentiment_this_week": 0.0
+    },
+    "drone_warfare": {
+      "this_week": 5,
+      "last_week": 12,
+      "week_over_week_change": "-58%",
+      "sentiment_this_week": 0.0
+    },
+    "missile_defense": {
+      "this_week": 1,
+      "last_week": 6,
+      "week_over_week_change": "-83%",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "palantir": {
+      "event_count": 26,
+      "sentiment_avg": 0.06,
+      "rank": 1
+    },
+    "rtx": {
+      "event_count": 9,
+      "sentiment_avg": 0.19,
+      "rank": 3
+    },
+    "lockheed": {
+      "event_count": 5,
+      "sentiment_avg": 0.25,
+      "rank": 6
+    },
+    "l3harris": {
+      "event_count": 9,
+      "sentiment_avg": 0.11,
+      "rank": 4
+    },
+    "rheinmetall": {
+      "event_count": 6,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "hanwha_aero": {
+      "event_count": 25,
+      "sentiment_avg": 0.04,
+      "rank": 2
+    },
+    "elbit": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "aidc": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "saab": {
+      "event_count": 1,
+      "sentiment_avg": 1.0,
+      "rank": 9
+    },
+    "bae": {
+      "event_count": 1,
+      "sentiment_avg": 1.0,
+      "rank": 10
+    },
+    "northrop": {
+      "event_count": 1,
+      "sentiment_avg": 0.25,
+      "rank": 11
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 192,
+        "last": 278,
+        "change_pct": -30.9
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-27",
+      "event_count": 12,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-28",
+      "event_count": 35,
+      "sentiment_avg": 0.06
+    },
+    {
+      "date": "2026-12-29",
+      "event_count": 53,
+      "sentiment_avg": -0.01
+    },
+    {
+      "date": "2026-12-30",
+      "event_count": 41,
+      "sentiment_avg": 0.05
+    },
+    {
+      "date": "2026-12-31",
+      "event_count": 36,
+      "sentiment_avg": 0.08
+    },
+    {
+      "date": "2027-01-01",
+      "event_count": 6,
+      "sentiment_avg": 0.12
+    },
+    {
+      "date": "2027-01-02",
+      "event_count": 9,
+      "sentiment_avg": 0.0
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-27 ~ 2027-01-02）共 192 則事件，重點為「Lockheed Martin Outperformed RTX And L3Harris I...」。事件量較上週減少，市場進入觀望階段。",
+    "watchlist": [
+      {
+        "company": "Palantir Technologies",
+        "reason": "本週出現 26 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "RTX",
+        "reason": "本週出現 9 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "洛馬",
+        "reason": "本週出現 5 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
